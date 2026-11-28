@@ -313,6 +313,7 @@ with open("index.html", "w", encoding="utf-8") as f:
     f.write(decorate(html, "/"))
 
 # ---------- পূর্ণ sitemap ----------
+lastmod = (updated or NOW).strftime("%Y-%m-%d")
 with open("sitemap.xml", "w", encoding="utf-8") as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
