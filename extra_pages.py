@@ -170,7 +170,11 @@ def nav_html(active):
 
 
 def decorate(p, active, intro=""):
-    p = rep(p, '<main><div id="feed">', nav_html(active) + "<main>" + intro + '<div id="feed">')
+    if active == "/":
+        # হোমপেজে বিভাগ-লিংকের সারি লাগবে না, ফিল্টার কার্ড যথেষ্ট
+        p = rep(p, '<main><div id="feed">', "<main>" + intro + '<div id="feed">')
+    else:
+        p = rep(p, '<main><div id="feed">', nav_html(active) + "<main>" + intro + '<div id="feed">')
     p = rep(p, "</style>", EXTRA_CSS + "</style>", 1)
     p = rep(p, "</footer>", FOOT_LINKS + "</footer>", 1)
     return p
