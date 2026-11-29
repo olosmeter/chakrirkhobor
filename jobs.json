@@ -1,8 +1,41 @@
 {
- "updated": "2026-11-29T06:53:28+06:00",
- "count": 1461,
+ "updated": "2026-11-29T09:54:46+06:00",
+ "count": 1464,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "52ec7c25239b",
+   "title": "নবম গ্রেডে ১৫০ জন নেবে বাংলাদেশ ব্যাংক, আবেদন করবেন যেভাবে",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqMC1sNDk4Ymxud1ZiT085bVl5T1pVMFU0N2dOTXNYak1ISWZpR0RRSURoODhtRjl1Sm0tTkZVNjFxYjZZWWN2N3BPSTg4Z3BTclBkYU5ZejNNd3V2RXRtYmZuWHRUQdIBc0FVX3lxTFBWRTUxUHBCV0kzR0ptaEMyaTJNVllmTFVvZlZYTjNOMDZyX0d4MnJvOHZhd0p3a1JNMWd0NzZ5OVgwR2JIdXdmSUZHaTZHVUFiUlFnR2VZSlF1SE5aU29RczRrbHF0ZkNUTVBBdlhNOVNJakk?oc=5",
+   "source": "প্রথম আলো",
+   "type": "govt",
+   "title_bn": "বাংলাদেশ ব্যাংকে নবম গ্রেডে ১৫০ জনের নিয়োগ",
+   "category": "ব্যাংক",
+   "deadline": "",
+   "first_seen": "2026-11-29T09:54:46+06:00"
+  },
+  {
+   "id": "f7dc4bcffcb4",
+   "title": "ব্র্যাক ব্যাংকে নতুন নিয়োগ বিজ্ঞপ্তি, আবেদন করতে পারবেন যারা",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15eTVpMkdsZXQ0REZNbDVpams0WnZabFlpeXMyTjBFRWxqaTFfMEZCSC02Q3VXckZHVDR1TE40a2ZzMTBzbC1mYm1BcFJmSHRl?oc=5",
+   "source": "কালবেলা",
+   "type": "private",
+   "title_bn": "ব্র্যাক ব্যাংকে নতুন নিয়োগ বিজ্ঞপ্তি",
+   "category": "ব্যাংক",
+   "deadline": "",
+   "first_seen": "2026-11-29T09:54:46+06:00"
+  },
+  {
+   "id": "1f702ec843fd",
+   "title": "অভিজ্ঞতা ছাড়াই আরএফএল গ্রুপে চাকরি, বয়স ২২ হলেই আবেদন",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFVU9XbnJtNlljbTBNZ3pZSnl2UVFEU2JSVEdISXZVc2xtQ2VoT3djTFJYRWZKd0lZWlpFQU5rUkFKYjF6bHZvZVhYS09aQnU1?oc=5",
+   "source": "কালবেলা",
+   "type": "private",
+   "title_bn": "আরএফএল গ্রুপে চাকরি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-11-29T09:54:46+06:00"
+  },
   {
    "id": "a2c48f86ec24",
    "title": "ব্রাঞ্চ ম্যানেজার নিয়োগ দেবে ব্র্যাক ব্যাংক, আবেদন ২৬ ডিসেম্বর পর্যন্ত",
