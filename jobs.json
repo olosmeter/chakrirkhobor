@@ -1,8 +1,140 @@
 {
- "updated": "2026-12-01T07:24:36+06:00",
- "count": 1823,
+ "updated": "2026-12-01T10:55:13+06:00",
+ "count": 1835,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "e0ffc696351d",
+   "title": "বসুন্ধরা গ্রুপ নিয়োগ বিজ্ঞপ্তি ২০২৬ Bashundhara Group Job Circular 2026",
+   "url": "https://bdgovtjob.net/bashundhara-group-job-circular/",
+   "source": "BD Govt Job",
+   "type": "private",
+   "title_bn": "বসুন্ধরা গ্রুপে নিয়োগ বিজ্ঞপ্তি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-01T10:55:13+06:00"
+  },
+  {
+   "id": "87f53bb42342",
+   "title": "ডাক বিভাগের অধীনে আরেকটি নিয়োগ, বিভিন্ন গ্রেডে পদ ১৯৫",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjZ0NVbHVtQ0lRZlJrbDVqaVBFMDNUNTA0SlU1dWRmX2tDNnpoRGpSc0JpS3lmVzFxQV9ySXhlazhpNGYxamowd3FrZkVOOVBteHUyY3JTNmYxS1Nkb21TN0FqaE02dw?oc=5",
+   "source": "প্রথম আলো",
+   "type": "govt",
+   "title_bn": "ডাক বিভাগে ১৯৫টি পদে নিয়োগ বিজ্ঞপ্তি",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-01T10:55:13+06:00"
+  },
+  {
+   "id": "99443fbde6a2",
+   "title": "আকর্ষণীয় বেতনে প্রিমিয়ার ব্যাংকে চাকরি",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wZllBQUVKNWQxNXozQlE3V0M5ZWRPZkR4RnRmeDFRcWRBRm1nQUZsUHlQNmpQQXF3ZW5Vd2REczllYTg5RGRTUnFTOUtlaFU5UXow?oc=5",
+   "source": "যুগান্তর",
+   "type": "private",
+   "title_bn": "প্রিমিয়ার ব্যাংকে চাকরি",
+   "category": "ব্যাংক",
+   "deadline": "",
+   "first_seen": "2026-12-01T10:55:13+06:00"
+  },
+  {
+   "id": "c7992471a976",
+   "title": "স্কয়ার গ্রুপে চাকরির সুযোগ, আবেদন শেষ ১০ ডিসেম্বর",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91X3Q1MjJkVjl0a0Q3X2xJR1I0RXB3Skc0NENBMGREOHNmMXE4T2dmZVlLVmRrTU13MHRLbG4yZkRRS2l1eURraWUtYVhNaG84RWJF?oc=5",
+   "source": "যুগান্তর",
+   "type": "private",
+   "title_bn": "স্কয়ার গ্রুপে চাকরির সুযোগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-01T10:55:13+06:00"
+  },
+  {
+   "id": "a54431a0aeb0",
+   "title": "➧ Assistant Director",
+   "url": "https://bdjobstoday.com/hotjobs_details.php?id=294412",
+   "source": "BD Jobs Today",
+   "type": "private",
+   "title_bn": "সহকারী পরিচালক পদে চাকরি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-01T10:55:13+06:00"
+  },
+  {
+   "id": "ee602eec54cb",
+   "title": "রূপায়ণ গ্রুপে নিয়োগ, ২৫ বছর হলেই আবেদন",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5U09vRjg2OUdRaVgxQmJwemdOdkR6emJZWThBLW5ReW9NLUNHZWFFUm9FU1kwWHI5bW5XMjJMa3loc0NjWHpqWXU0Tk56a1RrSXNDcDExUzBDaU1aeVE?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "রূপায়ণ গ্রুপে নিয়োগ বিজ্ঞপ্তি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-01T10:55:13+06:00"
+  },
+  {
+   "id": "f4dffef32a57",
+   "title": "এসএসসি পাসেই চাকরির সুযোগ, কর্মস্থল ঢাকা",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03dEcwVWlnbXUtS3FBaUF4dnFsbEF0MVd0eERsaU8taFZUTE1QdDhTZ1lrNnpCeUpJMGlmSUt0SnR3MjNXQ1U2eER3Q3BENjJY?oc=5",
+   "source": "কালবেলা",
+   "type": "private",
+   "title_bn": "এসএসসি পাসে ঢাকায় চাকরির সুযোগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-01T10:55:13+06:00"
+  },
+  {
+   "id": "e82e4c23c11f",
+   "title": "জুনিয়র শিক্ষক নিয়োগ দিচ্ছে ব্র্যাক, আবেদন করতে পারবেন যারা",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tNFNBeHVHbWt6bnFjU2NYV250Nmp3NF9wMFNoRlJMRWFqQk9SaG8xMVRRemtWd3NKRjJDWUltdnlwbTFtLU1zR0lHRVF6WVJT?oc=5",
+   "source": "কালবেলা",
+   "type": "private",
+   "title_bn": "ব্র্যাকে জুনিয়র শিক্ষক নিয়োগ",
+   "category": "এনজিও",
+   "deadline": "",
+   "first_seen": "2026-12-01T10:55:13+06:00"
+  },
+  {
+   "id": "eb43ceb73442",
+   "title": "Senior Manager - Health & Safety",
+   "url": "https://hotjobs1.bdjobs.com/brac-university/bracuniv700.html",
+   "source": "Bdjobs",
+   "type": "private",
+   "title_bn": "সিনিয়র ম্যানেজার - হেলথ অ্যান্ড সেফটি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-01T10:55:13+06:00"
+  },
+  {
+   "id": "31c0770d539c",
+   "title": "Chief Financial Officer (CFO)",
+   "url": "https://hotjobs1.bdjobs.com/prime-islami-life-insurance-limited/primeilil35a.html",
+   "source": "Bdjobs",
+   "type": "private",
+   "title_bn": "চিফ ফিন্যান্সিয়াল অফিসার (সিএফও)",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-01T10:55:13+06:00"
+  },
+  {
+   "id": "97bc6bd7ec2d",
+   "title": "Medical Promotion Officer/Senior Medical Promotion Officer",
+   "url": "https://hotjobs1.bdjobs.com/orion-pharma-ltd-/orionpharma94.html",
+   "source": "Bdjobs",
+   "type": "private",
+   "title_bn": "মেডিকেল প্রমোশন অফিসার",
+   "category": "স্বাস্থ্য",
+   "deadline": "",
+   "first_seen": "2026-12-01T10:55:13+06:00"
+  },
+  {
+   "id": "a385cdca6839",
+   "title": "Sales And Marketing Executive RACO Uttara East, Uttara Model T... Deadline 31 Dec 2026 Experience At least 3 years Uttara East, Uttara Model Town At least 3 years Deadline: 31 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1562283?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "সেলস অ্যান্ড মার্কেটিং এক্সিকিউটিভ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-01T10:55:13+06:00"
+  },
   {
    "id": "1300e6974814",
    "title": "৬৩ পদে কর অঞ্চল-২৩ ঢাকা নিয়োগ বিজ্ঞপ্তি ২০২৬ Tax23 Dhaka Job Circular 2026",
