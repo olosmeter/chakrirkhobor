@@ -1,8 +1,107 @@
 {
- "updated": "2026-12-05T00:59:34+06:00",
- "count": 2353,
+ "updated": "2026-12-05T03:51:21+06:00",
+ "count": 2362,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "47e6bdb011d7",
+   "title": "৪ হাজার চিকিৎসক-নার্স নিয়োগ দিচ্ছে সরকার",
+   "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxNaU5lMkZQUFNwRWVna2tNZXdlUGUxVk5JY2JlOFJnYjNYNmduYTNOZnRoVWI2VkpMaC03a1lnRHRqNWluNnNMbXdZUGVCOWZMWE01ZHlDTUd0UUowZnVCZEF0eGlud2JNYTFWSUp3bktFMkJaMlJCX0VrbUQtQ0U5cE9wM2lrUTExbEEzclB6R3ZTaWwzMlI5aE00bHA4SGRCQXFjQkFTSHZDOUx3Mlpuc28xTFk0aHUxR1U5OV9BUjRoRUM2T1RYUTNrV1JkdHhidVIydzA2NFAtclVXQjRjeDJpNTNIb3VlMmRkY3F1U3VNVGRIMDJrMkk0emZncmtpYmFldjNGUXFRUGIwZlBfSVFGbHNoQ05KOUVtN0FSU3VSUnlVNEtOc2FsLXhjYWlqVDk5NDNpM2R0STNzYnZxaFpZLThTUFBud2NrZUJSQllneS1ZdDdCX09qX1M3OGJtSGxOUG1OT25aRWE3Zk5zMDlCaExwdzA0WmxyOGkyWUNaU3V6X21HVHZFSGVOXzdVbXV5b0ZjVFI5aF9nbzh5NkxsSnBFVF9XTGFYSkRuWW9jQWtfOTZOeXFnUEJpOUVIM3B1NkYwU2hGb1A1ZVZKMkl5UmhkNHdfTG80X1hCOXoxZHZ5V0FPTy1mcjNsQmpob05vUFE5LUxEeUpZVWhqcUJaYnB1S0lBS21mRW9vWTA?oc=5",
+   "source": "সমকাল",
+   "type": "private",
+   "title_bn": "৪ হাজার চিকিৎসক ও নার্স নিয়োগ দিচ্ছে সরকার",
+   "category": "স্বাস্থ্য",
+   "deadline": "",
+   "first_seen": "2026-12-05T03:51:21+06:00"
+  },
+  {
+   "id": "2b0a54b59a8a",
+   "title": "গুচ্ছভুক্ত ২৪ বিশ্ববিদ্যালয়ে ভর্তি আবেদন শুরু ৯ ডিসেম্বর",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44RlhrLU1BSmRtNUQzTkd6NDVJSmszM2lTSC04ZHFsRVI0SGJXU3NMOHV3M1IwOFcwN1JvRDNJcEh6QUhtSTd0VXNqOTBLZTd3RnYtdTNvamkzbWs?oc=5",
+   "source": "নয়া দিগন্ত",
+   "type": "govt",
+   "title_bn": "",
+   "category": "শিক্ষা",
+   "deadline": "",
+   "first_seen": "2026-12-05T03:51:21+06:00"
+  },
+  {
+   "id": "181836bb95fe",
+   "title": "পাসপোর্টের আবেদনে স্বাক্ষর নেই শেখ হাসিনার",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oeEU4X01LNm9sUEp0RjNzdnZ0MEgtRVQ5b0I3cllabWU2YWs2eEVZMVRLLTZBanRTemdfYlBIZ2Z3Y3h0VkF6QjZGbk5PYWktakxWckIyZVVNTERfaGs3V3ZOaGEzdw?oc=5",
+   "source": "আমাদের সময়",
+   "type": "private",
+   "title_bn": "",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-05T03:51:21+06:00"
+  },
+  {
+   "id": "2d3d64cf430e",
+   "title": "এআইয়ে চাকরির নতুন সমীকরণ",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2NUt0RGU0ZWhKdGdFRlU5LWZiYi1nS19VaU5qTktRUnVaNXY1dU5LZTlLYWtEMVlVUjdheE1iZERndExhdlZDaTJJVGx2Njg4YnpWRzA2MkE0cGlQdmhxMEFmU3NzaTQ?oc=5",
+   "source": "আমাদের সময়",
+   "type": "private",
+   "title_bn": "",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-05T03:51:21+06:00"
+  },
+  {
+   "id": "f53bd4b821e6",
+   "title": "এআইয়ে চাকরির নতুন সমীকরণ",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42d2VJeUJST0hVWjBTM1ptcERwclpZTnFrd3ZqSU9OWUtlSmoxTF9QRmRGSWxNakpCSXYxZXN1SjJab2drOEMxM1cxYUMxOG9Scm90b2xGbERBbWJ5b3ZBMVJlejBnMEU?oc=5",
+   "source": "আমাদের সময়",
+   "type": "private",
+   "title_bn": "",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-05T03:51:21+06:00"
+  },
+  {
+   "id": "321fc08242aa",
+   "title": "ড্যাফোডিলে টিএএফ ও অ্যাপ্রেন্টিসশিপ প্রোগ্রাম ২০২৬-এর আবেদন শুরু",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vR0g1MWF6dTdBbDRuR0dtRS1hMkhic21CM0NIT0xjVEJkd0l5T0hwQVVGLWN0bXRZejFIeC1rLS0yTGw2UWFEY1Bqa1NZSWstV1hkaXdiOTF1ckxFTTYxZTBCanFYZw?oc=5",
+   "source": "আমাদের সময়",
+   "type": "private",
+   "title_bn": "",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-05T03:51:21+06:00"
+  },
+  {
+   "id": "416bc33d8e3b",
+   "title": "এআইয়ে চাকরির নতুন সমীকরণ",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84aXZQT3ltOVhvN0ZxY3JmZ0l6S0RhanZHYXRpdFJDNnEydS1iTng3RDNsVDRpUUl5RWJwanNjX2pWa1Rhc1lpbUVqcHE3OTNoUnF0UzdvSFVBWWNzeHhUaDV0bEZKWms?oc=5",
+   "source": "আমাদের সময়",
+   "type": "private",
+   "title_bn": "",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-05T03:51:21+06:00"
+  },
+  {
+   "id": "5e0afda113c5",
+   "title": "‘চাকরির বাজারে টিকে থাকতে শিক্ষার্থীদের বহুমুখী দক্ষতা অর্জন করতে হবে’",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lTzVjSlpmWXdWTXc0d1RxdXBqOTZ3OVN1UXFEd0FXNWx3bVN4bHROa1g3TUFMN3JGai1Id1JiTlNncUxzZ2F6Q0FQR3BtY041eFVLSWpDU2JXZ9IBUkFVX3lxTE5iZjU5V0gxa3hmTjloQUpsRm9KQmFZd1NqYkZHZmNaTnBlV2I4a0hIVDZ3bDIxNVB3UHdQYlJ0NW0xME9ZUHBLa1FOZE9YMHByX3c?oc=5",
+   "source": "রাইজিংবিডি",
+   "type": "private",
+   "title_bn": "",
+   "category": "শিক্ষা",
+   "deadline": "",
+   "first_seen": "2026-12-05T03:51:21+06:00"
+  },
+  {
+   "id": "3b47e09a1899",
+   "title": "QC (Lingerie) Nafisa Int`l Trading (BD) Ltd. Dhaka Deadline 03 Jan 2027 Experience At least 6 years Dhaka Education Bachelor’s degree in any discipline. At least 6 years Deadline: 03 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1563739?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-05T03:51:21+06:00"
+  },
   {
    "id": "049d4e3d24e9",
    "title": "পুলিশে এসআই পদে নিয়োগ, আবেদন শুরু ৬ ডিসেম্বর",
