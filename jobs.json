@@ -1,8 +1,63 @@
 {
- "updated": "2026-12-04T13:10:21+06:00",
- "count": 2330,
+ "updated": "2026-12-04T16:04:54+06:00",
+ "count": 2335,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "ba168fd0efa0",
+   "title": "নর্দান ইলেকট্রিসিটি সাপ্লাই পিএলসি নিয়োগ বিজ্ঞপ্তি ২০২৬ NESCO Job Circular 2026",
+   "url": "https://bdgovtjob.net/nesco-job-circular/",
+   "source": "BD Govt Job",
+   "type": "govt",
+   "title_bn": "নর্দান ইলেকট্রিসিটি সাপ্লাই পিএলসি নিয়োগ বিজ্ঞপ্তি",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-04T16:04:54+06:00"
+  },
+  {
+   "id": "a5895a636abc",
+   "title": "সাজেদা ফাউন্ডেশন নিয়োগ বিজ্ঞপ্তি ২০২৬ SAJIDA Foundation Job Circular 2026",
+   "url": "https://bdgovtjob.net/sajida-foundation-job-circular/",
+   "source": "BD Govt Job",
+   "type": "private",
+   "title_bn": "সাজেদা ফাউন্ডেশন নিয়োগ বিজ্ঞপ্তি",
+   "category": "এনজিও",
+   "deadline": "",
+   "first_seen": "2026-12-04T16:04:54+06:00"
+  },
+  {
+   "id": "e944c8760305",
+   "title": "এসআই পদে চাকরি দিচ্ছে বাংলাদেশ পুলিশ",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ETWgtUlQ3WEttdlhhMHJZRHNoRm5Hd2hYaVFnRXVoNGtFbzJCRm5JOVlqSkpFWnctNE9FTzdsaUYzQWFQRmhTazhpd3Q4aDFNUjA5WUZWQ3NsbTdZcnJlQ1hoOHZsOEE4QWc?oc=5",
+   "source": "কালের কণ্ঠ",
+   "type": "govt",
+   "title_bn": "বাংলাদেশ পুলিশে এসআই পদে নিয়োগ",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-04T16:04:54+06:00"
+  },
+  {
+   "id": "9cce40e45d62",
+   "title": "মিডিয়া কমিউনিকেশন স্পেশালিস্ট পদে চাকরি, বেতন মাসে ২ লাখ",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mNVU5aldia3Q5eDQ0U283Tk1xeERPQUx6ZnFOdGZDQmtfTzdPMHZpNk80RkdGdGJHMC10Y2JnRmZJUkpqRUZIYmp6c1FCTjZ0eEx2QVE2NE5ZYVlzRUR5NkNWd0Q5d9IBc0FVX3lxTE5nTXRCdEFsaWl3VHRRd3dIcThhWElGWDh4blpqeVJrT3FOV1VJX3FXdVBXLUVZa2pZangwT2dpRGVrclVvN2lWazFTSXNnTThwUm5NdFFQZ282VHAyVUU4a2NtaGJhaG50Q2hVdm9PWDlDaUk?oc=5",
+   "source": "প্রথম আলো",
+   "type": "private",
+   "title_bn": "মিডিয়া কমিউনিকেশন স্পেশালিস্ট পদে চাকরি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-04T16:04:54+06:00"
+  },
+  {
+   "id": "de2dca31b8ed",
+   "title": "আড়ংয়ে নিয়োগ বিজ্ঞপ্তি প্রকাশ, বিমাসহ প্রভিডেন্ট ফান্ড-গ্র্যাচুইটি সুবিধা",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BWDdSVWgyU1g0enczb0x1enhEY1VZZ2haOGZxWVI0amt3bDNyZ2wtcG9LOVlWenJDb1FMRzREQzBDRnRGT3RKay13bFNCb2U0eFlv?oc=5",
+   "source": "সমকাল",
+   "type": "private",
+   "title_bn": "আড়ংয়ে নিয়োগ বিজ্ঞপ্তি প্রকাশ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-04T16:04:54+06:00"
+  },
   {
    "id": "4481a6ccfb6c",
    "title": "অ্যাসিস্ট্যান্ট অফিসার পদে নিয়োগ দেবে সেভ দ্য চিলড্রেন",
