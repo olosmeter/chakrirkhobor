@@ -1,8 +1,96 @@
 {
- "updated": "2026-12-05T18:55:22+06:00",
- "count": 2471,
+ "updated": "2026-12-05T21:43:20+06:00",
+ "count": 2479,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "d4c6256f77dc",
+   "title": "Territory Manager Megpie Consumer BD Anywhere in Bangladesh Deadline 15 Dec 2026 Experience At least 2 years Anywhere in Bangladesh Education HSC At least 2 years Deadline: 15 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1563930?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "মেগপেই কনজুমার বিডিতে টেরিটরি ম্যানেজার নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-05T21:43:20+06:00"
+  },
+  {
+   "id": "666843d19baa",
+   "title": "ব্যক্তিগত চালক SAMCORP Dhaka Deadline 04 Jan 2027 Experience 5 to 10 years Dhaka Education SSC HSC 5 to 10 years Deadline: 04 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1563819?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "সামকর্পে ব্যক্তিগত চালক নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-05T21:43:20+06:00"
+  },
+  {
+   "id": "fa47a011c09a",
+   "title": "Customer Relationship Executive Glorious Tours and Travel Purana Paltan Deadline 15 Dec 2026 Experience 1 to 3 years Purana Paltan Education HSC 1 to 3 years Deadline: 15 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1562607?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "গ্লোরিয়াস ট্যুরস অ্যান্ড ট্রাভেলে কাস্টমার রিলেশনশিপ এক্সিকিউটিভ নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-05T21:43:20+06:00"
+  },
+  {
+   "id": "341ce2bdacfe",
+   "title": "Intern, Digital Media Marketing Residence Address Builders Ltd. Banani Deadline 04 Jan 2027 Experience NA Banani NA Deadline: 04 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1563914?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "রেসিডেন্স অ্যাড্রেস বিল্ডার্স লিমিটেডে ইন্টার্ন নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-05T21:43:20+06:00"
+  },
+  {
+   "id": "aad00f9a2933",
+   "title": "Project Engineer (Real Estate) Suvastu Properties Ltd. Dhaka Deadline 10 Dec 2026 Experience 12 to 15 years Dhaka 12 to 15 years Deadline: 10 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1561217?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "সুবাস্তু প্রপার্টিজ লিমিটেডে প্রজেক্ট ইঞ্জিনিয়ার নিয়োগ",
+   "category": "প্রকৌশল",
+   "deadline": "",
+   "first_seen": "2026-12-05T21:43:20+06:00"
+  },
+  {
+   "id": "3143ff689351",
+   "title": "Associate, Digital Media Marketing Residence Address Builders Ltd. Banani Deadline 04 Jan 2027 Experience NA Banani NA Deadline: 04 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1563894?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "রেসিডেন্স অ্যাড্রেস বিল্ডার্স লিমিটেডে অ্যাসোসিয়েট নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-05T21:43:20+06:00"
+  },
+  {
+   "id": "7b153cc6639a",
+   "title": "Security Personnel Banani Society Banani Deadline 04 Jan 2027 Experience NA Banani Education Secondary, SSC, HSC NA Deadline: 04 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1563854?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "সিকিউরিটি পার্সোনেল পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-05T21:43:20+06:00"
+  },
+  {
+   "id": "95afc1abca96",
+   "title": "Call Center / Customer Service Vita Foods Mirpur 6 Deadline 15 Dec 2026 Experience NA Mirpur 6 NA Deadline: 15 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1563882?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "কল সেন্টার / কাস্টমার সার্ভিস প্রতিনিধি পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-05T21:43:20+06:00"
+  },
   {
    "id": "90a49d63fa49",
    "title": "চাকরির সুযোগ দিচ্ছে সীমান্ত ব্যাংক, আবেদন অনলাইনে",
