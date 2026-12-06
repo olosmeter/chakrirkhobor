@@ -1,8 +1,85 @@
 {
- "updated": "2026-12-06T03:44:28+06:00",
- "count": 2503,
+ "updated": "2026-12-06T06:57:04+06:00",
+ "count": 2510,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "75df1d2fe491",
+   "title": "আইপিডিসি ফাইন্যান্সে নিয়োগ, ১৮ বছর হলেই আবেদন",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xTGdDaVNobHo4SGk1TWNWRlZWQWF3UzJhUWdfRzlwWTdGTGFxbTNrOVl4YkFNbVpRWi1KakVqOXVEQXUyc0VBdG5NTk1tUEpjMDV3ZktGd0xEbEF2R2c?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "আইপিডিসি ফাইন্যান্সে নিয়োগ",
+   "category": "ব্যাংক",
+   "deadline": "",
+   "first_seen": "2026-12-06T06:57:04+06:00"
+  },
+  {
+   "id": "381258899f4e",
+   "title": "জাপানে চাকরির সুযোগ পাচ্ছেন আনসার-ভিডিপির সদস্যরা",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNSHNrRGNpVlFXXzY0S0xzZlg4UVVVSzhlZUtTaEY0R2xLSkMzdmpPSDNFeDlpRWJJUHA4UW40a0QzbGRzWkFoQVRiYUNKWTgwSnpv?oc=5",
+   "source": "ঢাকা পোস্ট",
+   "type": "govt",
+   "title_bn": "জাপানে আনসার-ভিডিপির সদস্যদের চাকরির সুযোগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-06T06:57:04+06:00"
+  },
+  {
+   "id": "b237fec3292f",
+   "title": "Area Sales Manager / Senior Sales Executive DAMA AUTOMOBILE CO. LTD Anywhere in Bangladesh Deadline 31 Dec 2026 Experience 1 to 2 years Anywhere in Bangladesh 1 to 2 years 31 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1562588?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "এরিয়া সেলস ম্যানেজার পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-06T06:57:04+06:00"
+  },
+  {
+   "id": "dc03cd41ad45",
+   "title": "Sales Executive Gifzi BD Khulshi Deadline 11 Dec 2026 Experience At least 1 years Khulshi At least 1 years Deadline: 11 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1564050?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "সেলস এক্সিকিউটিভ পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-06T06:57:04+06:00"
+  },
+  {
+   "id": "e0e29b51170d",
+   "title": "Client Relationship Manager China BD Dhaka, Khulna Deadline 15 Dec 2026 Experience At least 1 years Dhaka, Khulna Education HSC Master of Business Management (MBM) At least 1 years Deadline: 15 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1564048?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "ক্লায়েন্ট রিলেশনশিপ ম্যানেজার পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-06T06:57:04+06:00"
+  },
+  {
+   "id": "fbd507d92d37",
+   "title": "Data Entry / Computer Operator Mishti Moni Computer Training Center Gazipur, Gazipur Sadar Deadline 15 Dec 2026 Experience NA Gazipur, Gazipur Sadar Education SSC NA Deadline: 15 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1564043?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "ডেটা এন্ট্রি অপারেটর পদে নিয়োগ",
+   "category": "আইটি",
+   "deadline": "",
+   "first_seen": "2026-12-06T06:57:04+06:00"
+  },
+  {
+   "id": "5b2ce7144a71",
+   "title": "Student Counselor – Japan Next Drive Co Limited Vatara Deadline 15 Dec 2026 Experience NA Vatara NA Deadline: 15 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1564042?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "স্টুডেন্ট কাউন্সেলর পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-06T06:57:04+06:00"
+  },
   {
    "id": "118d3a05ce9e",
    "title": "ব্রিটিশ হাইকমিশনে চাকরি, মাসিক বেতন প্রায় আড়াই লাখ টাকা",
