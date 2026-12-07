@@ -1,8 +1,140 @@
 {
- "updated": "2026-12-07T06:57:13+06:00",
- "count": 2658,
+ "updated": "2026-12-07T10:03:04+06:00",
+ "count": 2670,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "998de4fb5e25",
+   "title": "০৪ পদে চট্টগ্রাম রেঞ্জ ডিআইজি কার্যালয় নিয়োগ বিজ্ঞপ্তি ২০২৬ DIGCTG Job Circular 2026",
+   "url": "https://bdgovtjob.net/digctg-job-circular/",
+   "source": "BD Govt Job",
+   "type": "private",
+   "title_bn": "চট্টগ্রাম রেঞ্জ ডিআইজি কার্যালয় নিয়োগ বিজ্ঞপ্তি",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-07T10:03:04+06:00"
+  },
+  {
+   "id": "b1b74b8775ac",
+   "title": "ঢাকা ইলেকট্রিসিটি সাপ্লাই পিএলসি (ডেসকো) নিয়োগ বিজ্ঞপ্তি ২০২৬",
+   "url": "https://bdgovtjob.net/dhaka-electric-supply-company-limited-desco-job-circular/",
+   "source": "BD Govt Job",
+   "type": "govt",
+   "title_bn": "ঢাকা ইলেকট্রিসিটি সাপ্লাই পিএলসি (ডেসকো) নিয়োগ বিজ্ঞপ্তি",
+   "category": "প্রকৌশল",
+   "deadline": "",
+   "first_seen": "2026-12-07T10:03:04+06:00"
+  },
+  {
+   "id": "928afcdd98ee",
+   "title": "চাকরি দিচ্ছে যমুনা ইলেকট্রনিক্স, ঢাকাসহ ১৫ জেলায় নিয়োগ",
+   "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxPMENPY0hPNlQtVnFxUkp6Zm5JVnZYQ2xGYU5HVWEtdGZCcTh5R0kzWlRUdU55N2UzOXpmaW1LTWNBbXdoNFdXUzN0QnJpSU1aM3RlUzFkY1l5bDlKZmJSbS01WU1mTXhlUHlQWjN3ZjNHSDRsczFhRDVsQjZfNnVXVWdrNUtuRVpfa1JicjVaY29GZHlhTmlZbDFNeWNvbFd4cTRpTkhOeHZab0dQNlVTRGRaaklOQndLZ2tua3VTZHBCMExVRkZ0X0YtZGx2MTN6ZW5tRldwd0pUNDd2MzF0ak5ycG41TzBOaEJBVl9QMm9vcFM3ZHZ3TGl0ZzVaeFZiUFhFUUN4MkN3em15aTlJTnZfV29yc2NNcWlzR1hDNW0xM3lUbmlEY3I4NGZSZGJydkwtNmFIZTRKX1o1X2RiZTdFVHFsUENyTnY3Tk5DcGhsdjRJeVkxb1dUUVZtRHljU0NOQmRvZUhPUkJMVkpoR1gxY0hOUkk2MnFKTWhzVEx0TmljcDRpUDRORkJFb0o2LXA1MDkxUUNDa2FUUXpKSk9KR2kyaG9rX3dJREExMGdhZ2pCenNiUTF5aWozelhEN3F1VWtfVjEtcnBCOUVmM210N2JQNkFkeFpodDQ3UThsWERqOHJicUlwV0NvbUIyS2RqZU5vLTEwUklzem53aTZzUUpubWJnYVJyMXc2ZmJ0aG1jdlNyellxY1ZtYUZ4UU1lc1lPeXAxTlNTOHcyQlNMYVo3Z1psOEpwaURncXE0YWp5SF9mMg?oc=5",
+   "source": "বাংলা ট্রিবিউন",
+   "type": "private",
+   "title_bn": "যমুনা ইলেকট্রনিক্স নিয়োগ বিজ্ঞপ্তি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-07T10:03:04+06:00"
+  },
+  {
+   "id": "fb7bb08a0299",
+   "title": "১৬৯ জনকে চাকরি দেবে ডাক অধিদপ্তর, অষ্টম-এসএসসি পাসেই আবেদন",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PWS1RNkhKUHhuaFNVT0d4LVZubFVOdTFfRGxEcG5IM3VmYmpGSVhPRU9xQ3JsMmFtX2hobFhYdUxTNGNjeVlKODFMZWNMd0pS?oc=5",
+   "source": "কালবেলা",
+   "type": "govt",
+   "title_bn": "ডাক অধিদপ্তর নিয়োগ বিজ্ঞপ্তি",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-07T10:03:04+06:00"
+  },
+  {
+   "id": "47abc2d7bdef",
+   "title": "এইচএসসি পাসেই নিয়োগ দিচ্ছে ব্র্যাক, আবেদন শেষ ৯ ডিসেম্বর",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iSUdzcEVWbUkwVEh1VmxYUVZiQklib3JyLVFCVUVEZXVieDBXYlRNOHNYdVJoTU1HeDhDX2xwd09YUlA2THZ4cFdka0s4aW54?oc=5",
+   "source": "কালবেলা",
+   "type": "private",
+   "title_bn": "ব্র্যাক নিয়োগ বিজ্ঞপ্তি",
+   "category": "এনজিও",
+   "deadline": "",
+   "first_seen": "2026-12-07T10:03:04+06:00"
+  },
+  {
+   "id": "f5aed8c616c0",
+   "title": "Program Officer",
+   "url": "https://hotjobs1.bdjobs.com/heifer-international-bangladesh/heifer148.html",
+   "source": "Bdjobs",
+   "type": "private",
+   "title_bn": "প্রোগ্রাম অফিসার পদে নিয়োগ বিজ্ঞপ্তি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-07T10:03:04+06:00"
+  },
+  {
+   "id": "e6e9b2de57fa",
+   "title": "Director, Finance",
+   "url": "https://hotjobs1.bdjobs.com/edotco-bangladesh-co-ltd-/edotco214.html",
+   "source": "Bdjobs",
+   "type": "private",
+   "title_bn": "ডাইরেক্টর, ফিন্যান্স পদে নিয়োগ বিজ্ঞপ্তি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-07T10:03:04+06:00"
+  },
+  {
+   "id": "f94f5855d201",
+   "title": "Project Engineer",
+   "url": "https://hotjobs1.bdjobs.com/jbs-holdings-ltd-/jbsholding65a.html",
+   "source": "Bdjobs",
+   "type": "private",
+   "title_bn": "প্রজেক্ট ইঞ্জিনিয়ার",
+   "category": "প্রকৌশল",
+   "deadline": "",
+   "first_seen": "2026-12-07T10:03:04+06:00"
+  },
+  {
+   "id": "a75f99cea707",
+   "title": "Head of Construction",
+   "url": "https://hotjobs1.bdjobs.com/jbs-holdings-ltd-/jbsholding63a.html",
+   "source": "Bdjobs",
+   "type": "private",
+   "title_bn": "হেড অব কনস্ট্রাকশন",
+   "category": "প্রকৌশল",
+   "deadline": "",
+   "first_seen": "2026-12-07T10:03:04+06:00"
+  },
+  {
+   "id": "0882bff90c7d",
+   "title": "Dy. Manager / Manager – BOQ",
+   "url": "https://hotjobs1.bdjobs.com/jbs-holdings-ltd-/jbsholding64a.html",
+   "source": "Bdjobs",
+   "type": "private",
+   "title_bn": "ডেপুটি ম্যানেজার / ম্যানেজার - বিওকিউ",
+   "category": "প্রকৌশল",
+   "deadline": "",
+   "first_seen": "2026-12-07T10:03:04+06:00"
+  },
+  {
+   "id": "23189b18b72e",
+   "title": "IELTS Instructor GLOBELINK IMMIGRATION PanthaPath Deadline 17 Dec 2026 Experience 4 to 5 years PanthaPath 4 to 5 years Deadline: 17 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1564494?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "আইইএলটিএস ইন্সট্রাক্টর",
+   "category": "শিক্ষা",
+   "deadline": "",
+   "first_seen": "2026-12-07T10:03:04+06:00"
+  },
+  {
+   "id": "3b93c6ed73e8",
+   "title": "Marketing Executive IdealSkyTours Dhaka Deadline 17 Dec 2026 Experience 0 to 2 years Dhaka 0 to 2 years Deadline: 17 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1564493?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "মার্কেটিং এক্সিকিউটিভ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-07T10:03:04+06:00"
+  },
   {
    "id": "bba351928fe9",
    "title": "সরাসরি সাক্ষাৎকারে নিয়োগ দেবে আবুল খায়ের গ্রুপ",
