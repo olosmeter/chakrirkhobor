@@ -1,8 +1,63 @@
 {
- "updated": "2026-12-08T19:11:47+06:00",
- "count": 2984,
+ "updated": "2026-12-08T22:01:14+06:00",
+ "count": 2989,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "7e80f3d121ea",
+   "title": "প্রাণ গ্রুপে জনবল নিয়োগ, লাগবে না অভিজ্ঞতা",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95LUpkOTd3OFlnWnFOeTFaSjNPcWhVa3RtbmxVSHVOa2ItUUlzaklTRWpnSUlST2RpV3NnVFMwSWpjSVJiQXJNVDJvc3ZVZEFfZTh6alJwR3BUTDRpSVE?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "প্রাণ গ্রুপে বিশাল নিয়োগ বিজ্ঞপ্তি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-08T22:01:14+06:00"
+  },
+  {
+   "id": "1efc0a5d9d65",
+   "title": "ট্রাস্ট ব্যাংকে নিয়োগ, ২৪ বছর বয়স হলেই আবেদন",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96ZUlpVXN1ZGdNVl9pSHVFbHB2WERGX3V2ZkFOY1pEbmJpSi0xOVdOYWtSaWxoVi0zbUl6dUZxM0RqWlk3dU90Ni1FY2w2V21VM0VneFlJUGxLS3pCRFE?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "ট্রাস্ট ব্যাংকে নিয়োগ বিজ্ঞপ্তি",
+   "category": "ব্যাংক",
+   "deadline": "",
+   "first_seen": "2026-12-08T22:01:14+06:00"
+  },
+  {
+   "id": "2f250123bc95",
+   "title": "২৯০ জনকে নিয়োগ দেবে আশা, অভিজ্ঞতা ছাড়াই চাকরির সুযোগ",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fSlBhVmRiellCeG0yRHRoTnh0Tmo3N0phN19UWUZjX1hEYWd6N0FMMXp5TGV4WHlsbGVqdUduaWZONDNrUkc1MTJTUzBheUF4YWt6cWtjWGJyZWRDN0E?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "আশা-তে ২৯০ জনের নিয়োগ বিজ্ঞপ্তি",
+   "category": "এনজিও",
+   "deadline": "",
+   "first_seen": "2026-12-08T22:01:14+06:00"
+  },
+  {
+   "id": "1977b891ad1a",
+   "title": "Studio Project Manager Black Box Studio Aftabnagar Deadline 07 Jan 2027 Experience At least 2 years Aftabnagar At least 2 years Deadline: 07 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1565420?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "স্টুডিও প্রজেক্ট ম্যানেজার পদে নিয়োগ বিজ্ঞপ্তি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-08T22:01:14+06:00"
+  },
+  {
+   "id": "28f822a1b9bc",
+   "title": "AGM - Production, Sewing A Reputed Multinational Company Savar EPZ Deadline 31 Dec 2026 Experience 10 to 15 years Savar EPZ Education Bachelor of Arts (BA) Bachelor of Science (BSc) 10 to 15 years Deadline: 31 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1565406?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "এজিএম - প্রোডাকশন, সেলাই পদে নিয়োগ বিজ্ঞপ্তি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-08T22:01:14+06:00"
+  },
   {
    "id": "834b6d39cf0b",
    "title": "বিআরটিসিতে অপারেটর পদে চাকরি, নারীদের সুযোগ",
@@ -383,8 +438,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211841",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "লেকচারার - অর্থোডন্টিক্স",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -394,8 +449,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211840",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "অন্যান্য",
+   "title_bn": "সহকারী অধ্যাপক - অর্থোডন্টিক্স",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -405,8 +460,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211839",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "অন্যান্য",
+   "title_bn": "সহযোগী অধ্যাপক - অর্থোডন্টিক্স",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -416,8 +471,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211838",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "অন্যান্য",
+   "title_bn": "অধ্যাপক - অর্থোডন্টিক্স",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -427,8 +482,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211837",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "অধ্যাপক - প্রোস্টেডন্টিক্স",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -438,8 +493,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211836",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "সহযোগী অধ্যাপক - প্রোস্টেডন্টিক্স",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -449,8 +504,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211835",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "সহকারী অধ্যাপক - প্রোস্টেডন্টিক্স",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -460,8 +515,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211834",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "লেকচারার - প্রোস্টেডন্টিক্স",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -471,7 +526,7 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211833",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "মেডিকেল অফিসার - প্রোস্টেডন্টিক্স",
    "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -482,7 +537,7 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211832",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "মেডিকেল অফিসার - ডেন্টাল পাবলিক হেলথ",
    "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -493,8 +548,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211831",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "লেকচারার (ডেন্টাল) - ডেন্টাল পাবলিক হেলথ",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -504,8 +559,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211830",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "সহকারী অধ্যাপক (ডেন্টাল) - ডেন্টাল পাবলিক হেলথ",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
