@@ -1,8 +1,41 @@
 {
- "updated": "2026-12-08T22:01:14+06:00",
- "count": 2989,
+ "updated": "2026-12-09T00:56:19+06:00",
+ "count": 2986,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "3027788a3a82",
+   "title": "এক লাখ স্বাস্থ্যকর্মী নিয়োগ দ্রুত বাস্তবায়নের নির্দেশ প্রধানমন্ত্রীর",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15UUhrMW9YQjlnT1l2MXEySXluanFrWkxEcWNLNndvQTVXVXJlRGgxQlBEaFNNbVI0NnMzWDdKTldiWUtvblNRanJqMWNhVTIzOTFr?oc=5",
+   "source": "যুগান্তর",
+   "type": "private",
+   "title_bn": "এক লাখ স্বাস্থ্যকর্মী নিয়োগ দ্রুত বাস্তবায়নের নির্দেশ",
+   "category": "স্বাস্থ্য",
+   "deadline": "",
+   "first_seen": "2026-12-09T00:56:19+06:00"
+  },
+  {
+   "id": "ef0f30b12544",
+   "title": "তিন জেলায় নতুন ডিসি নিয়োগ: Daily Naya Diganta (দৈনিক নয়া দিগন্ত)",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5icjJFekZfZUYyWFQ1emI3MmE2RkE5R3lyOWc2SGVKWmU5dWNvbUJiX3VuNm52NkZRUEFQTjVvaWljUmduT1ZpTU02cGRzMmtMaTZDa2xLSlVvbEVyN29Z?oc=5",
+   "source": "নয়া দিগন্ত",
+   "type": "private",
+   "title_bn": "তিন জেলায় নতুন ডিসি নিয়োগ",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-09T00:56:19+06:00"
+  },
+  {
+   "id": "3243aebb61ed",
+   "title": "পিএসসির বাইরে গিয়ে দ্রুত শিক্ষক নিয়োগে জোর",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iMWRfSEZFUjFOc2lWY0tKd1ZaNk5DOWhTRUhnNkQ3eUtHQXdxMW5JclFxTWtQcmd0MHZCbEFnXzRBSWhzWU51SmNVMkFlV1JpS21lNGVkYUF4bk9QRW53TlpINXQyUkE?oc=5",
+   "source": "আমাদের সময়",
+   "type": "govt",
+   "title_bn": "পিএসসির বাইরে গিয়ে দ্রুত শিক্ষক নিয়োগে জোর",
+   "category": "শিক্ষা",
+   "deadline": "",
+   "first_seen": "2026-12-09T00:56:19+06:00"
+  },
   {
    "id": "7e80f3d121ea",
    "title": "প্রাণ গ্রুপে জনবল নিয়োগ, লাগবে না অভিজ্ঞতা",
@@ -570,8 +603,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211829",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "অ্যাসোসিয়েট প্রফেসর (ডেন্টাল পাবলিক হেলথ)",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -581,8 +614,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211828",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "অ্যাসোসিয়েট প্রফেসর (ডেন্টাল পাবলিক হেলথ)",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -592,8 +625,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211827",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "প্রফেসর (ডেন্টাল পাবলিক হেলথ)",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -603,7 +636,7 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211826",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "মেডিকেল অফিসার - ওরাল অ্যান্ড ম্যাক্সিলোফেসিয়াল সার্জারি",
    "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -614,8 +647,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211825",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "লেকচারার - ওরাল অ্যান্ড ম্যাক্সিলোফেসিয়াল সার্জারি",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -625,8 +658,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211824",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "অন্যান্য",
+   "title_bn": "অ্যাসিস্ট্যান্ট প্রফেসর - ওরাল অ্যান্ড ম্যাক্সিলোফেসিয়াল সার্জারি",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -636,8 +669,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211823",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "অন্যান্য",
+   "title_bn": "অ্যাসোসিয়েট প্রফেসর - ওরাল অ্যান্ড ম্যাক্সিলোফেসিয়াল সার্জারি",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -647,8 +680,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211822",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "অন্যান্য",
+   "title_bn": "প্রফেসর - ওরাল অ্যান্ড ম্যাক্সিলোফেসিয়াল সার্জারি",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -658,8 +691,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211821",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "লেকচারার (ডেন্টাল) - পেডিয়াট্রিক ডেন্টিস্ট্রি",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -669,7 +702,7 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211820",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "মেডিকেল অফিসার - পেডিয়াট্রিক ডেন্টিস্ট্রি",
    "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -680,8 +713,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211819",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "অ্যাসিস্ট্যান্ট প্রফেসর (ডেন্টাল) - পেডিয়াট্রিক ডেন্টিস্ট্রি",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -691,8 +724,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211818",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "অ্যাসোসিয়েট প্রফেসর (ডেন্টাল) - পেডিয়াট্রিক ডেন্টিস্ট্রি",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -702,8 +735,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211817",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "প্রফেসর - পেডিয়াট্রিক ডেন্টিস্ট্রি",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -713,7 +746,7 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211816",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "মেডিকেল অফিসার - পিরিয়ডন্টোলজি এবং ওরাল প্যাথলজি",
    "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -724,8 +757,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211815",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "লেকচারার - পিরিয়ডন্টোলজি ও ওরাল প্যাথলজি",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -735,8 +768,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211814",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "সহকারী অধ্যাপক - পিরিয়ডন্টোলজি ও ওরাল প্যাথলজি",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -746,8 +779,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211813",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "সহযোগী অধ্যাপক - পিরিয়ডন্টোলজি ও ওরাল প্যাথলজি",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -757,8 +790,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211812",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "প্রফেসর - পিরিয়ডন্টোলজি ও ওরাল প্যাথলজি",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -768,8 +801,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211811",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "প্রফেসর - জেনারেল মেডিসিন",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -779,8 +812,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211810",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "সহকারী অধ্যাপক - জেনারেল মেডিসিন",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -790,7 +823,7 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211809",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "মেডিকেল অফিসার - জেনারেল মেডিসিন",
    "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -801,8 +834,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211808",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "লেকচারার - জেনারেল মেডিসিন",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -812,8 +845,8 @@
    "url": "https://www.jagojobs.com/medical-pharmaceuticals/211807",
    "source": "JagoJobs",
    "type": "private",
-   "title_bn": "",
-   "category": "শিক্ষা",
+   "title_bn": "লেকচারার - জেনারেল অ্যান্ড ডেন্টাল ফার্মাকোলজি",
+   "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -823,7 +856,7 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHLVdYUGhPUzR1eUp2R1VOUWtDT1F5dklVRGdxaXN2VldjaVFpcWVZVmZhbnktcWdtbjdvaUhZLWh1ZUs2eEdIQkE1TURZM1g1czRj?oc=5",
    "source": "যুগান্তর",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "ম্যানেজার নিয়োগ দেবে নগদ",
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -834,19 +867,8 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JVmE5R3NaRUR3YkxsMHlPSWhRaDBuU3pDVmIwYXJSX1FqTkZZeVJaTFEzdWViSzV1am5za21WZm9hN1Fvd094dzh2eFJiQlgtMTRz?oc=5",
    "source": "যুগান্তর",
    "type": "govt",
-   "title_bn": "",
-   "category": "স্বাস্থ্য",
-   "deadline": "",
-   "first_seen": "2026-12-08T19:11:47+06:00"
-  },
-  {
-   "id": "bf1559b567dd",
-   "title": "ভারতীয় ড্রোনের অনুপ্রবেশ সরকার সিরিয়াসলি নিয়েছে: তথ্য উপদেষ্টা",
-   "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxOc0dmZHRDd2tMQWRXTjVSOGdwaHlObjBMOHg4RWt1bjBXTmtWZ0YxeDExNGdPdl9fcEJadVJ5LUQxenRza0lqaDVkNXJ0aUJxM3AxVHFrajhkQ3VndU1rdExCVVBaMXZJcVFvZ0syZDJUMklmRy16U2R5bzljd29Jd0VnN245a3VTWUh1SG5DMndJTGdxdFp5WUF0OTAwSW5jaklWejlyM0lvdHhEd2x5Ulc2aWJrdmtzQ1JoTHdrTlRBNWZhNktHcndYUlJwcXFnU0QtN2RtZ2tNODNpZHlSM3E5ck1vWUhxUTdpdHhtYmZycVRSRk9iQnJJYUliWU5zaVNNT0M1dmxkakstdm90WUtyOWxkaGlVbGdOdWpCZ2o2a2N0WExXUk5fNjhNR29iYkRSaHlzR2Z1UElFMVM3bnJfMUNBVWdWZ3hGNnBkMWtHRXFkSlB6aUREWG5KRzkwRExlSXRWZzlmaWw1VjMxeWZXbmVwQ05fVEotZXZoNzFVOXBlMF8ySFpCVUU1U01QUzAxOHVXeFQxNzNDQjNwRzVRWkJkaTJYUlFadEYxOVhHbEpEX2Rib2dEMHRxSWp2TElOMTNXcUNQU1RBbExoZGxyV3Y1ay0zeEF6bHB6VHY1Zk9Mb3c2eVpVNlRGYmpSajNha0o1NEZURXE2Q0VWejEtYV9fOG5HWTdEcGdLTUxabnBmOUNmcGRaQkZVTnpPWXJQM1haVkNBbVg2SXNUVGQxbDViNDJ2RHZ4RHhVa05uNExSSFp0aNIBzgRBVV95cUxNeDNzcVJsWUZvR1l4dE4ydkh3Qmpfd3Rtc0NvTEJqTkxEVmtxdWh1ejluc3g2VXZfcjRzT1k5LVJPYlliWENWdWlFc2NKSWJ3VnpuSFhnOVNxZ09KV2xHSkNKa2F3U0ZkVkxUbmNLZktKbUs4S1MxR1c0M08teDhWVVZsY3JGdk9IdEUybkhnbnpFZmZNTFJVcC1xVXRac1R2Q0ZBMnVJcDVOVXA5LVdkUHhlZWVYYlVJV2VlMHRDNWhKOU9iLXhaRW9FTHJrYTdYbGx4SGRlM2YtODlJNHBtWU9Yc2VuU3NoQUoxRHVNNUlXNGJoZVVYdF9NZnBadnpreE5pcnNRVDBrZFROSnR2TnRvY0pGX1YtcjhZMVBLcDNlSW5xMHRMWFZyOGExSC1QRnZfOGw2NVl5UDByRGU5UU5qMVA3Tzg4OFJOZ0g5blJWRVJJbDB4ODc4c0NFdVRzR1ZNM1U5QlF4WWgzVGVMRDRmZjB6RVZfa1hUalFyTElHUU54YjBEd1BDcUN6UmpmaW85SVZYZWFLVU9NaWJoSEdOMDV2U1VwWHRfU2M5ZU9TOXFOVjB1c1pNcHgzRjJYc1MzZDNUU25tblNhRk5OUU5wOHlUcHM4dWhhTkduQS1QR2Z0MGpENTlmVHU0aWlSaldyeFE5bjg0WEVmZ010c2ZleElTa0pTTTBDT3lPWklLZFNQb0VZdlJub0VYNXM1NDBRVEdxU3YyR25qOEVpNE1pSmRlQUl3ODlTeGdGOEVKbndjS19yWGFoZWY1QQ?oc=5",
-   "source": "ইত্তেফাক",
-   "type": "private",
-   "title_bn": "",
-   "category": "অন্যান্য",
+   "title_bn": "স্বাস্থ্য প্রকৌশল অধিদপ্তরে ১১২ পদে চাকরি",
+   "category": "প্রকৌশল",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -856,7 +878,7 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iWnA5U1lPWlV2NXZhSTRqcm9fRVV0UjFHMlN4cmRXdXMzTVZfYk9JVHp3c1FWYnQ0bTlpNHBjZ3ltRUs0UktRMGlZTlJCODlwb0lxYWN6UlMtczhEeWc?oc=5",
    "source": "জাগো নিউজ",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "আরএফএল গ্রুপে এমটিও পদে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -867,7 +889,7 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YaWhLd3lhV1B1RkFWYThNQTBCVDFrTVA4Q3MyM2lpN3NfaGdYMkFQdk1kVUdQc2VVMVlka2N2WXplWHQ5bnRoV3N5Smh4Nkh0Y3FPN3ctU0dFeGczeUE?oc=5",
    "source": "জাগো নিউজ",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "নগদ লিমিটেডে ম্যানেজার নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -878,8 +900,8 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xOHI3S0ZURTItcFdiUHJ1ajhrYXRtRDQ5VnZrUEJpWHhvZjA2aGlEWGVFektwOXppU2pmMkRUb21YVFU5STYzVmZua2g0eWlFR1ZZTkpFWWVGZmxfZGc?oc=5",
    "source": "জাগো নিউজ",
    "type": "private",
-   "title_bn": "",
-   "category": "অন্যান্য",
+   "title_bn": "অ্যাকশনএইডে নিয়োগ বিজ্ঞপ্তি",
+   "category": "এনজিও",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -889,7 +911,7 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1COTU2a3hEVF9KOG1Qbk5Xb2pfaDBnVWFaUmxYUlZzSDlabE04eXNnM2MxQi1oMjJfWlhrWS1FeEU1aHh6UDd6b2JuTHVvOGphNVBVZy1XTi1XaEtVZ0E?oc=5",
    "source": "জাগো নিউজ",
    "type": "govt",
-   "title_bn": "",
+   "title_bn": "এসএসসি পাসে সরকারি চাকরির সুযোগ",
    "category": "সরকারি",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -900,8 +922,8 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Xa0MyV0EwLVZNcDVZbEJNa29jTTdHVnJNeEJDYVRsSXNWc2ZxNWZSWHJWRUZTVUoyOFViTlNmY0N1MUw0eWJheXIzVFZWbnExSFhUWUNlTmNPYkI2X0E?oc=5",
    "source": "জাগো নিউজ",
    "type": "private",
-   "title_bn": "",
-   "category": "অন্যান্য",
+   "title_bn": "আইপিডিসি ফাইন্যান্সে নিয়োগ",
+   "category": "ব্যাংক",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -911,30 +933,8 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04YjhZWnRZTWN3TlhRMFdmYVplU0hWV1B3WmltN3d0M2ZFM3Z4cFpfazFjeHpxak9qS3BzVkEwUjNveWQ2MktUVFoxN3FXeVhoLS1OYU5COFQyMjAzaHc?oc=5",
    "source": "জাগো নিউজ",
    "type": "govt",
-   "title_bn": "",
+   "title_bn": "পটুয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ে ২৪ কর্মকর্তা নিয়োগ",
    "category": "শিক্ষা",
-   "deadline": "",
-   "first_seen": "2026-12-08T19:11:47+06:00"
-  },
-  {
-   "id": "1543c282e4e2",
-   "title": "গঙ্গা চুক্তির মেয়াদ আর ৪ দিন, নতুন চুক্তি নিয়ে যা বললেন তথ্য উপদেষ্টা",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JNFo3THNwNWJZbTFvbnBpVDRiNTR1U3JRcm9xcm9Bak1CWC1Ea3ZqVUdhalRIOUhjZHhEM3JlekNlekZWS2F6aWVOTzZjWDhlQUNSSzVMTUx0M2hUUklBRm9pLXkxU2o3?oc=5",
-   "source": "জাগো নিউজ",
-   "type": "private",
-   "title_bn": "",
-   "category": "অন্যান্য",
-   "deadline": "",
-   "first_seen": "2026-12-08T19:11:47+06:00"
-  },
-  {
-   "id": "76e17a834a8f",
-   "title": "ভারতীয় ড্রোনের অনুপ্রবেশ বিষয়ে সরকারের অবস্থান জানালেন তথ্য উপদেষ্টা",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2Ym9tTVRjb1hBN2dhSEswN0g3eGhEMDhYbWZsYW9xWUJIT1UzZUg3NV9vSUR4TmpYY2ZsYWR4T3BFbUV6TjBQbXV3azY5bzdaWTIzRVJR?oc=5",
-   "source": "বিডিনিউজ২৪",
-   "type": "private",
-   "title_bn": "",
-   "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -944,19 +944,8 @@
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGSHFZYXVydENJSjFVNHh4YWtmRjlDYmZ2cU1Tc0pHZ0NPZEppVnN5N0hVTGlsYW9nSzRFemZHRU8xX3FKQl9WRnJ0VDVwRXh3ajBjeXNadw?oc=5",
    "source": "ঢাকা পোস্ট",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "আকিজ গ্রুপে ৮ জেলায় নিয়োগ",
    "category": "অন্যান্য",
-   "deadline": "",
-   "first_seen": "2026-12-08T19:11:47+06:00"
-  },
-  {
-   "id": "65d8eb294a84",
-   "title": "পিএসসি সংস্কার ও নিয়োগে দলীয়করণ বন্ধে ১৩ দফা দাবি রাবি শিবিরের",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BY1JjQTRkQnVCQnhwd3Y4M0NLZjZkNnl3WDBGaDFzVXFRV0FUN2J1aTRiMmw5WG56SEZjSzduVlZnTDhHUm1IN2Y2YTY?oc=5",
-   "source": "মানবজমিন",
-   "type": "govt",
-   "title_bn": "",
-   "category": "সরকারি",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -966,7 +955,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FLWFheWdNRHhjeWRlV3JORjBSWUdZT1VlQmxhTWFsdGxFeHFvVnhSNFo5bEtjR0VFY205OHFHTDRWRFRhYTd3RmdDRXAxbXo4THdsRUZ0TnY2ejNQY0pDR2I4TnloeDDSAWxBVV95cUxOWnFYbEVoalNMcWFXZ0RDUTNTU0tKcFdUcnFGSll0b1BDVmhPSDBfc0NNMHlBUnpFNmJYV2JrWTJtdjNMRjdBUGIzTjlDU1B5dV9DWDdxcjFyOHcxbUNMaktvUmVEM24tYjRJblU?oc=5",
    "source": "আজকের পত্রিকা",
    "type": "govt",
-   "title_bn": "",
+   "title_bn": "কর পরিদর্শন পরিদপ্তরে চাকরি",
    "category": "সরকারি",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -977,7 +966,7 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GN254S0RvWHA1eXNsR2tMWWh3MlV5NUo0RFkyMHF1RjJIdWRHemNpV181RjA5LTYxLXA0OWQ5anFiang2OTBiWm12Vl9EZlNhSTNPakQxQmhnYzBmZTVzZdIBZkFVX3lxTE9weXRsc2d4LUxfa050WldqeFBYUWRIWXdmSXpnLVpoU2tILVlOLThJUUdlaEZXRHU3RnFlME5xYVE4YkFfWG54d2RvQms3Sy1tUUR0aWpmczhxZGlpSTJwMWhsaWtrZw?oc=5",
    "source": "আজকের পত্রিকা",
    "type": "govt",
-   "title_bn": "",
+   "title_bn": "বাংলাদেশ ব্যাংকে ১৫০ পদে ৯ম গ্রেডের চাকরি",
    "category": "ব্যাংক",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -988,19 +977,8 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JdG1vT1RGY2JoX0ZrZE91ZXk3a3o0V0ttUEp4T0VnWmp4NTVCd3BLdzZkTjlfOU1VS2ZOLVlhcVYxdjByRl9mOFRaNTlpWUNSd093Wm5IdWhWWG8zOUVxcm5jQXdfbmvSAWxBVV95cUxPRGZaWHF4UkNib3h6RjhoLXJEUlZNZWdsOEJYaVRFQkYtdnQ2bFQ1MHRFQXhXR0JHSHJuU19Ob25MYi1lQ2JrNnBwdVVyQWdwTFhoZlRrczJ1VE5BV3pGcXg2Z3pPbi1rS0pMY0k?oc=5",
    "source": "আজকের পত্রিকা",
    "type": "private",
-   "title_bn": "",
-   "category": "অন্যান্য",
-   "deadline": "",
-   "first_seen": "2026-12-08T19:11:47+06:00"
-  },
-  {
-   "id": "7f24f7c3f3a8",
-   "title": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোনের অনুপ্রবেশ, যে হুঁশিয়ারি দিলেন তথ্য উপদেষ্টা",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EeXhvekN1aXJ1T0haN3F0NnZHYldqMDhKYWtMVEpMWmVRTWFEdHJMb2dDOWFhQm5aZkJ6cFdURjcwVlRPWUFhdEx0SHZoSk9sU3lwczdUa2E0ZmJ5U1NiUE5KUUFiZw?oc=5",
-   "source": "আমাদের সময়",
-   "type": "private",
-   "title_bn": "",
-   "category": "অন্যান্য",
+   "title_bn": "খুলনা কর আপিল অঞ্চলে ১০ পদে চাকরি",
+   "category": "সরকারি",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -1010,7 +988,7 @@
    "url": "https://hotjobs1.bdjobs.com/healthcare-chemicals-ltd--/hcchemical29.html",
    "source": "Bdjobs",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "সিনিয়র অফিসার, অ্যানালিটিক্যাল R&D",
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -1021,7 +999,7 @@
    "url": "https://hotjobs1.bdjobs.com/nantong-tongzhou-hongfu-yarn-dyed-co---ltd/Nantong1a.html",
    "source": "Bdjobs",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "মার্কেটিং এক্সিকিউটিভ",
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -1032,7 +1010,7 @@
    "url": "https://hotjobs1.bdjobs.com/bangladesh-nari-progati-sangha/bnps91.html",
    "source": "Bdjobs",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "প্রজেক্ট অফিসার",
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -1043,7 +1021,7 @@
    "url": "https://hotjobs1.bdjobs.com/beacon-pharmaceuticals-plc/beacon410.html",
    "source": "Bdjobs",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "এক্সিকিউটিভ / সিনিয়র এক্সিকিউটিভ - PMD",
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -1054,8 +1032,8 @@
    "url": "https://hotjobs1.bdjobs.com/international-development-enterprises--ide-/ide594a.html",
    "source": "Bdjobs",
    "type": "private",
-   "title_bn": "",
-   "category": "আইটি",
+   "title_bn": "ডেটা এনিউমারেটর",
+   "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
   },
@@ -1065,7 +1043,7 @@
    "url": "https://hotjobs1.bdjobs.com/united-international-university--uiu-/uiu128a.html",
    "source": "Bdjobs",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "এক্সিকিউটিভ, লাইব্রেরি",
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -1076,7 +1054,7 @@
    "url": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Security-Officer--SC8--Cox-s-Bazar_JR129096",
    "source": "Bdjobs",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "সিকিউরিটি অফিসার",
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -1087,7 +1065,7 @@
    "url": "https://bdjobs.com/h/details/1565227?ln=1",
    "source": "Bdjobs জব তালিকা",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "ডিজিটাল মার্কেটিং এক্সপার্ট",
    "category": "আইটি",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -1098,18 +1076,7 @@
    "url": "https://bdjobs.com/h/details/1564894?ln=1",
    "source": "Bdjobs জব তালিকা",
    "type": "private",
-   "title_bn": "",
-   "category": "অন্যান্য",
-   "deadline": "",
-   "first_seen": "2026-12-08T19:11:47+06:00"
-  },
-  {
-   "id": "efbe30436012",
-   "title": "Mirpur-11.5.",
-   "url": "https://bdjobs.com/h/Mirpur-11.5.",
-   "source": "Bdjobs জব তালিকা",
-   "type": "private",
-   "title_bn": "",
+   "title_bn": "ব্র্যান্ড প্রেজেন্টার ও কন্টেন্ট ক্রিয়েটর নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -1120,7 +1087,7 @@
    "url": "https://bdjobs.com/h/details/1565365?ln=1",
    "source": "Bdjobs জব তালিকা",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "সেলস এক্সিকিউটিভ নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -1131,7 +1098,7 @@
    "url": "https://bdjobs.com/h/details/1565145?ln=1",
    "source": "Bdjobs জব তালিকা",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "জুনিয়র স্কুল প্রিন্সিপাল নিয়োগ",
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -1142,7 +1109,7 @@
    "url": "https://bdjobs.com/h/details/1565273?ln=1",
    "source": "Bdjobs জব তালিকা",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "সিনিয়র এক্সিকিউটিভ (সেলস অ্যান্ড মার্কেটিং) নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -1153,7 +1120,7 @@
    "url": "https://bdjobs.com/h/details/1565297?ln=1",
    "source": "Bdjobs জব তালিকা",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "সহকারী অধ্যাপক/প্রভাষক (আইন বিভাগ) নিয়োগ",
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -1164,7 +1131,7 @@
    "url": "https://bdjobs.com/h/details/1565217?ln=1",
    "source": "Bdjobs জব তালিকা",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "সিনিয়র এক্সিকিউটিভ / সহকারী ম্যানেজার - ব্র্যান্ড অ্যান্ড অ্যাক্টিভেশন নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -1175,7 +1142,7 @@
    "url": "https://bdjobs.com/h/details/1565281?ln=1",
    "source": "Bdjobs জব তালিকা",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "প্লান্ট ইন-চার্জ নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
@@ -1186,7 +1153,7 @@
    "url": "https://bdjobs.com/h/details/1565236?ln=1",
    "source": "Bdjobs জব তালিকা",
    "type": "private",
-   "title_bn": "",
+   "title_bn": "হেড অব কন্টract ম্যানেজমেন্ট নিয়োগ",
    "category": "প্রকৌশল",
    "deadline": "",
    "first_seen": "2026-12-08T19:11:47+06:00"
