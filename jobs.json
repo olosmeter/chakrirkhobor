@@ -1,8 +1,107 @@
 {
- "updated": "2026-12-09T19:26:55+06:00",
- "count": 3115,
+ "updated": "2026-12-09T22:49:29+06:00",
+ "count": 3124,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "6a6bd1315727",
+   "title": "ভূমি মন্ত্রণালয়ে ৩০২ জনকে নিয়োগ, আবেদন ফি ১১২ টাকা",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YY2dPR25JTmNXODNXaGEwVjExeVNURVZMQVA3Tjh3RF9KenlJYnpaZmlIcU9hbjRoUHdKTk1EQXdBTDJmV1BKQTBLc2NhTEszeGJWejlhOFhuSl90RHQ3X1FDQkgxU19oa0E?oc=5",
+   "source": "কালের কণ্ঠ",
+   "type": "govt",
+   "title_bn": "ভূমি মন্ত্রণালয়ে ৩০২ জনের নিয়োগ",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-09T22:49:29+06:00"
+  },
+  {
+   "id": "a10464c8a78d",
+   "title": "ম্যানেজার নিয়োগ দেবে সিটি ব্যাংক, কর্মস্থল চট্টগ্রাম",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iTEtTcWhvdkVWYzU3eTVxQzlGc3pRd0R4dll5QWVwc2lXc1FVa3JwdjBoT1haZWhNUHJBSC1KeS0wODlzWkw2RUhQTThQZHd2QV9sVDFTWXE4Q0hCVEE?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "সিটি ব্যাংকে ম্যানেজার নিয়োগ",
+   "category": "ব্যাংক",
+   "deadline": "",
+   "first_seen": "2026-12-09T22:49:29+06:00"
+  },
+  {
+   "id": "f9ecea208ed4",
+   "title": "মাদরাসা শিক্ষা অধিদপ্তরের নিয়োগ বিজ্ঞপ্তি, এসএসসি পাসেও আবেদন",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wSXhtVG90QmljQ2VjWUxySjVJV1ZseHh6SkdJTjR0ZTlObXRwSlRTd2pQSVFIbnNtLW8zSThMd0FBNGRNcWJ3NGZHcU9MNUZKMFIxRVlnOTdOcFlfc1E?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "govt",
+   "title_bn": "মাদরাসা শিক্ষা অধিদপ্তরের নিয়োগ বিজ্ঞপ্তি",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-09T22:49:29+06:00"
+  },
+  {
+   "id": "22d8056c13d6",
+   "title": "৪৫ জনের সরকারি চাকরি, কর্মস্থল ঢাকা",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tY0hYd1lRRTVHQ2NZdTBjMUczY3dja2pnbG9lT2ZnaDJCV1hybVhlWU5rb3BjVG95dkRVdkN5ZXRoMTVSb0g2RU9HNmhIQkpfMHlfWElVVEc5cDBRVGc?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "govt",
+   "title_bn": "৪৫ জনের সরকারি চাকরি",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-09T22:49:29+06:00"
+  },
+  {
+   "id": "7476b7351465",
+   "title": "যমুনা ইলেক্ট্রনিক্সে নিয়োগ, বেতন ১ লাখ ৫০ হাজার",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Oald5VzFFcTBPQXh3ZXl4cE01bnZUcXhvVVRmRzNuZW1IWVAyOVpfc05rU2MxWEJXNElFcTlFQkV1cFRDUk5ueGV0Y05fc2VNYmtEbzBsY2FwQ2hLalE?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "যমুনা ইলেক্ট্রনিক্সে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-09T22:49:29+06:00"
+  },
+  {
+   "id": "9a3ffc3dd0e1",
+   "title": "এক লাখ প্রাথমিক স্বাস্থ্যকর্মী নিয়োগ দেবে সরকার",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHSllVX3pvd2Nmc1Q0cG5KRlk3RFJQN2p0by0tX2h3c1o5Sk14VjhwUTl1ODlWRlNYTVVoakN5QTNZZmpneGpuZTByRHRfSjlPOTZ4R0YtZjE1Zw?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "এক লাখ প্রাথমিক স্বাস্থ্যকর্মী নিয়োগ",
+   "category": "স্বাস্থ্য",
+   "deadline": "",
+   "first_seen": "2026-12-09T22:49:29+06:00"
+  },
+  {
+   "id": "5e92bd510076",
+   "title": "স্তন ক্যানসার শনাক্তে বাড়ি বাড়ি যাবেন স্বাস্থ্যকর্মী, নিয়োগ হবে এক লাখ",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BWjFoX0JVdWFuSWJYWnJNVkRVdTV6Zl9MQWVWUHFSbnJVNGVqaklMNjNaYzVOT0MzbjVVbENidDJ0MThXcWVEeWJGRC10Q0UyamhuTS1GX3E?oc=5",
+   "source": "বিডিনিউজ২৪",
+   "type": "private",
+   "title_bn": "স্বাস্থ্যকর্মী নিয়োগ",
+   "category": "স্বাস্থ্য",
+   "deadline": "",
+   "first_seen": "2026-12-09T22:49:29+06:00"
+  },
+  {
+   "id": "efeb65fec7db",
+   "title": "Campus Engagement Officer, Stationery Business Advanced Chemical Industries PLC (ACI) Dhaka Deadline 02 Jan 2027 Experience NA Dhaka Education HSC NA Deadline: 02 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1565902?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "এসিআই পিএলসি-তে ক্যাম্পাস এনগেজমেন্ট অফিসার নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-09T22:49:29+06:00"
+  },
+  {
+   "id": "a5487b5a0309",
+   "title": "Senior Student Counselor / Admissions Manager NOVARIS GLOBAL Malibagh Deadline 19 Dec 2026 Experience At least 4 years Malibagh At least 4 years Deadline: 19 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1565743?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "সিনিয়র স্টুডেন্ট কাউন্সিলর বা অ্যাডমিশন ম্যানেজার",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-09T22:49:29+06:00"
+  },
   {
    "id": "2caf723d4836",
    "title": "ভূমি মন্ত্রণালয়ে ৩০২ পদে নিয়োগ",
