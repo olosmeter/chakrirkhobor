@@ -1,8 +1,151 @@
 {
- "updated": "2026-12-09T07:10:21+06:00",
- "count": 3007,
+ "updated": "2026-12-09T10:24:16+06:00",
+ "count": 3020,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "f551ae977ec8",
+   "title": "৩০২ পদে ভূমি মন্ত্রণালয় নিয়োগ বিজ্ঞপ্তি ২০২৬ Ministry of Land Job Circular 2026",
+   "url": "https://bdgovtjob.net/ministry-of-land-job-circular/",
+   "source": "BD Govt Job",
+   "type": "govt",
+   "title_bn": "ভূমি মন্ত্রণালয় নিয়োগ বিজ্ঞপ্তি",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-09T10:24:16+06:00"
+  },
+  {
+   "id": "b7d7f41a9c58",
+   "title": "৬ পদে মাদ্রাসা শিক্ষা অধিদপ্তর নিয়োগ বিজ্ঞপ্তি ২০২৬ DME Job Circular 2026",
+   "url": "https://bdgovtjob.net/directorate-of-madrasha-education-dme-job-circular/",
+   "source": "BD Govt Job",
+   "type": "govt",
+   "title_bn": "মাদ্রাসা শিক্ষা অধিদপ্তর নিয়োগ বিজ্ঞপ্তি",
+   "category": "শিক্ষা",
+   "deadline": "",
+   "first_seen": "2026-12-09T10:24:16+06:00"
+  },
+  {
+   "id": "f87d1db15795",
+   "title": "ডাক বিভাগে ২৯৫ পদে চাকরি, দেখুন ঘরে বসে আবেদনের নিয়ম",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XQjh1Sm01UTVPQUh4ZjRidjJLd1BRMjRwRFpFdXRxcEZ2UGJvcTN1aTh0UzlfQ1p0QWhjTnZHaFJmNFkzNUJmbk1KSEktYnFTYVJhdDRCN1VfSDdHdFBfaWZtOUpBMVnSAXRBVV95cUxQLXhNNHg2WU1iZGF5aEV0Z2p1SXFmZlc1bmlwalJKUXpIMWd2SVBTOGNXTjlBQXlyX29sSVBaSVI3Z0hrZXJKaF9tejh6N0JwWnBqSEtXTFpGZmJzX05OLXJkUUxPc0hGQVM2RDNIbU51N1RGQQ?oc=5",
+   "source": "প্রথম আলো",
+   "type": "govt",
+   "title_bn": "ডাক বিভাগে নিয়োগ বিজ্ঞপ্তি",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-09T10:24:16+06:00"
+  },
+  {
+   "id": "7d39201c2ead",
+   "title": "প্রিমিয়ার ব্যাংকে অফিসার নিয়োগ, ঢাকায় কাজের সুযোগ",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80UEY4cGZzSDN4T2NwY001R3ZtM01zQ0JUeTBIUHd6NjEwdXdfQlNmYTg4eE1nN0g5VHZjRTV5Sjl3RTVKaDhybHlXVGJHSDBaY0k1UU1xRzd5d0RPUmc?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "প্রিমিয়ার ব্যাংке অফিসার নিয়োগ",
+   "category": "ব্যাংক",
+   "deadline": "",
+   "first_seen": "2026-12-09T10:24:16+06:00"
+  },
+  {
+   "id": "6ca0bdffc9a2",
+   "title": "কমিউনিটি ব্যাংকে নিয়োগ, স্নাতক পাসেই আবেদন",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jTWNhTy1WajRaWXo5QXU5Wk1QaXdQclpSWmRocEhWVmpYRTVidHltbDd6d1JDSjh6QlE5ZEUzMWNYRy04dnR5U2plZFMyU2xKSG5XXzNRMWJZemdvWXc?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "কমিউনিটি ব্যাংকে নিয়োগ",
+   "category": "ব্যাংক",
+   "deadline": "",
+   "first_seen": "2026-12-09T10:24:16+06:00"
+  },
+  {
+   "id": "98910a31f71f",
+   "title": "অভিজ্ঞতা ছাড়াই ২৭ হাজার টাকা বেতনে চাকরির সুযোগ",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnSHdYTDRaeHY5d1RGQU9qQ1pnTFVUZ2ZuWVJhUlFvVlVWQTZsLTNOU29hNklKSWtBQ19TS3JLUEJ0RlhyakhYcTdCZkJrRmJy?oc=5",
+   "source": "কালবেলা",
+   "type": "private",
+   "title_bn": "অভিজ্ঞতা ছাড়াই চাকরির সুযোগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-09T10:24:16+06:00"
+  },
+  {
+   "id": "3811d0655c60",
+   "title": "এসএসসি পাসে সরকারি চাকরির সুযোগ, আবেদন ফি ৫৬ টাকা",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6b3NnQU5rVWJRM3Nib1g5dFAzbWZjUzBTbnBxZE1ES0pUai10RzNtR3hxRFhXTU40b2hicXVzZ0dHY3lEVjFBLVpSdU9qMUV5?oc=5",
+   "source": "কালবেলা",
+   "type": "govt",
+   "title_bn": "এসএসসি পাসে সরকারি চাকরির সুযোগ",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-09T10:24:16+06:00"
+  },
+  {
+   "id": "7e8dbb5721f4",
+   "title": "Advisor - Energy Efficiency and Institutional Cooperation",
+   "url": "https://hotjobs1.bdjobs.com/giz/giz1014.html",
+   "source": "Bdjobs",
+   "type": "private",
+   "title_bn": "Advisor - Energy Efficiency",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-09T10:24:16+06:00"
+  },
+  {
+   "id": "80c8a71a9238",
+   "title": "Technical Director - Surveil...",
+   "url": "https://jobs-jhpiego.icims.com/jobs/8994/technical-director-%e2%80%93-surveillance-%26-ghs/job?mobile=false&width=1268&height=500&bga=true&needsRedirect=false&jan1offset=360&jun1offset=360",
+   "source": "Bdjobs",
+   "type": "private",
+   "title_bn": "Technical Director - Surveillance",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-09T10:24:16+06:00"
+  },
+  {
+   "id": "2edd256c4c9f",
+   "title": "Senior Project Specialist - ...",
+   "url": "https://jobs-jhpiego.icims.com/jobs/8996/senior-project-specialist-%e2%80%93-sghs/job",
+   "source": "Bdjobs",
+   "type": "private",
+   "title_bn": "সিনিয়র প্রজেক্ট স্পেশালিস্ট",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-09T10:24:16+06:00"
+  },
+  {
+   "id": "3bc2c8f452fe",
+   "title": "Sr. Officer / Executive - Sales",
+   "url": "https://hotjobs1.bdjobs.com/healthcare-diagnostic-center-limited/healthcarediagon14.html",
+   "source": "Bdjobs",
+   "type": "private",
+   "title_bn": "সিনিয়র অফিসার / এক্সিকিউটিভ - সেলস",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-09T10:24:16+06:00"
+  },
+  {
+   "id": "91ee069b67f3",
+   "title": "Korean Speakers - Remote Interpreter Lugotara Language Services Anywhere in Bangladesh Deadline 07 Jan 2027 Experience NA Anywhere in Bangladesh NA Deadline: 07 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1565441?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "কোরিয়ান স্পিকার - রিমোট ইন্টারপ্রেটার",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-09T10:24:16+06:00"
+  },
+  {
+   "id": "081659c09f7f",
+   "title": "Call Center & Client Relationship Executive DREAMS TOURS & TRAVELS Ashkona Deadline 19 Dec 2026 Experience 0 to 4 years Ashkona Education SSC HSC 0 to 4 years Deadline: 19 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1565438?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "কল সেন্টার ও ক্লায়েন্ট রিলেশনশিপ এক্সিকিউটিভ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-09T10:24:16+06:00"
+  },
   {
    "id": "d921b22a9a44",
    "title": "Receptionist Titas Global Ltd. Dhaka Deadline 18 Dec 2026 Experience At least 1 years Dhaka Education HSC At least 1 years Deadline: 18 Dec 2026",
