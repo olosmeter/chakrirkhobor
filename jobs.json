@@ -1,8 +1,52 @@
 {
- "updated": "2026-12-12T01:10:47+06:00",
- "count": 3394,
+ "updated": "2026-12-12T04:02:04+06:00",
+ "count": 3398,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "3466a6de3dbb",
+   "title": "অফিসার পদে জনবল নিয়োগ দেবে ডেকো ফুডস",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xTGpIXzRBMnp5cE9MV3RCdm8xRlZzZkJHNjB3NHdTUS1jVndrU3Bja2lMZzJYRnBUVklLRFFFZTV5ckg3cG40RjBDLU5HeHpvWDBVWTZWRjlIZTVyYnc?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "ডেকো ফুডসে অফিসার পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-12T04:02:04+06:00"
+  },
+  {
+   "id": "3d3c7457fc65",
+   "title": "কর্মী নেবে বিবিএস কেব্‌লস, আবেদন শেষ ৩১ ডিসেম্বর",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16a1Zfby12eTFwWHNQMmxRYlBlLXg0TURtNzNqVThGNUZlUllMWGw3RWhqcGlBZmV2d1hyVVpCT1hRNFRyUEowTVk2V1pWS3lVRW1WLTA2WUpXQWJYU3Q4dHVJbE7SAWpBVV95cUxOakZvSFV4a0hiYmdMcVF0Zi1HR0N5ZG40ZklBdWFpeUtPaEFVTVJla3BRWHZKUUlDZ3VrdlFLMkhraFZ5dUdHUTJNeTk1bGFkNldXSk9oYWRnOERBaVBPYkZlM1ZSc3hlZk5n?oc=5",
+   "source": "আজকের পত্রিকা",
+   "type": "private",
+   "title_bn": "বিবিএস কেব্‌লসে কর্মী নিয়োগ",
+   "category": "প্রকৌশল",
+   "deadline": "",
+   "first_seen": "2026-12-12T04:02:04+06:00"
+  },
+  {
+   "id": "4d317bc4f7b3",
+   "title": "Sales and Marketing Executive Digital Scholar Dhaka, Mirpur 10 Deadline 21 Dec 2026 Experience 0 to 2 years Dhaka, Mirpur 10 0 to 2 years Deadline: 21 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1566460?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "সেলস অ্যান্ড মার্কেটিং এক্সিকিউটিভ পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-12T04:02:04+06:00"
+  },
+  {
+   "id": "37782268898c",
+   "title": "English Language Trainer / IELTS Instructor Future connect education and migration services Dhanmondi Deadline 10 Jan 2027 Experience 1 to 3 years Dhanmondi 1 to 3 years Deadline: 10 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1566453?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "ইংরেজি শিক্ষক ও আইইএলটিএস ইন্সট্রাক্টর পদে নিয়োগ",
+   "category": "শিক্ষা",
+   "deadline": "",
+   "first_seen": "2026-12-12T04:02:04+06:00"
+  },
   {
    "id": "ec00a342b693",
    "title": "মেলায় সাক্ষাৎকারেই চাকরি ২ হাজার জনের, বেতন ২৫ থেকে ৬০ হাজার টাকা",
