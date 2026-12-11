@@ -1,8 +1,63 @@
 {
- "updated": "2026-12-11T16:39:40+06:00",
- "count": 3381,
+ "updated": "2026-12-11T19:23:57+06:00",
+ "count": 3386,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "c8eabfb6e16f",
+   "title": "ন্যাশনাল ব্যাংকে চাকরির সুযোগ, কর্মস্থল ঢাকা",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80MzVtT0FFSTJMMmM3TTJQaUM0RzRmRnZBRnZEaUN0V2Y3bkh3dVBtUTFBRElZWjREZEpYczM4WFBGOVhzYWE1Vms3Q3lhekpkYTVpbF9xMm9mSlQtSHc?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "ন্যাশনাল ব্যাংকে চাকরির সুযোগ",
+   "category": "ব্যাংক",
+   "deadline": "",
+   "first_seen": "2026-12-11T19:23:57+06:00"
+  },
+  {
+   "id": "71a90d62b427",
+   "title": "ম্যানেজার নিয়োগ দেবে বিকাশ, ২৫ বছর হলেই আবেদন",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jVGtGdlRnUU5PTVkyemZvU2x2TzIxZmYzN0xjXzk2eVBRM2FETjVITENFNi1fRDNlVjZRaHU5bFBiT2R6MEhGdklVc205b25SUWpzOGhRdmZ4aTViWkE?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "বিকাশে ম্যানেজার নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-11T19:23:57+06:00"
+  },
+  {
+   "id": "03c7e96b2e27",
+   "title": "বাংলাদেশ পুলিশে নতুন নিয়োগ বিজ্ঞপ্তি, আবেদন শেষ ২৬ ডিসেম্বর",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DOWtfbWRybHlqYjUtWHBWRXhManRkaGxjQjlQd3NZZFFTaXVJdXBhR20yU1AwVVBRZHk1UHNYVEZVTThPb1VtYTB1UzRNbTFxMWY0WDkzQQ?oc=5",
+   "source": "ঢাকা পোস্ট",
+   "type": "govt",
+   "title_bn": "বাংলাদেশ পুলিশে নতুন নিয়োগ বিজ্ঞপ্তি",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-11T19:23:57+06:00"
+  },
+  {
+   "id": "7fbc3d38c662",
+   "title": "সেলসম্যান Universe Computer care Mirpur 10 Deadline 21 Dec 2026 Experience NA Mirpur 10 NA Deadline: 21 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1566432?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "ইউনিভার্স কম্পিউটার কেয়ারে সেলসম্যান নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-11T19:23:57+06:00"
+  },
+  {
+   "id": "61745767bed2",
+   "title": "ল্যাব সহকারী GENICS INNOVATIVE SCHOOL Kishoreganj Sadar Deadline 10 Jan 2027 Experience NA Kishoreganj Sadar Education HSC NA Deadline: 10 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1566430?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "জেনিক্স ইনোভেটিভ স্কুলে ল্যাব সহকারী নিয়োগ",
+   "category": "শিক্ষা",
+   "deadline": "",
+   "first_seen": "2026-12-11T19:23:57+06:00"
+  },
   {
    "id": "22a2ca33b625",
    "title": "এলজিইডিতে ২৬৩ জনের বড় নিয়োগ, অনলাইনে আবেদনের সুযোগ",
