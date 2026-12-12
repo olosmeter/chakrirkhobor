@@ -1,8 +1,74 @@
 {
- "updated": "2026-12-12T07:20:24+06:00",
- "count": 3402,
+ "updated": "2026-12-12T10:31:49+06:00",
+ "count": 3408,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "db8e27a7d40e",
+   "title": "নিয়োগ দেবে ব্র্যাক এনজিও, বীমাসহ মিলবে যেসব সুবিধা",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RejRtRmtHMnVoR0RpMHAtRWxDMXkwMzBJdDhjWkNFcWoxa2Vvck5lX3dGbUY4UUt3aEVxZGlyYWxjNHVuZWFfYUVjbkpfY0dxYXRv?oc=5",
+   "source": "যুগান্তর",
+   "type": "private",
+   "title_bn": "ব্র্যাক এনজিওতে নিয়োগ বিজ্ঞপ্তি",
+   "category": "এনজিও",
+   "deadline": "",
+   "first_seen": "2026-12-12T10:31:49+06:00"
+  },
+  {
+   "id": "5b8c46a036c1",
+   "title": "ঢাকায় চাকরির সুযোগ দিচ্ছে ব্যাংক এশিয়া",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fNDVwd0pyQnVBcmFQakpBS3NnakFRYzVKVGRSYkkxamdzTXZMQml6UWhXd1o1amtGMEhCbER4WDlFS0tJVjhQUFhFRTJ6WFB4amg0em9KajF0cURvanc?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "ব্যাংক এশিয়ায় চাকরির সুযোগ",
+   "category": "ব্যাংক",
+   "deadline": "",
+   "first_seen": "2026-12-12T10:31:49+06:00"
+  },
+  {
+   "id": "9f49ff9e48bb",
+   "title": "সরকারিভাবে ব্রুনাই যাওয়ার সুযোগ, আবেদন শুরু",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaZjRFczJPWW5yNV9leFBldlFOZVQxMWN5OHNETjhDRHlUMkVua0R6eTlsWUt6WXhkcmxYZFcyUVpOZG9JYzh2bjBtQ0QycFE?oc=5",
+   "source": "কালবেলা",
+   "type": "govt",
+   "title_bn": "সরকারিভাবে ব্রুনাই যাওয়ার সুযোগ ও আবেদন",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-12T10:31:49+06:00"
+  },
+  {
+   "id": "0bf5cee2e568",
+   "title": "১১২ জনকে চাকরি দেবে স্বাস্থ্য প্রকৌশল অধিদপ্তর, আবেদন অনলাইনে",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZZ3JUWVhTRUljdjlTZDg1VGdfUGtqdDZZUk9jRXNGY1FlQ3RhbmpPMlNwQ0JKeXJYYVVwdWNSaXdPQ1BPUUxLZHJYLUc3MHNU?oc=5",
+   "source": "কালবেলা",
+   "type": "govt",
+   "title_bn": "স্বাস্থ্য প্রকৌশল অধিদপ্তরে ১১২ জনের চাকরি",
+   "category": "স্বাস্থ্য",
+   "deadline": "",
+   "first_seen": "2026-12-12T10:31:49+06:00"
+  },
+  {
+   "id": "7c85d1d5675a",
+   "title": "Manager (SIS)- C&A Al - Muslim Group Savar Deadline 11 Jan 2027 Experience At least 5 years Savar Education Must be a SIS Certified Manager. At least 5 years Deadline: 11 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1566475?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "সিঅ্যান্ডএ আল-মুসলিম গ্রুপে ম্যানেজার পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-12T10:31:49+06:00"
+  },
+  {
+   "id": "e2f643484a4d",
+   "title": "Video Editor cum Graphic Designer MONIR MEHRAN LAW FIRM Anywhere in Bangladesh Deadline 22 Dec 2026 Experience At least 1 years Anywhere in Bangladesh At least 1 years Deadline: 22 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1566472?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "মনির মেহরান ল ফার্মে ভিডিও এডিটর ও গ্রাফিক ডিজাইনার নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-12T10:31:49+06:00"
+  },
   {
    "id": "deaab6412256",
    "title": "আকিজ বশির গ্রুপে নিয়োগ বিজ্ঞপ্তি, মাসে সর্বোচ্চ বেতন ৮৫ হাজার টাকা",
