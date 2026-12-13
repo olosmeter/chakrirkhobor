@@ -1,8 +1,41 @@
 {
- "updated": "2026-12-13T04:02:24+06:00",
- "count": 3555,
+ "updated": "2026-12-13T07:30:53+06:00",
+ "count": 3558,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "da05f29a0ddb",
+   "title": "১৯৯ পদে সাধারণ বীমা কর্পোরেশন নিয়োগ বিজ্ঞপ্তি ২০২৬ SBC Job Circular 2026",
+   "url": "https://bdgovtjob.net/sbc-job-circular/",
+   "source": "BD Govt Job",
+   "type": "govt",
+   "title_bn": "সাধারণ বীমা কর্পোরেশনে ১৯৯ পদে নিয়োগ বিজ্ঞপ্তি",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-13T07:30:53+06:00"
+  },
+  {
+   "id": "d92b46e79506",
+   "title": "৫৪ পদে বাংলাদেশ ধান গবেষণা ইনস্টিটিউট (BRRI) নিয়োগ বিজ্ঞপ্তি ২০২৬",
+   "url": "https://bdgovtjob.net/bangladesh-rice-research-institute-brri-job-circular/",
+   "source": "BD Govt Job",
+   "type": "govt",
+   "title_bn": "বাংলাদেশ ধান গবেষণা ইনস্টিটিউটে ৫৪ পদে নিয়োগ বিজ্ঞপ্তি",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-13T07:30:53+06:00"
+  },
+  {
+   "id": "9ec6fe30179c",
+   "title": "অফিসার পদে নিয়োগ দেবে আগোরা, ২৫ বছর হলেই আবেদন",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzTDNzRDYyNVFDaGVVQ1pvcGc1NXQ1dl9yeTlEMUUxU1BlbmFFRnp4dS1CRXNCRU1raUw2OVFzWXJ1T0tyeWZkMGg4a3doOHZya0kwWlhRUWRzVUYyR3c?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "আগোরায় অফিসার পদে নিয়োগ বিজ্ঞপ্তি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-13T07:30:53+06:00"
+  },
   {
    "id": "c10eea5c626c",
    "title": "Sales Man M/S Mohiuddin Enterprise Rangamati Deadline 17 Dec 2026 Experience NA Rangamati NA Deadline: 17 Dec 2026",
