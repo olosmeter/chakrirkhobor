@@ -1,8 +1,63 @@
 {
- "updated": "2026-12-15T07:24:09+06:00",
- "count": 3948,
+ "updated": "2026-12-15T10:32:17+06:00",
+ "count": 3953,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "f6762a5ebdf9",
+   "title": "রেড ক্রিসেন্টে চাকরির সুযোগ, আবেদন করবেন যেভাবে",
+   "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxQcDZJWEVvbnlaYzlwZ25nMTZIalMxX0R2OXRFSzFOUGJQNUtlRldkVkhtanplbUlya1cwNjZuaGkwb2RWX1o1WlFDdVFkd3VrSkxTcFRBSThEVTAzOEVINFhUXy0yTGl1NGFONU8tQ0IzM1N1empERlFQMnFlQ3V2b1lySFdkNU8xVHQzT09WNFdQUmNNa0RBQkg0amJhRHIwdlExeTEyX3Aya3AwLWRvVFpnd1BnSzVzbGl0N2JEU29CZjNQcWFLMWphSEEyZHp1aDctZ2J0Qi1lRHdHdWFkQktkMEl2YmJWZE1nX2ZuVUR2Tnc5em5wdTRfdjJkeVU2WlFUZ3g2U203NlV5clFpWEEzNVhHeUdJUFREd3AxS2hrM19Qams4ZTc5RG9sU2xfVUxWczVhaVJZYlphaS1McjUzVms0YlFBMURLTHNyUXNsaTlQZDJsS3hrRzBuMEk0SzJjNVRNcXdUVUZpaDUwZ0Rkc2tqNFZXYnJPRGVFWGxXUVlHbG14YmJUZllEcmdRd3d5MzF0dm5QTk1kbnl1b2V0NjVQV243dzlDQnhoWnNQa0VjLUNIMXZJdWV6S0dkTFBPMHFrVUVTcGpldTRWcG14bkFUSGxSMDNqcGtpeTFCUTZ2clFLa0ZMVWU5Y0FHZ2pz0gH4A0FVX3lxTE1hdnZyWEpkQ2FLVWVHQW5Ed05QeGYzUjJDMVN2RVZZTEdlUjR0ZmhwaW5wOTBHZkEzYk5SRTh2ZG9BblEwdEJ3ZkNkTGxFZ0tIM0xzUTEwT3REUHlIM3BxVDM5QTloWGZqaGIwaTltTTlmMzJuOUxTWUxJOVE2ZmQ0eXB6LUEtOUNOX2psSVZvVGkwak1lMkRPM3Y3ZjlVM295Q2JxNU50SEhjUWJjQzR4R1NSX3FTN2J5LThfUHhkeGU4Slh4YkF6QXl6N25DTWg3YjFoOTQxUkRjUlZhVmM2cXlyZGprUjgycFdRNEhUY21TOXRIU0JveVFHR3JkRmlvRjhURnFjcXM2Z213ZHVEbEd6YXNvS3NlQUxUSXFWNDY2dzhzX0RvUDJuaVRSeEI2SGl5X0Rrb3RldjY3eUpCZkpKZG4tSWhqSHVGX1JiT1doMHJ0ZXZTWXo2M2EwaVNrZURycGhNamFRVDBwQU9OODZRanlWc0dKZ2IzOE9mb0xUWE8tZjNFWWZiS3ZDWTJwTWVJQVR1cmpyZTBVVHc3Y1VFU2ZPZnJKdTREWXBJVUcwcXhlanpCTU5wdFFLYlpUcWNjMC1hLXUxa0V2UHp2RXI3RWM2UUFWMUlwSjJ2SUx4S3kzdWk0UGlOaE5HczE4WnRzeDdlSA?oc=5",
+   "source": "বাংলা ট্রিবিউন",
+   "type": "private",
+   "title_bn": "রেড ক্রিসেন্টে চাকরি",
+   "category": "এনজিও",
+   "deadline": "",
+   "first_seen": "2026-12-15T10:32:17+06:00"
+  },
+  {
+   "id": "d882151d774c",
+   "title": "আল-আরাফাহ ইসলামী ব্যাংকে চাকরি, নেবে নারী-পুরুষ উভয়ই",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yMmQ1YU5ITlI3N1otNkhKbVUtUmFNZFNQVnZiWGdTd3pldWVzTlJLUXl4WURMWElRTFN3a3VybzA4Z3dxQVZZWWpEcjh0S2xj?oc=5",
+   "source": "কালবেলা",
+   "type": "private",
+   "title_bn": "আল-আরাফাহ ইসলামী ব্যাংকে চাকরি",
+   "category": "ব্যাংক",
+   "deadline": "",
+   "first_seen": "2026-12-15T10:32:17+06:00"
+  },
+  {
+   "id": "ac81edde9c5d",
+   "title": "১৩ জেলায় নিয়োগ দিচ্ছে মিনিস্টার, লাগবে না অভিজ্ঞতা",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96UmMyZVYwdVRNRzYtUHJiaGo1dFlLd1V3VUNvekpJSUl0cXlVNUlBZnlhNGh0aWJPQVU2SE9mUzZMMFR1LW1tblEwek5zX0Q3?oc=5",
+   "source": "কালবেলা",
+   "type": "private",
+   "title_bn": "মিনিস্টারে ১৩ জেলায় নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-15T10:32:17+06:00"
+  },
+  {
+   "id": "2aee4cf77d36",
+   "title": "শিক্ষক নিয়োগ দিচ্ছে ব্র্যাক, আবেদন শেষ ১৯ ডিসেম্বর",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VclhDbTFzckUzaGRKVFBOUWtCSzlHNlJWU0p3Ni1OQXNwSVJMNjRSZlhEbTMyaS1hLXdpMUcwVTBJZklqTmFSRXZla3lWbW9K?oc=5",
+   "source": "কালবেলা",
+   "type": "private",
+   "title_bn": "ব্র্যাকে শিক্ষক নিয়োগ",
+   "category": "শিক্ষা",
+   "deadline": "",
+   "first_seen": "2026-12-15T10:32:17+06:00"
+  },
+  {
+   "id": "61aa9950c06f",
+   "title": "Marketing & Sales Executive Ghorbarir Hat Solar Point Dinajpur Deadline 31 Dec 2026 Experience 3 to 5 years Dinajpur Education Graduation or Master's Degree in any discipline 3 to 5 years Deadline: 31 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1567545?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "মার্কেটিং অ্যান্ড সেলস এক্সিকিউটিভ পদে চাকরি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-15T10:32:17+06:00"
+  },
   {
    "id": "d16a9f127ccf",
    "title": "রেড ক্রিসেন্টে চাকরি, আজই অনলাইনে আবেদন করুন",
