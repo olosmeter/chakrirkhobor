@@ -1,8 +1,19 @@
 {
- "updated": "2026-12-15T03:58:47+06:00",
- "count": 3947,
+ "updated": "2026-12-15T07:24:09+06:00",
+ "count": 3948,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "d16a9f127ccf",
+   "title": "রেড ক্রিসেন্টে চাকরি, আজই অনলাইনে আবেদন করুন",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zZmx0R1ltaDdWWkxxTktZOFVYS29QTTJ4elNUa3dxX0h5NVlVZjEzOGhBUEExSzkwdVNVYTNWSnlBbHE4cTJKVzhNNWVTbmRLNl9mSDFHbw?oc=5",
+   "source": "ঢাকা পোস্ট",
+   "type": "private",
+   "title_bn": "রেড ক্রিসেন্টে চাকরি, অনলাইনে আবেদন করুন",
+   "category": "এনজিও",
+   "deadline": "",
+   "first_seen": "2026-12-15T07:24:09+06:00"
+  },
   {
    "id": "eb9a3843e0f1",
    "title": "যুব উন্নয়নের চাকরিতে সরকারি বিশ্ববিদ্যালয়ের ৪৮ জনের নিয়োগ",
