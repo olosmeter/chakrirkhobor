@@ -1,8 +1,129 @@
 {
- "updated": "2026-12-17T01:22:03+06:00",
- "count": 4169,
+ "updated": "2026-12-17T07:45:24+06:00",
+ "count": 4180,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "85a48418478c",
+   "title": "সমাজকল্যাণ মন্ত্রণালয়ে ৩৩ জনের নিয়োগ, এসএসসি পাসে আবেদন",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yRUh1WGw3NFd6b2hyTkFVUGI0YkVRc3hfUEV1YjZzaFhuYkRzeVZlY1Z0bFY1ZUw2ZkowQUlMMFFZVFZTWnQ5X2E5R19acWxBM010M3BVQjFISzR6MFE?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "govt",
+   "title_bn": "সমাজকল্যাণ মন্ত্রণালয়ে ৩৩ জনের নিয়োগ",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-17T07:45:24+06:00"
+  },
+  {
+   "id": "36a12120b59f",
+   "title": "এসিআই মটরসে অফিসার পদে চাকরির সুযোগ",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4ybXhTczZQOTZyaWJsZ0RsR2R0ckV6ZEdJRnM2QVRFRU5kdFZyYnRHSF81eGlOTnZ4eGhsTXdSeU1qcTAxVkJCVVZoMGlIcXZHa3VBOHpIaXRETkE3SHc?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "এসিআই মটরসে অফিসার পদে চাকরি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-17T07:45:24+06:00"
+  },
+  {
+   "id": "8c58b71bb565",
+   "title": "অভিজ্ঞতা ছাড়াই চাকরি দিচ্ছে প্রাণ গ্রুপ, ৩ জেলায় কাজের সুযোগ",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53MnFtTmhfUWJ2Ty16ODh3U0ttN1BBLXBiSG5TUEVCeHhJeEVFTHU1ZVo5dEZPUHNfTWs3WmE1T09NYmUtbEdSRi1fak82RnFzUnJ5RVpQaUlXdjhwcUE?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "প্রাণ গ্রুপে চাকরি, ৩ জেলায় কাজের সুযোগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-17T07:45:24+06:00"
+  },
+  {
+   "id": "979a2d68a45a",
+   "title": "ওয়ার্ল্ড ভিশনে জব সার্কুলার, সপ্তাহে পাঁচদিন কাজ",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JejlST0xyM3QzTFhFYXluRXZCNENZaTFqRTdVZFdDaGVvenhNamxwRHEwTWFhYXJOV2x3TFFxTzF0OEFVWXFQQkxSUjVsbkYxeFFZclBqUQ?oc=5",
+   "source": "ঢাকা পোস্ট",
+   "type": "private",
+   "title_bn": "ওয়ার্ল্ড ভিশনে চাকরি",
+   "category": "এনজিও",
+   "deadline": "",
+   "first_seen": "2026-12-17T07:45:24+06:00"
+  },
+  {
+   "id": "53ba36e6b0e2",
+   "title": "চাকরি দেবে হোন্ডা, বেতন ছাড়াও রয়েছে অন্যান্য সুবিধা",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCaE9DN0lHakRPS2piMDlQQWdyLU90dzVFUDQ4MVRtLWN5TWFWVzVlSDU5N05uZ01wV2FJUF92ZFFMam1jaDFGYWExOTU5SVJSajBzdUdySQ?oc=5",
+   "source": "ঢাকা পোস্ট",
+   "type": "private",
+   "title_bn": "হোন্ডায় চাকরি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-17T07:45:24+06:00"
+  },
+  {
+   "id": "fc4a2acc5127",
+   "title": "আল-আরাফাহ ইসলামী ব্যাংকে চাকরি, আবেদন শেষ ২৬ ডিসেম্বর",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lQmRwRURPTTJjWHVRenExNXhsTG9YNE1pOFhXNDJ0TWlqbXBMaG03ZXpLMktCM0lsZnVJaTJ3M0hIMlY4ZWwza2ZYV2RwbUtUU1hHUVVKVQ?oc=5",
+   "source": "ঢাকা পোস্ট",
+   "type": "private",
+   "title_bn": "আল-আরাফাহ ইসলামী ব্যাংকে চাকরি",
+   "category": "ব্যাংক",
+   "deadline": "",
+   "first_seen": "2026-12-17T07:45:24+06:00"
+  },
+  {
+   "id": "52f2497f19a3",
+   "title": "স্কয়ার গ্রুপে জব সার্কুলার, আবেদন শেষ ২২ ডিসেম্বর",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oYVY1Z1lTdjNhU0FBa0xJT0VHOElfTC1ER25LQ2hRaVBVSFhYU1hxWXZFM2FhTHcyMWI3dS1EbERlMFN1RFZtQnpHX3lsaFdqVWsydzgyaw?oc=5",
+   "source": "ঢাকা পোস্ট",
+   "type": "private",
+   "title_bn": "স্কয়ার গ্রুপে চাকরি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-17T07:45:24+06:00"
+  },
+  {
+   "id": "23fa82171f54",
+   "title": "আবুল খায়ের গ্রুপে চাকরি, আবেদন করতে পারবেন যারা",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53Q0h2YjFWc3RUY29TUkJZQWxSVmlWLTZlNGdVSHVUcEJEb3ZxT1N4WGFGd0M0clJ6LUg2N1RpeWVUeWp0QzhzM0N5aFdTRnA5bDFSZ3dsVQ?oc=5",
+   "source": "ঢাকা পোস্ট",
+   "type": "private",
+   "title_bn": "আবুল খায়ের গ্রুপে চাকরি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-17T07:45:24+06:00"
+  },
+  {
+   "id": "a26b1e3973fe",
+   "title": "৪ জেলায় নিয়োগ দেবে ব্র্যাক এনজিও, অনলাইনে আবেদন শুরু",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PRzdrQ290N2JhU0lfWEFSZ2F5Qi0xZDE0UVVDcjlWcFZCeHlvZnF5S3RhV0hya0RKdEN5bVVBdDNZNzBZbWtxTU1tbGt0WHNCN0pxa0V0NA?oc=5",
+   "source": "ঢাকা পোস্ট",
+   "type": "private",
+   "title_bn": "ব্র্যাক এনজিওতে ৪ জেলায় নিয়োগ",
+   "category": "এনজিও",
+   "deadline": "",
+   "first_seen": "2026-12-17T07:45:24+06:00"
+  },
+  {
+   "id": "09e3ca1f7ddb",
+   "title": "Business Relationship Executive Ritz Pte Bangladesh Dhanmondi 27 Deadline 22 Dec 2026 Experience 2 to 6 years Dhanmondi 27 2 to 6 years Deadline: 22 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1568324?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "বিজনেস রিলেশনশিপ এক্সিকিউটিভ পদে চাকরি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-17T07:45:24+06:00"
+  },
+  {
+   "id": "f94af9e5c7c6",
+   "title": "Assistant Teacher Narsingdi Residential School & Homes Narsingdi Sadar Deadline 23 Dec 2026 Experience At least 2 years Narsingdi Sadar At least 2 years Deadline: 23 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1568304?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "সহকারী শিক্ষক - নরসিংদী রেসিডেন্সিয়াল স্কুল এন্ড হোমস",
+   "category": "শিক্ষা",
+   "deadline": "",
+   "first_seen": "2026-12-17T07:45:24+06:00"
+  },
   {
    "id": "83c5648481d0",
    "title": "বাংলাদেশ পরিসংখ্যান ব্যুরোতে বড় নিয়োগ",
