@@ -1,8 +1,52 @@
 {
- "updated": "2026-12-20T05:46:49+06:00",
- "count": 4428,
+ "updated": "2026-12-20T09:58:33+06:00",
+ "count": 4432,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "00fd7007378f",
+   "title": "চাকরি দিচ্ছে সমাজকল্যাণ মন্ত্রণালয়, আবেদন অনলাইনে",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oVEZITHZYVkhjOEtjNTJFRllGZkp5MGUycWw3TXJHb192QXhzNTdYZm9pOXJNVlNOaVpsNWNaOGVVSnVoV2dIeDRpbXh6TXhwYXo2R1FsQmRvV1ZNd21qVHRzQzRfR1JPZ0E?oc=5",
+   "source": "কালের কণ্ঠ",
+   "type": "govt",
+   "title_bn": "সমাজকল্যাণ মন্ত্রণালয়ে চাকরি",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-20T09:58:33+06:00"
+  },
+  {
+   "id": "5bc213cbc883",
+   "title": "অভিজ্ঞতা ছাড়াই এসিআই কোম্পানিতে চাকরি, রয়েছে প্রভিডেন্ট ফান্ড",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BdHV5RlNaUHdLWWZLWEh0Wi1Jc3ZLbkd3bWdnbFdnRTZqUm9WX2s1QkVEc19zOUlvR1dvYTc3dWVBU1E1cUFRZUZUUGZmWFp3Mlk3RWd4TQ?oc=5",
+   "source": "ঢাকা পোস্ট",
+   "type": "private",
+   "title_bn": "এসিআই কোম্পানিতে চাকরি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-20T09:58:33+06:00"
+  },
+  {
+   "id": "244352b2de43",
+   "title": "ওয়ালটনে চাকরি, ভাতাসহ রয়েছে প্রভিডেন্ট ফান্ড-গ্র্যাচুইটি",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XUGNDZVRzeXN3Nk96OVkzd0Y1YUlNdVBacktKbGhPWks3T1RsNlI1T09pRUVXb09tNXdWb1N2VVpfVnVoeERYNlhFRUkyZUpVREFZVHpsUQ?oc=5",
+   "source": "ঢাকা পোস্ট",
+   "type": "private",
+   "title_bn": "ওয়ালটনে চাকরি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-20T09:58:33+06:00"
+  },
+  {
+   "id": "03e3d14ecf25",
+   "title": "Lecturer (Monno Medical College) Monno Medical College and Hospital Manikganj Deadline 31 Dec 2026 Experience NA Manikganj Education Bachelor of Medicine and Bachelor of Surgery(MBBS) NA Deadline: 31 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1569084?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "মনো মেডিকেল কলেজ ও হাসপাতালে প্রভাষক নিয়োগ",
+   "category": "স্বাস্থ্য",
+   "deadline": "",
+   "first_seen": "2026-12-20T09:58:33+06:00"
+  },
   {
    "id": "ec6596ff0a8a",
    "title": "প্রতি ওয়ার্ডে স্বাস্থ্যকেন্দ্র স্থাপন, এক লাখ স্বাস্থ্যকর্মী নিয়োগ দেবে সরকার",
