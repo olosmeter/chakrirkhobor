@@ -1,8 +1,151 @@
 {
- "updated": "2026-12-21T03:13:46+06:00",
- "count": 4567,
+ "updated": "2026-12-21T10:26:46+06:00",
+ "count": 4580,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "33f4ec018159",
+   "title": "স্বাস্থ্য মন্ত্রণালয়ের অধীন ১৯৯ পদে চাকরির সুযোগ",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uZlUyWktEQmZnTU9PSV83VTVIbDdaUGluSUNXdl9IOUlMX0RSbWZCaEtYZ1pydWZGSGg3a28wQ0p3bC1CTk43Q3Z0eTYxOEJpWmpQMXYyWWc0eW5vbjdUUnBHeFRzUdIBc0FVX3lxTE9KcHlqNDdrQWY0YjRvczBYemJGOWVab3lMXzZhTUFxbWY3T3VtQmNRNGc2aEpLcnkyN2tsbU1GNkstckY4N2UxWFlDM1Y2SHgtRFFMQzNDbkR3R0UwMWhFWGIwNDY5UUtxSnFyZXhMSmF4U00?oc=5",
+   "source": "প্রথম আলো",
+   "type": "govt",
+   "title_bn": "স্বাস্থ্য মন্ত্রণালয়ে ১৯৯ পদে চাকরি",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-21T10:26:46+06:00"
+  },
+  {
+   "id": "a68c32c65085",
+   "title": "স্বাস্থ্য মন্ত্রণালয়ের অধীনে ১৯৯ পদে নিয়োগ",
+   "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxOQVFoSmpXWXhuVG9OZDY4TlJFMzZ5TzZBT3UxQmQ5U1VtSlFqUzhXWkxnQ0hmakhybXZickdJRlh3al9Sd1R3WlpMQk5EMmVFcy1TQjVQUUt3VzExalhpOFgzSngwdU9qZmQwbGtDbXlYYk9XckxITEUxbndLclI4TFJvY19DdV9wbW01MUN5dnVwbmx5TDVXN0otRVRWcE5IeHFEdndwNXJ5b0pGeTVpU3dPMzFLcDctZ1c4S2kycFVkMEhPV3d1eUhkTXBNSG5ZRTdwQTNkbG9fNzJ3RHBqSlFUU2ktaU1kR24wYlNyTnZueTlDYjdRSEVNREkzNmlEeHgwblpNYnFHRF9lNVh2TGdfazlrWVFnR3ZyZFdpMExQalF1dU96cFdkaHFXZTFmUm95TS05dHpEdGwteFYtZ3hmaUVUY3c5Vm8wYlQ0QnhXak82NUtQRzAzREpISWtJUDhpTWdrM0xXMnZleGQ1Q2Z6R0Itb2xjTi1YREc5MzlmOEVnSXE1R1FYWVg3ZU5mOWNFTHA0dG5VTmNCWjNUS0pkdXFaeFVNYk4xc3E2aVpGQUhHTGktekJtaWg5bnRmS3VxT1gyZHlqRmh5TWNta3pPU3VNTnVVeUdHNUhuS1BnTzZUUzVYUDF5Zm9uN3NMZXJ5S1NpbVM2MVE5aUtGTVZjVGQzYXNOUjJjaHVtYm0zZnZYaWc2akJuaFVLa2M?oc=5",
+   "source": "সমকাল",
+   "type": "govt",
+   "title_bn": "স্বাস্থ্য মন্ত্রণালয়ে ১৯৯ পদে নিয়োগ",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-21T10:26:46+06:00"
+  },
+  {
+   "id": "9d3ce414ac77",
+   "title": "১৪০৪ পদে ঢাকা উত্তর সিটি কর্পোরেশন নিয়োগ বিজ্ঞপ্তি ২০২৬ – DNCC Job Circular 2026",
+   "url": "https://bdgovtjob.net/dhaka-north-city-corporation-job-circular/",
+   "source": "BD Govt Job",
+   "type": "govt",
+   "title_bn": "ঢাকা উত্তর সিটি কর্পোরেশনে ১৪০৪ পদে নিয়োগ",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-21T10:26:46+06:00"
+  },
+  {
+   "id": "0ce940b8060e",
+   "title": "১০১৭ পদে বিপিএসসি নন-ক্যাডার নিয়োগ বিজ্ঞপ্তি ২০২৬ – BPSC Non Cadre Job Circular 2026",
+   "url": "https://bdgovtjob.net/bpsc-non-cadre-job-circular/",
+   "source": "BD Govt Job",
+   "type": "govt",
+   "title_bn": "বিপিএসসি নন-ক্যাডার ১০১৭ পদে নিয়োগ",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-21T10:26:46+06:00"
+  },
+  {
+   "id": "ecc16eb7a4d0",
+   "title": "১০১৭ পদে বাংলাদেশ সরকারী কর্ম কমিশন নিয়োগ বিজ্ঞপ্তি ২০২৬ – BPSC Job Circular 2026",
+   "url": "https://bdgovtjob.net/bpsc-job-circular/",
+   "source": "BD Govt Job",
+   "type": "govt",
+   "title_bn": "বাংলাদেশ সরকারি কর্ম কমিশনে ১০১৭ পদে নিয়োগ",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-21T10:26:46+06:00"
+  },
+  {
+   "id": "64b659a53843",
+   "title": "৯ পদে আইসিএমএবি নিয়োগ বিজ্ঞপ্তি ২০২৬ – ICMAB Job Circular 2026",
+   "url": "https://bdgovtjob.net/icmab-job-circular/",
+   "source": "BD Govt Job",
+   "type": "private",
+   "title_bn": "আইসিএমএবিতে ৯ পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-21T10:26:46+06:00"
+  },
+  {
+   "id": "f1acd18e7ce5",
+   "title": "বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ নিয়োগ বিজ্ঞপ্তি ২০২৬ – IDRA Job Circular 2026",
+   "url": "https://bdgovtjob.net/idra-job-circular/",
+   "source": "BD Govt Job",
+   "type": "govt",
+   "title_bn": "বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষে নিয়োগ",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-21T10:26:46+06:00"
+  },
+  {
+   "id": "f1e66df3f453",
+   "title": "সীমান্ত ব্যাংকে নিয়োগ, থাকতে হবে স্নাতক পাস",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wcTNpX2k0WFNJUnVQZmxBYnRkWU5EeU1ueGVPUEl5OGVwV1ZjQkhreFU0b1NZYk5WSXBfM0Zya2U0elRZRHF6dTM2X0VpYTVjZ0JYQmtMTmVPNTI0RHc?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "সীমান্ত ব্যাংকে নিয়োগ",
+   "category": "ব্যাংক",
+   "deadline": "",
+   "first_seen": "2026-12-21T10:26:46+06:00"
+  },
+  {
+   "id": "1d498fb0b886",
+   "title": "বিকাশে চাকরির সুযোগ, আবেদন করা যাবে ৪ জানুয়ারি পর্যন্ত",
+   "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPQWp6V0YtQXhMazFOaW9iY1NaeG4wTEZSSlExa0REa3BjeWpTVWdLaUk4OG51d3k4SmFHZVE3bFVmOTVnVVg1VXRWTXluWkc5blpORG9xeXRtS19mTEt4TnZTaGxuNFZWdmF6TDctRzJXcV93SWFHaGNzZ3JvWVNtSWhJSVpEYzVKZm5TNHlPc1Bic2JyUTZRU1JDZHZXYmNPWVhwUzNwZlFDMklRdFM5NS00ai01NFBVMUN6blBuX1A0RFVWMlRFV1hiTnQtRzQ0SGhwSnRwbzhPSzREMWxfRERjZFNBQ2lwaHBuc0VFVVdpXzhIcWRaaUpjemZtZ0lYZUdsYW1nZTdDNmIwRTI0WmFhY2JVRlBCbWxueWRkMnpVYmxjYVVNX2UxOFh3eFo4QXhxS3BGM2NLQWF0UXh4eVZYUGhJLXhCTy0wN3hGUVBYVmxaU2xSckxPeGQyazZISFJhN2JxekM2TjZFZVZKV0lGeXNLbzZpS1hCRnVXMUQxVGxmMlRNcjd4SkZkRUxkcG9ReG5wV0ZpdzNpdFZnUEQyVm5MZnJoRWZUZTNRT21DNlhXTGx4TWJVZzA1eFJ5M2tsTldlQlRHcGFkLUstdzVxcWI0UDlhMHdKTVdVVFQ2Mjk2M3JoSkxkLXBEZlp5djN1UklCTENueURJdkt0VEJnV1gwU1ZQbFFYSWhCYjB5T0FwZGFqLTB3UHhlVWNEWHJaM0J30gGrBEFVX3lxTE9EZDllUUU4YkxNZWhSRDRTdWVBV0dXaHU4MVV5anltTXFDUjlCYUI1UkJudThNeFRCeS1qZTlyUmpHcVFYLW5uSkpfbjN3aFk2MDlIYzZBY1IxVUkwQzZSUFdwR3RaTVVsb2FvdGVhLXFUV1lReHBnRDBVc1pic2d4WTlNcDk2bzR6YkdCMDNDODhKeDBZaXkyOVFXRWhLanpMaERKeUVLZVN2QzJTdXJmd2J5Vm9qUG01Zy1KSkhJRk43blZGQUdqeDlad2J5Z1ZGRjVkSzdWNFBNbHlyaVdaWWNMdDJmU1pyeEluWWpzeHhUbHpnUV9HX0dWQ295U1dQOTA4R21qY2gxRFdUZzc2NElkdy1tX29BMHBtSVNtYWZ0RGh4b1JJY09zMDFocndVeGxxWnVQZjhsVXgxMjlBakUySVgtdDdlMDUtVnNORmhqUmVrOGpReTNiMXZpdUJWdEpDTU1keW5tN3dyT0JUOUVza2dxYlNHQUQ5aktHSV9feF9qU0U3VFIyelp3Sm1nT1NEU3M4NGlIZTdKenR0czBKZFl3eEpfMXIza1pLSF85enV1TEJvdE5Qc29Ka054cTdNVXREVkJpMzRmcE4xSENYR1RmZFhyaERwVnk4WW1WckZlZzhqRkdGaU8yR0E0SU8yWnNHdnlPOXdSbkVUZm85dzVZczZzNWlYTTlmdWV2UUt3Z2pJa3llRTFDazNqTTB1WTVMS2VvVQ?oc=5",
+   "source": "বাংলা ট্রিবিউন",
+   "type": "private",
+   "title_bn": "বিকাশে চাকরির সুযোগ",
+   "category": "ব্যাংক",
+   "deadline": "",
+   "first_seen": "2026-12-21T10:26:46+06:00"
+  },
+  {
+   "id": "497a37cbd360",
+   "title": "Manager - Operations River Sky Overseas Ltd. Motijheel Deadline 05 Jan 2027 Experience 1 to 3 years Motijheel 1 to 3 years Deadline: 05 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1569323?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "ম্যানেজার - অপারেশনস পদে চাকরি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-21T10:26:46+06:00"
+  },
+  {
+   "id": "60d6c519ddd3",
+   "title": "Merchandiser (Sr. Executive) Akij Venture Ltd. Anywhere in Bangladesh Deadline 20 Jan 2027 Experience 2 to 3 years Anywhere in Bangladesh 2 to 3 years Deadline: 20 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1569447?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "মার্চেন্ডাইজার পদে চাকরি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-21T10:26:46+06:00"
+  },
+  {
+   "id": "698274f8c8f0",
+   "title": "Marketing Executive Xfinity internet Barishal Sadar Deadline 20 Jan 2027 Experience NA Barishal Sadar NA Deadline: 20 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1569442?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "মার্কেটিং এক্সিকিউটিভ পদে চাকরি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-21T10:26:46+06:00"
+  },
+  {
+   "id": "845b10c47112",
+   "title": "Executive - Business Development PaiNest Limited Banasree Deadline 19 Jan 2027 Experience NA Banasree Education Bachelor of Business Administration (BBA) NA Deadline: 19 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1569410?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "এক্সিকিউটিভ - বিজনেস ডেভেলপমেন্ট পদে চাকরি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-21T10:26:46+06:00"
+  },
   {
    "id": "c89674a297e9",
    "title": "পরীক্ষা ছাড়াই ববিতে ৩ জনের নিয়োগ",
