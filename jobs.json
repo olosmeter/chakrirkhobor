@@ -1,8 +1,118 @@
 {
- "updated": "2026-12-27T03:30:42+06:00",
- "count": 4109,
+ "updated": "2026-12-27T10:44:35+06:00",
+ "count": 4107,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "058eeaa516ee",
+   "title": "ভূমি মন্ত্রণালয়ে ৩০২ পদে চাকরি, জেনে নিন আবেদনের পূর্ণাঙ্গ নিয়ম",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05aC13RnBROW5UZGdDMzF6SUEzc2lJOUZYb2w5TmNVRnlfbW9MbktPUzY3ZmZLZTRDS05lR1JZZGFHTVRWSGk1S2VVc2tyaENNMXUwa3dMdHhaeDVpR0FXLWpwZmJQUWRfOGd6MDVWNNIBfEFVX3lxTE8tVjg4Y0JkVlBWWUZxajdFMkRXdmZ5OTlhbkpXaTFTUHhjcE1sYll3T2tPYVQ5N0dwTWxIczBYbnJ2NTFHTWQwT1lOOXllLUlmREtGQmpqNnJIa3VsTFZaTXdpZVd5aERodEpLcGFQNmxkU25NQlVHSnlPSTQ?oc=5",
+   "source": "প্রথম আলো",
+   "type": "govt",
+   "title_bn": "ভূমি মন্ত্রণালয়ে ৩০২ পদে চাকরি",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-27T10:44:35+06:00"
+  },
+  {
+   "id": "9f5704bdcac6",
+   "title": "স্কয়ার গ্রুপে নিয়োগ, আবেদন চলবে আর ৪ দিন",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DdktRWDR4R0phd0lMVDgwa3BUS1IyRjMyTjdkbFhPYms5UG16cU1vTDVGNFFOTG9nZERENWhaN3RKM0VsdDN3VGJaR0ozOXFwUUdr?oc=5",
+   "source": "যুগান্তর",
+   "type": "private",
+   "title_bn": "স্কয়ার গ্রুপে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-27T10:44:35+06:00"
+  },
+  {
+   "id": "2b900f412dba",
+   "title": "চাকরি দেবে ব্র্যাক, পাবেন যেসব সুবিধা",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Odl9lVk83ai1TVHdZbS0zbWpPemRGQUt2SHBUR0ZSZkRsUDlzNDRUMjZrVWp3OS1sVnVTT0tyX1BZNXM5R01LV0lESy1QV21fS193?oc=5",
+   "source": "যুগান্তর",
+   "type": "private",
+   "title_bn": "ব্র্যাক এ চাকরি",
+   "category": "এনজিও",
+   "deadline": "",
+   "first_seen": "2026-12-27T10:44:35+06:00"
+  },
+  {
+   "id": "d92bb4b74171",
+   "title": "বিশেষ বিসিএসে প্রশাসন-পুলিশে নিয়োগের উদ্যোগ",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92c2pXU0NjRHo4RnRLV2o4a245TC1wZnJYdXUwcERPRkhfbHRjVXp2bGdzbEhKc0h5WHVKbVFaWEthLUhQeGlRS2JUaGFFaUlFcmdPTlBSYy1CMmZrV19R?oc=5",
+   "source": "যুগান্তর",
+   "type": "govt",
+   "title_bn": "বিশেষ বিসিএসে নিয়োগের উদ্যোগ",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-27T10:44:35+06:00"
+  },
+  {
+   "id": "5c44e5f91f06",
+   "title": "ম্যানেজার পদে নিয়োগ দেবে মিউচুয়াল ট্রাস্ট ব্যাংক",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zcDljZHpGYW42eklXSTNCN2V1bTgxY2FwNU1MVmxYZllrcFF3MU85OUd5VDhsSk1oeHRWOHBLUWNzN1ZJZkZHT2hpekJRWDZOWEtZc2EwNkpCV0FLUEE?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "মিউচুয়াল ট্রাস্ট ব্যাংকে ম্যানেজার পদে নিয়োগ",
+   "category": "ব্যাংক",
+   "deadline": "",
+   "first_seen": "2026-12-27T10:44:35+06:00"
+  },
+  {
+   "id": "3b40bc452a5c",
+   "title": "জেলা পর্যায়ে চাকরি দেবে ডেল্টা লাইফ ইন্স্যুরেন্স",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wNHktWHh4bTNvd0ZSS2cxbmNnX0Q5dVh6U1RaWGJTY2hrVjhSUGljVlB3UkxiVkRuUUc5bmtILVVlTlZ0Yy1hc1V2WnJBRTNQRkdvY0NfQQ?oc=5",
+   "source": "ঢাকা পোস্ট",
+   "type": "private",
+   "title_bn": "ডেল্টা লাইফ ইন্স্যুরেন্সে চাকরি",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-27T10:44:35+06:00"
+  },
+  {
+   "id": "6f60f8f3b35b",
+   "title": "ভূমি মন্ত্রণালয়ের অধীন ৩০২ পদে নিয়োগ",
+   "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxOd042d0c5VGU1TEhySnJveGNPTXBITTBMNnNNRWhrcnFValhrSHl5Wl95TzBaUFY0QUxaRmRNMWUxcDZGdTM1R3BwM0txUmdSa0tmODBTQ2xmM2pzaDdEM3g2RktqcWVtbWJrVW9CVVpLSWllaVM4QnlDUDRMX2lETVJ1NF9qMzQ0YnNIOXIycnNwdEhQYlNsRHJral9PdFpDNTJLWW9NendsUnpCOThiUDZnQjdvNEtPVkJhNjA5MVAtYkFZSXFkQmU0UEVEc1dNM1JEaGtrZWNWOFpsN01TZVZaTmdOeXBrWlBwak5EcnJod2RFRVFWYVo1YldnSjI5SW9vd3MtNGozbkZpcVV1WXdKRFNnX2RMVV9HTThtRG9sNTVHOUxiZ2lLQmZSWWwtbEozc1dTc2JONnJxTTM5c2Vocng2LUJIb1lRRDRMNmVsRElTVXpYMWFpbllLSkZnZWNaYnNOOHdpaVhjZ0xJX0JvbkJvV216SUVoM3cydTk0eklXeWtjVVFHWEg1TjN5YThuTGp4clBWb1VFa3lXeVEzVUVRQkNZQkdSdEgyXzdWZG1ERzhmV1o3QmR3SkoyRHgyUmcxRVZMR3lhMFk00gHUA0FVX3lxTE9DQTlIZG1Qd0FmVTdWd3YtZUdPa3U5UFc1ODk2Z21tQWpiWEpiN2NlM0lIb09OOXduNXk1TXJfRGtVYVFET0xlQWZxMjdGV3Vld2s1VnJXVDJiYl9QSjgzb19hSFE5eE0zLVlGbkMzaHBSWVFPSzdYdldmNVdDdVFReDIyWTdXV29Jem8yNzFMdFhKRFB0cFBlbXhSNmN2T3ZXbjQtZTVoQnJnX0lGaFJVZVcyOXVPU3dLWFg0TW5LQnFJS1pNbTBkVWJGcWw4aHVfQ2ZUSnhRSjZxc3ZHUTlBY3pFMG1ZTEJxZHpGUG5IZy1QdTYwQXA5a2RRcGM1ZFJJZGRNYnNtVEdHSFZ6YjZwUTd2a28yT3Z6ckJmdS1tTmlBMnhIU3JDVjlpRk8wbTVqMjNrbENja3R0U01BencxSnVmSk9saFpaZXlZUGVna3lOTThycUU5S0pCdzc5NF9ySUVFbGlyR2h0X2dVdmpoZVdiellSWjhvaUJpQ1h1NkFYTjQwaTNBUjktTzBCOEcyZ0R4emxVa09pd1NUT1oxV0hKaTBvRXNFY0xrZlpFbmRPSFRvN0tjM3F4dGpOb0dWMEttNFlzU1NEZXFLWnBZbEV3dg?oc=5",
+   "source": "বাংলা ট্রিবিউন",
+   "type": "govt",
+   "title_bn": "ভূমি মন্ত্রণালয়ে ৩০২ পদে নিয়োগ",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2026-12-27T10:44:35+06:00"
+  },
+  {
+   "id": "540de06c65cd",
+   "title": "চাকরি দিচ্ছে ইবনে সিনা, আবেদন করতে পারবেন যারা",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94U25sOXRFOWF1S1VXdTZaNVNzMEZjY2NFQ09TOXhPUGo1NW45TkpVbndsVkFBRXl6dVJnQzVxVHlPQjlud0h0RXNHQkw5TTdG?oc=5",
+   "source": "কালবেলা",
+   "type": "private",
+   "title_bn": "ইবনে সিনায় চাকরি",
+   "category": "স্বাস্থ্য",
+   "deadline": "",
+   "first_seen": "2026-12-27T10:44:35+06:00"
+  },
+  {
+   "id": "7c724b740a72",
+   "title": "ব্র্যাকে নতুন নিয়োগ বিজ্ঞপ্তি, আবেদন শেষ ২ জানুয়ারি",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDTXJOdGpIZFEzQVpFR2l5TVlzVktZV3JmTkVESTBmaDBibWl5SjVvOFpFcDNTdGx0NkhGZjd3ZG9uVWxuWExNNk1mUGhaeWhP?oc=5",
+   "source": "কালবেলা",
+   "type": "private",
+   "title_bn": "ব্র্যাকে নতুন নিয়োগ বিজ্ঞপ্তি",
+   "category": "এনজিও",
+   "deadline": "",
+   "first_seen": "2026-12-27T10:44:35+06:00"
+  },
+  {
+   "id": "379fc488bff3",
+   "title": "MAINTENANCE AGENT MSF Belgium (Medecins Sans Frontieres / Doctors Without Borders) Ukhia Deadline 31 Dec 2026 Experience NA Ukhia Education Literacy is essential NA Deadline: 31 Dec 2026",
+   "url": "https://bdjobs.com/h/details/1571331?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "এমএসএফ বেলজিয়ামে মেইনটেনেন্স এজেন্ট নিয়োগ",
+   "category": "এনজিও",
+   "deadline": "",
+   "first_seen": "2026-12-27T10:44:35+06:00"
+  },
   {
    "id": "0e8d6577833d",
    "title": "বিশেষ বিসিএসে প্রশাসন-পুলিশে নিয়োগের উদ্যোগ",
@@ -45069,138 +45179,6 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-11-27T13:08:36+06:00"
-  },
-  {
-   "id": "e46d980b10d4",
-   "title": "৭৪৬ পদে জাতীয় নিরাপত্তা গোয়েন্দা (NSI) নিয়োগ বিজ্ঞপ্তি ২০২৬ প্রকাশিত!",
-   "url": "https://bdgovtjob.net/national-security-intelligence-nsi-job-circular/",
-   "source": "BD Govt Job",
-   "type": "private",
-   "title_bn": "জাতীয় নিরাপত্তা গোয়েন্দা (NSI) নিয়োগ বিজ্ঞপ্তি",
-   "category": "সরকারি",
-   "deadline": "",
-   "first_seen": "2026-11-27T09:56:19+06:00"
-  },
-  {
-   "id": "8c164260a3e0",
-   "title": "এসএসসি পাসেই পানি উন্নয়ন বোর্ডে চাকরি, মাত্র ৫০ টাকায় আবেদন!",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmTmlQU08zd2luUnBvNFRwYjBFY01abHdRMUtKRjFuYXJ4cFZoNEtNNWZRNU1jdDdhMU9USUZSblZZWmFBekhkSEVXV0ZYYWpY?oc=5",
-   "source": "কালবেলা",
-   "type": "govt",
-   "title_bn": "পানি উন্নয়ন বোর্ডে চাকরি",
-   "category": "সরকারি",
-   "deadline": "",
-   "first_seen": "2026-11-27T09:56:19+06:00"
-  },
-  {
-   "id": "4696465280c2",
-   "title": "Clothing Showroom Manager Proyozon Shop Anywhere in Bangladesh Deadline 27 Dec 2026 Experience 5 to 8 years Anywhere in Bangladesh 5 to 8 years Deadline: 27 Dec 2026",
-   "url": "https://bdjobs.com/h/details/1561124?ln=1",
-   "source": "Bdjobs জব তালিকা",
-   "type": "private",
-   "title_bn": "ক্লোথিং শোরুম ম্যানেজার নিয়োগ",
-   "category": "অন্যান্য",
-   "deadline": "",
-   "first_seen": "2026-11-27T09:56:19+06:00"
-  },
-  {
-   "id": "c81a17e8b451",
-   "title": "বিআইডব্লিউটিসিতে ৪ থেকে ২০তম গ্রেডের চাকরি",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9leHg2c29OWVd0aTdyTTRNQnVNOG1qSVFhTm5iYlljbVNIOE4ta3MzU2h3eGV6Z0RTMC1kdm9MVzAxMmtXRkNvRmJfWUFEVGJhdGVmQ3h5Zmxidk1iNDlfS2dabGtQZVhUT3lvcdIBbEFVX3lxTE9leHg2c29OWVd0aTdyTTRNQnVNOG1qSVFhTm5iYlljbVNIOE4ta3MzU2h3eGV6Z0RTMC1kdm9MVzAxMmtXRkNvRmJfWUFEVGJhdGVmQ3h5Zmxidk1iNDlfS2dabGtQZVhUT3lvcQ?oc=5",
-   "source": "আজকের পত্রিকা",
-   "type": "private",
-   "title_bn": "বিআইডব্লিউটিসিতে ৪ থেকে ২০তম গ্রেডের চাকরি",
-   "category": "সরকারি",
-   "deadline": "",
-   "first_seen": "2026-11-27T07:04:42+06:00"
-  },
-  {
-   "id": "20c903508502",
-   "title": "Marketing Manager IQRA Footwears Industries Ltd. Dhaka Deadline 21 Dec 2026 Experience 5 to 10 years Dhaka 5 to 10 years 21 Dec 2026",
-   "url": "https://bdjobs.com/h/details/1558763?ln=1",
-   "source": "Bdjobs জব তালিকা",
-   "type": "private",
-   "title_bn": "আইকিউরা ফুটওয়্যার ইন্ডাস্ট্রিজে মার্কেটিং ম্যানেজার নিয়োগ",
-   "category": "অন্যান্য",
-   "deadline": "",
-   "first_seen": "2026-11-27T07:04:42+06:00"
-  },
-  {
-   "id": "85ba40c67256",
-   "title": "GM (Sales & Marketing) Rapid Pack Limited Wari Deadline 21 Dec 2026 Experience At least 10 years Wari At least 10 years 21 Dec 2026",
-   "url": "https://bdjobs.com/h/details/1558870?ln=1",
-   "source": "Bdjobs জব তালিকা",
-   "type": "private",
-   "title_bn": "র্যাপিড প্যাক লিমিটেডে জিএম (সেলস অ্যান্ড মার্কেটিং) নিয়োগ",
-   "category": "অন্যান্য",
-   "deadline": "",
-   "first_seen": "2026-11-27T07:04:42+06:00"
-  },
-  {
-   "id": "f78eebd560d5",
-   "title": "General Manager - Customer Intelligence & Sales Ghorer Bazar Dhaka Deadline 19 Dec 2026 Experience At least 10 years Dhaka Education Bachelor of Business Administration (BBA) in Marketing At least 10 years 19 Dec 2026",
-   "url": "https://bdjobs.com/h/details/1558342?ln=1",
-   "source": "Bdjobs জব তালিকা",
-   "type": "private",
-   "title_bn": "ঘরের বাজার-এ জেনারেল ম্যানেজার নিয়োগ",
-   "category": "অন্যান্য",
-   "deadline": "",
-   "first_seen": "2026-11-27T07:04:42+06:00"
-  },
-  {
-   "id": "c6520a5e8116",
-   "title": "Telesales Exicutive Medi Source healthcare Anywhere in Bangladesh Deadline 06 Dec 2026 Experience NA Anywhere in Bangladesh Education HSC NA Deadline: 06 Dec 2026",
-   "url": "https://bdjobs.com/h/details/1561049?ln=1",
-   "source": "Bdjobs জব তালিকা",
-   "type": "private",
-   "title_bn": "মেডি সোর্স হেলথকেয়ারে টেলিসেলস এক্সিকিউটিভ নিয়োগ",
-   "category": "স্বাস্থ্য",
-   "deadline": "",
-   "first_seen": "2026-11-27T07:04:42+06:00"
-  },
-  {
-   "id": "cb2ec427e420",
-   "title": "Home Tutor (Early Childhood Education) TST Ventures Ltd Dhaka Deadline 06 Dec 2026 Experience 1 to 3 years Dhaka Education A Level 1 to 3 years Deadline: 06 Dec 2026",
-   "url": "https://bdjobs.com/h/details/1561114?ln=1",
-   "source": "Bdjobs জব তালিকা",
-   "type": "private",
-   "title_bn": "টিএসটি ভেঞ্চারসে হোম টিউটর নিয়োগ",
-   "category": "শিক্ষা",
-   "deadline": "",
-   "first_seen": "2026-11-27T07:04:42+06:00"
-  },
-  {
-   "id": "64624f62be70",
-   "title": "Delivery Rider Dreams Cooking Khulna, Batiaghata, Khalish... Deadline 26 Dec 2026 Experience 0 to 1 years Khulna, Batiaghata, Khalishpur, Phultala 0 to 1 years Deadline: 26 Dec 2026",
-   "url": "https://bdjobs.com/h/details/1561039?ln=1",
-   "source": "Bdjobs জব তালিকা",
-   "type": "private",
-   "title_bn": "ড্রিমস কুকিংয়ে ডেলিভারি রাইডার নিয়োগ",
-   "category": "অন্যান্য",
-   "deadline": "",
-   "first_seen": "2026-11-27T03:50:01+06:00"
-  },
-  {
-   "id": "1a3c2064c002",
-   "title": "Commercial & Operations Manager SOHOZ SHEBA Dhaka Deadline 06 Dec 2026 Experience 5 to 7 years Dhaka Education Master of Business Administration (MBA) 5 to 7 years Deadline: 06 Dec 2026",
-   "url": "https://bdjobs.com/h/details/1561078?ln=1",
-   "source": "Bdjobs জব তালিকা",
-   "type": "private",
-   "title_bn": "সহজ সেবা-তে কমার্শিয়াল অ্যান্ড অপারেশনস ম্যানেজার নিয়োগ",
-   "category": "অন্যান্য",
-   "deadline": "",
-   "first_seen": "2026-11-27T03:50:01+06:00"
-  },
-  {
-   "id": "214c878e51bd",
-   "title": "Shop Salesman Good Food Dhaka Deadline 06 Dec 2026 Experience 1 to 2 years Dhaka Education SSC 1 to 2 years Deadline: 06 Dec 2026",
-   "url": "https://bdjobs.com/h/details/1560868?ln=1",
-   "source": "Bdjobs জব তালিকা",
-   "type": "private",
-   "title_bn": "গুড ফুড-এ শপ সেলসম্যান নিয়োগ",
-   "category": "অন্যান্য",
-   "deadline": "",
-   "first_seen": "2026-11-27T03:50:01+06:00"
   }
  ]
 }
