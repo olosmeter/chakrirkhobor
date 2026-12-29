@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://chakrirkhobor.pages.dev/sitemap.xml
+Sitemap: https://chakridak.com/sitemap.xml
