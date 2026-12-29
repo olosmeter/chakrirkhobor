@@ -8,7 +8,7 @@ from collections import Counter
 from datetime import datetime, timezone, timedelta
 from urllib.parse import urlsplit
 
-SITE = "https://chakrirkhobor.pages.dev"
+SITE = "https://chakridak.com"
 CONTACT = "nazmul.24x@gmail.com"
 BD = timezone(timedelta(hours=6))
 NOW = datetime.now(BD)
