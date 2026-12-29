@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>আমাদের সম্পর্কে | চাকরির খবর</title><meta name="description" content="চাকরির খবর কীভাবে কাজ করে, বিজ্ঞপ্তি কোথা থেকে আসে এবং আমরা কী করি না।"><meta name="robots" content="index, follow"><link rel="canonical" href="https://chakrirkhobor.pages.dev/about/"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>
+:root{
+ --bg:#f4f7f5;--surface:#fff;--surface2:#edf4ef;--ink:#14251b;--mut:#64766b;
+ --line:#e1e9e3;--green:#16804c;--green2:#dff5e7;--blue:#3868c7;--blue2:#e8efff;
+ --red:#f06a53;--shadow:0 8px 26px rgba(22,55,35,.055);--radius:18px;
+}
+:root[data-theme="dark"]{
+ --bg:#09120e;--surface:#111d16;--surface2:#1a2a20;--ink:#eaf5ed;--mut:#99ad9f;
+ --line:#273a2e;--green:#65d995;--green2:#193d29;--blue:#91b5ff;--blue2:#1c2c48;
+ --red:#ff826c;--shadow:0 8px 28px rgba(0,0,0,.22);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;transition:background .2s,color .2s}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{width:min(900px,calc(100% - 32px));margin:0 auto}
+
+.topbar{padding:14px 0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.18rem}
+.logo{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;color:#062313;background:linear-gradient(135deg,#77e5a0,#1b9a59);font-weight:800;font-size:22px;box-shadow:0 5px 15px #16804c22}
+.navright{display:flex;align-items:center;gap:9px}
+.navlink{color:var(--mut);font-size:.94rem}
+.iconbtn{width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:13px;cursor:pointer}
+.iconbtn svg{width:19px;height:19px}
+
+.hero{position:relative;margin-top:9px;padding:28px 28px 24px;border-radius:26px;background:linear-gradient(120deg,#0d3b26,#145b39 70%,#17804c);color:#f2fff6;overflow:hidden;box-shadow:0 14px 34px rgba(13,59,38,.15)}
+.hero:after{content:"";position:absolute;width:290px;height:290px;right:-105px;top:-130px;border-radius:50%;border:1px solid #ffffff20;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff06}
+.hero-inner{position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border:1px solid #ffffff25;background:#ffffff12;border-radius:99px;font-size:.86rem;color:#c9f5d8}
+.pulse{width:7px;height:7px;background:#77efa4;border-radius:50%;box-shadow:0 0 0 4px #77efa422}
+.eyerow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.mailbtn{display:grid;place-items:center;width:34px;height:34px;border:1px solid #ffffff25;background:#ffffff12;border-radius:50%;color:#c9f5d8}
+.mailbtn svg{width:17px;height:17px}
+.mailbtn:hover{background:#ffffff22}
+h1{font-size:clamp(1.8rem,5vw,2.65rem);line-height:1.25;margin:13px 0 7px;font-weight:800;letter-spacing:-.4px}
+.hero p{margin:0;color:#d3eadb;font-size:1rem;max-width:34em}
+.statrow{display:flex;align-items:stretch;gap:10px;flex-wrap:wrap;margin-top:20px}
+.statbox{padding:10px 14px;border:1px solid #ffffff22;background:#ffffff0e;border-radius:14px;min-width:135px}
+.statbox strong{font-size:1.27rem;line-height:1.2;display:block;font-weight:700}
+.statbox span{display:block;font-size:.83rem;color:#d0e8d8;margin-top:3px}
+.updated{font-size:.82rem;color:#c5e1cf;align-self:center;padding-left:2px}
+
+.tools{margin-top:16px;padding:14px;border:1px solid var(--line);background:var(--surface);border-radius:20px;box-shadow:var(--shadow)}
+.searchwrap{position:relative}
+.searchicon{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:19px;height:19px;color:var(--mut)}
+#q{width:100%;padding:12px 44px 12px 43px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);font-size:16px;outline:none}
+#q:focus{border-color:var(--green);box-shadow:0 0 0 3px color-mix(in srgb,var(--green) 15%,transparent)}
+#q::placeholder{color:var(--mut)}
+.clearsearch{position:absolute;right:9px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:var(--mut);font-size:20px;cursor:pointer;padding:4px 8px;display:none}
+.filterline{display:flex;align-items:center;gap:9px;margin-top:12px}
+.filterlabel{font-size:.83rem;color:var(--mut);white-space:nowrap}
+.row{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:1px 0;flex:1}
+.row::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:35px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:.9rem;cursor:pointer;transition:.16s}
+.chip small{color:var(--mut);font-size:.78rem;margin-left:3px}
+.chip:hover{border-color:var(--green)}
+.chip.on{background:var(--green);border-color:var(--green);color:#fff}
+.chip.on small{color:inherit;opacity:.78}
+.divider{height:1px;background:var(--line);margin:12px 0}
+#cats{padding-bottom:2px}
+
+main{padding:12px 0 40px}
+.grp{margin-top:23px}
+.grp h2{display:flex;align-items:center;gap:10px;margin:0 0 11px;font-size:1.12rem;font-weight:700}
+.grp h2:before{content:"";width:5px;height:21px;border-radius:5px;background:var(--green)}
+.grp h2 small{margin-left:auto;color:var(--mut);background:var(--surface);border:1px solid var(--line);padding:2px 10px;border-radius:999px;font-size:.8rem;font-weight:500}
+.list{display:grid;gap:10px}
+.job{position:relative;display:block;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 16px 14px 18px;box-shadow:var(--shadow);transition:transform .18s,border-color .18s,box-shadow .18s;overflow:hidden}
+.job:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--line)}
+.job.govt:before{background:var(--green)}
+.job.private:before{background:var(--blue)}
+.job:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--green) 35%,var(--line));box-shadow:0 12px 28px rgba(22,55,35,.09)}
+.ttl{display:block;font-weight:700;font-size:1.03rem;line-height:1.52;overflow-wrap:anywhere}
+.dot{display:inline-block;width:7px;height:7px;margin-left:7px;border-radius:50%;background:var(--red);vertical-align:middle;box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 12%,transparent)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:5px 9px;margin-top:9px;color:var(--mut);font-size:.83rem}
+.tag{padding:1px 9px;border-radius:999px;font-size:.78rem;font-weight:600}
+.govt .tag{color:var(--green);background:var(--green2)}
+.private .tag{color:var(--blue);background:var(--blue2)}
+.when{margin-left:auto}
+.none{display:none;text-align:center;padding:40px 12px;color:var(--mut)}
+.none p{margin:0 0 14px}
+.empty{padding:50px 15px;text-align:center;color:var(--mut);background:var(--surface);border:1px dashed var(--line);border-radius:18px}
+footer{padding:20px 0 36px;text-align:center;color:var(--mut);font-size:.84rem;border-top:1px solid var(--line)}
+.footerbrand{font-weight:600;color:var(--ink);margin-bottom:3px}
+.mobilebottom{display:none}
+
+@media(max-width:640px){
+ .wrap{width:min(900px,calc(100% - 22px))}
+ .topbar{padding:10px 0}
+ .brand{font-size:1.05rem}
+ .logo{width:38px;height:38px;border-radius:12px}
+ .navlink{display:none}
+ .hero{padding:23px 18px 20px;border-radius:21px;margin-top:4px}
+ .hero:after{width:220px;height:220px;right:-115px;top:-100px}
+ h1{font-size:1.8rem}
+ .statrow{gap:8px;margin-top:16px}
+ .statbox{min-width:calc(50% - 5px);flex:1;padding:9px 11px}
+ .statbox strong{font-size:1.18rem}
+ .updated{width:100%;padding:3px 0 0}
+ .tools{padding:11px;border-radius:17px;margin-top:12px}
+ .filterline{display:block}
+ .filterlabel{display:block;margin-bottom:6px}
+ .row{gap:6px}
+ .chip{padding:5px 11px;min-height:34px}
+ .divider{margin:10px 0}
+ main{padding-top:5px;padding-bottom:80px}
+ .grp{margin-top:20px}
+ .job{padding:13px 13px 12px 16px;border-radius:14px}
+ .ttl{font-size:1rem}
+ .meta{font-size:.8rem;gap:4px 8px}
+ .when{margin-left:0}
+ footer{padding-bottom:95px}
+ .mobilebottom{display:flex;position:fixed;z-index:8;bottom:9px;left:10px;right:10px;justify-content:space-around;gap:5px;padding:9px 7px;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 28px #0002}
+ .mobilebottom a{display:flex;flex-direction:column;align-items:center;gap:1px;font-size:.73rem;color:var(--mut);min-width:55px}
+ .mobilebottom svg{width:19px;height:19px}
+ .mobilebottom a:first-child{color:var(--green)}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.pagenav{margin-top:14px}.pagenav .row{padding-bottom:3px}a.chip{display:inline-flex;align-items:center;gap:4px}.intro{margin-top:14px;padding:13px 16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;color:var(--mut);font-size:.95rem;line-height:1.7}.footlinks{margin-top:8px}.footlinks a{margin:0 8px;color:var(--green);font-weight:600}.article{margin-top:14px;padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:20px}.article h1{font-size:1.7rem;margin:0 0 12px}.article h2{font-size:1.1rem;margin:20px 0 6px}.article a{color:var(--green);font-weight:600}</style><script>try{var t=localStorage.getItem("jobsite-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script></head><body><div class="wrap"><header class="topbar"><div class="nav"><a class="brand" href="/" aria-label="চাকরির খবর হোম"><span class="logo">চ</span><span>চাকরির খবর</span></a></div></header><article class="article"><h1>আমাদের সম্পর্কে</h1><p>চাকরির খবর বাংলাদেশের সরকারি ও বেসরকারি চাকরির বিজ্ঞপ্তি এক জায়গায় দেখার একটি তালিকা-সাইট।</p><h2>বিজ্ঞপ্তি কোথা থেকে আসে</h2><p>বিজ্ঞপ্তিগুলো বিভিন্ন সংবাদমাধ্যম ও চাকরির সাইট থেকে স্বয়ংক্রিয়ভাবে সংগ্রহ করে তালিকাভুক্ত করা হয়। প্রতিটি বিজ্ঞপ্তির সাথে মূল সোর্সের নাম ও লিংক দেওয়া থাকে, এবং আবেদন মূল সাইটেই করতে হয়।</p><h2>আমরা যা করি না</h2><p>আমরা নিজেরা চাকরি দিই না, কোনো আবেদন গ্রহণ করি না এবং কারও কাছ থেকে টাকা নিই না। চাকরি দেওয়ার নামে কেউ টাকা চাইলে সতর্ক থাকুন।</p><h2>ভুল পেলে জানান</h2><p>কোনো বিজ্ঞপ্তির ক্যাটাগরি, তারিখ বা লিংক ভুল মনে হলে ইমেইলে জানান: <a href="mailto:nazmul.24x@gmail.com">nazmul.24x@gmail.com</a>। আবেদনের আগে সবসময় মূল বিজ্ঞপ্তি যাচাই করে নিন।</p></article><footer><div class="footerbrand">চাকরির খবর</div>তথ্য সরাসরি মূল সাইট থেকে সংগৃহীত। আবেদনের আগে মূল বিজ্ঞপ্তি যাচাই করে নিন।<div class="footlinks"><a href="/about/">আমাদের সম্পর্কে</a><a href="/privacy/">গোপনীয়তা নীতি</a></div></footer></div></body></html>
