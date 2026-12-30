@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>সিভি বানান | চাকরি ডাক (Chakridak)</title>
+<meta name="description" content="তথ্য দিয়ে বিনামূল্যে বাংলা সিভি তৈরি করুন।">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Tiro+Bangla&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f5f8f6;--card:#fff;--ink:#10251c;--mute:#566b61;--line:#d5e2da;--green:#0b5d43;--on:#fff;--red:#c92a3c}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0d1713;--card:#15231d;--ink:#e6f0ea;--mute:#9db3a8;--line:#294036;--green:#4cc39a;--on:#06241a;--red:#ff7a86}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hind Siliguri",sans-serif}
+.wrap{max-width:720px;margin:auto;padding:0 16px}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 0}
+.logo{font:26px "Tiro Bangla",serif;color:var(--green)}
+button,input,select,textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;width:100%}
+button{cursor:pointer;width:auto;font-weight:600}
+.on,.main{background:var(--green);border-color:var(--green);color:var(--on)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+h1{font:400 30px/1.35 "Tiro Bangla",serif;margin:18px 0 10px}
+#district{font-size:20px;font-weight:700;border:2px solid var(--green);padding:14px}
+.row{display:flex;gap:8px;margin-top:8px}
+#count{color:var(--mute);margin:14px 0 4px}
+.job{background:var(--card);border-bottom:1px solid var(--line);padding:14px}
+.job h2{font-size:18px;line-height:1.45;margin:0 0 4px}
+.job p{margin:0 0 8px;color:var(--mute);font-size:14px}
+.job b{color:var(--red)}
+.job a{display:inline-block;text-decoration:none;border-radius:8px;padding:6px 18px;background:var(--green);color:var(--on);font-weight:600}
+#more{display:block;margin:16px auto}
+label{display:block;margin-top:10px;font-weight:600}
+#cv{background:#fff;color:#111;padding:24px;margin:20px 0;border:1px solid var(--line);white-space:pre-line;overflow-wrap:anywhere}
+#cv h2{margin:0;color:#0b5d43}
+#cv h3{border-bottom:2px solid #0b5d43;margin:16px 0 6px;font-size:17px}
+#cv img{float:right;width:96px;height:112px;object-fit:cover}
+[hidden]{display:none!important}
+footer{color:var(--mute);padding:24px 0;font-size:14px}
+@media print{header,footer,#jobs,#form,#actions{display:none!important}body{background:#fff}#cv{border:0;margin:0;padding:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="logo" href="/">চাকরি ডাক</a><a href="/">চাকরি দেখুন</a></header>
+<main>
+<div id="form">
+    <h1>তথ্য দিন, সিভি তৈরি হবে</h1>
+    <label>ছবি (ঐচ্ছিক)<input id="photo" type="file" accept="image/*"></label>
+    <div id="fields"></div>
+    <p><button class="main" id="make">সিভি তৈরি করুন</button></p>
+    <p>আপনার তথ্য কোথাও জমা হয় না, শুধু আপনার ফোনেই থাকে।</p>
+  </div>
+  <div id="cv" hidden></div>
+  <p id="actions" hidden><button class="main" onclick="print()">PDF ডাউনলোড করুন</button></p>
+</main>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const el=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e};
+const F=[["name","পূর্ণ নাম"],["job","যে পদে আবেদন"],["phone","মোবাইল"],["email","ইমেইল"],["address","ঠিকানা"],["about","নিজের সম্পর্কে",1],["edu","শিক্ষাগত যোগ্যতা",1],["exp","অভিজ্ঞতা",1],["skill","দক্ষতা",1],["lang","ভাষা"],["father","পিতার নাম"],["mother","মাতার নাম"],["dob","জন্ম তারিখ"]];
+F.forEach(([id,label,big])=>{
+  const l=el("label",label),i=document.createElement(big?"textarea":"input");
+  i.id="f_"+id;if(big)i.rows=3;l.append(i);$("fields").append(l);
+});
+let photo="";
+$("photo").onchange=e=>{const f=e.target.files[0];if(!f){photo="";return}const r=new FileReader();r.onload=()=>photo=r.result;r.readAsDataURL(f)};
+
+$("make").onclick=()=>{
+  const v=id=>$("f_"+id).value.trim(),cv=$("cv");
+  if(!v("name")||!v("phone")){alert("নাম ও মোবাইল নম্বর লিখুন");return}
+  cv.textContent="";
+  if(photo){const im=new Image();im.src=photo;im.alt="ছবি";cv.append(im)}
+  cv.append(el("h2",v("name")),el("div",[v("job"),v("phone"),v("email"),v("address")].filter(Boolean).join("\n")));
+  [["about","নিজের সম্পর্কে"],["edu","শিক্ষাগত যোগ্যতা"],["exp","অভিজ্ঞতা"],["skill","দক্ষতা"],["lang","ভাষা"]].forEach(([id,h])=>{if(v(id))cv.append(el("h3",h),el("div",v(id)))});
+  const p=[["father","পিতা"],["mother","মাতা"],["dob","জন্ম তারিখ"]].filter(([id])=>v(id)).map(([id,h])=>h+": "+v(id)).join("\n");
+  if(p)cv.append(el("h3","ব্যক্তিগত তথ্য"),el("div",p));
+  cv.hidden=$("actions").hidden=false;cv.scrollIntoView();
+};
+
+</script>
+</body>
+</html>
