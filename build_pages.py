@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """jobs.json থেকে index.html, sitemap.xml ও robots.txt বানায়।"""
 import json
+import unicodedata
 import os
 import re
 from html import escape
@@ -57,6 +58,13 @@ GOVT_KW = [
     "পার্বত্য জেলা পরিষদ",
 ]
 
+# বট "private" দিলেও এগুলো থাকলে সরকারি
+GOVT_SURE = [
+    "মন্ত্রণালয়", "অধিদপ্তর", "অধিদফতর", "পরিদপ্তর", "বিসিএস", "পিএসসি", "কনস্টেবল",
+    "জেলা প্রশাসক", "সিভিল সার্জন", "সিটি কর্পোরেশন", "সিটি করপোরেশন", "ডিএসসিসি",
+    "ডিএনসিসি", "বিআইডব্লিউটিএ", "কাস্টম হাউস", "সেনাবাহিনী", "গ্রাম পুলিশ",
+]
+
 PRIVATE_KW = [
     "লিমিটেড", "পিএলসি", "এনজিও", "প্রাইভেট",
     "বেসরকারি", "গ্রুপ", "গ্রামীণফোন",
@@ -105,7 +113,13 @@ def kind_of(j, title):
     """
     t = str(j.get("type", "")).strip().lower()
 
-    if t in ("govt", "private"):
+    if t == "govt":
+        return t
+
+    if t == "private":
+        head = f"{title} {j.get('title', '')}"
+        if any(k in head for k in GOVT_SURE) and not any(k in head for k in PRIVATE_KW):
+            return "govt"
         return t
 
     # বট type-এ বাংলা/ভিন্ন বানান দিলেও ধরার চেষ্টা
@@ -196,6 +210,17 @@ CAT_RULES = [
         "ক্লিনার", "মালী", "লিফট", "অপারেটর"
     ]),
 ]
+
+DISTRICTS = ("ঢাকা ফরিদপুর গাজীপুর গোপালগঞ্জ কিশোরগঞ্জ মাদারীপুর মানিকগঞ্জ মুন্সিগঞ্জ নারায়ণগঞ্জ নরসিংদী রাজবাড়ী শরীয়তপুর টাঙ্গাইল "
+    "চট্টগ্রাম বান্দরবান ব্রাহ্মণবাড়িয়া চাঁদপুর কুমিল্লা কক্সবাজার ফেনী খাগড়াছড়ি লক্ষ্মীপুর নোয়াখালী রাঙ্গামাটি রাজশাহী বগুড়া জয়পুরহাট "
+    "নওগাঁ নাটোর চাঁপাইনবাবগঞ্জ পাবনা সিরাজগঞ্জ খুলনা বাগেরহাট চুয়াডাঙ্গা যশোর ঝিনাইদহ কুষ্টিয়া মাগুরা মেহেরপুর নড়াইল সাতক্ষীরা "
+    "বরিশাল বরগুনা ভোলা ঝালকাঠি পটুয়াখালী পিরোজপুর সিলেট হবিগঞ্জ মৌলভীবাজার সুনামগঞ্জ রংপুর দিনাজপুর গাইবান্ধা কুড়িগ্রাম "
+    "লালমনিরহাট নীলফামারী পঞ্চগড় ঠাকুরগাঁও ময়মনসিংহ জামালপুর নেত্রকোণা শেরপুর").split()
+
+
+def nfc(s):
+    return unicodedata.normalize("NFC", s)
+
 
 NOT_CATS = {"", "সরকারি", "বেসরকারি", "অন্যান্য"}
 
@@ -484,8 +509,11 @@ for j in jobs:
     )
 
     q = escape(
-        f"{title} {raw_title} {source} {cat}".lower()
+        nfc(f"{title} {raw_title} {source} {cat}".lower())
     )
+
+    head = nfc(f"{title} {raw_title}")
+    dist = " ".join(d for d in DISTRICTS if nfc(d) in head)
 
     deadline_html = (
         f'<span>শেষ: {escape(fmt_deadline(j.get("deadline")))}</span>'
@@ -498,7 +526,7 @@ for j in jobs:
     buckets[g].append(
         f'<a class="job {kind}" href="{escape(str(j["url"]).strip())}" '
         f'target="_blank" rel="nofollow noopener noreferrer" '
-        f'data-k="{kind}" data-c="{escape(cat)}" data-q="{q}">'
+        f'data-k="{kind}" data-c="{escape(cat)}" data-q="{q}" data-d="{dist}">'
         f'<span class="ttl">{escape(title)}'
         f'{dot_html}</span>'
         f'<span class="meta">'
@@ -538,7 +566,7 @@ PAGE = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>চাকরির খবর | সরকারি ও বেসরকারি নতুন চাকরি</title>
+<title>চাকরি ডাক (Chakridak) | সরকারি ও বেসরকারি নতুন চাকরি</title>
 <meta name="description" content="বাংলাদেশের সরকারি ও বেসরকারি সব নতুন চাকরির বিজ্ঞপ্তি এক জায়গায়। আজকের চাকরির খবর, শেষ তারিখ ও আবেদনের লিংক, প্রতি কয়েক ঘণ্টায় আপডেট।">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#16804c">
@@ -548,10 +576,10 @@ PAGE = """<!DOCTYPE html>
 <meta property="og:site_name" content="চাকরির খবর">
 <meta property="og:locale" content="bn_BD">
 <meta property="og:url" content="__SITE__/">
-<meta property="og:title" content="চাকরির খবর | সরকারি ও বেসরকারি নতুন চাকরি">
+<meta property="og:title" content="চাকরি ডাক (Chakridak) | সরকারি ও বেসরকারি নতুন চাকরি">
 <meta property="og:description" content="বাংলাদেশের সরকারি ও বেসরকারি নতুন চাকরির বিজ্ঞপ্তি, প্রতি কয়েক ঘণ্টায় আপডেট।">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="চাকরির খবর | সরকারি ও বেসরকারি নতুন চাকরি">
+<meta name="twitter:title" content="চাকরি ডাক (Chakridak) | সরকারি ও বেসরকারি নতুন চাকরি">
 <meta name="twitter:description" content="বাংলাদেশের সরকারি ও বেসরকারি নতুন চাকরির বিজ্ঞপ্তি, প্রতি কয়েক ঘণ্টায় আপডেট।">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"চাকরির খবর","url":"__SITE__/","inLanguage":"bn-BD"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -618,6 +646,8 @@ h1{font-size:clamp(1.8rem,5vw,2.65rem);line-height:1.25;margin:13px 0 7px;font-w
 .chip:hover{border-color:var(--green)}
 .chip.on{background:var(--green);border-color:var(--green);color:#fff}
 .chip.on small{color:inherit;opacity:.78}
+#dist{flex:1;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);font:inherit}
+.job{content-visibility:auto;contain-intrinsic-size:auto 100px}
 .divider{height:1px;background:var(--line);margin:12px 0}
 #cats{padding-bottom:2px}
 
@@ -685,7 +715,7 @@ footer{padding:20px 0 36px;text-align:center;color:var(--mut);font-size:.84rem;b
 <header class="topbar">
  <div class="nav">
   <a class="brand" href="__SITE__/" aria-label="চাকরির খবর হোম"><span class="logo">চ</span><span>চাকরির খবর</span></a>
-  <div class="navright"><a class="navlink" href="#feed">সাম্প্রতিক বিজ্ঞপ্তি</a><button class="iconbtn" id="theme" aria-label="থিম পরিবর্তন" title="থিম পরিবর্তন">
+  <div class="navright"><a class="chip" href="/cv/">সিভি বানান</a><button class="iconbtn" id="theme" aria-label="থিম পরিবর্তন" title="থিম পরিবর্তন">
    <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
   </button></div>
  </div>
@@ -712,6 +742,7 @@ footer{padding:20px 0 36px;text-align:center;color:var(--mut);font-size:.84rem;b
  <div class="filterline"><span class="filterlabel">চাকরির ধরন</span><div class="row" id="kinds">
   <button class="chip on" data-k="all">সব চাকরি</button><button class="chip" data-k="govt">সরকারি</button><button class="chip" data-k="private">বেসরকারি</button>
  </div></div>
+ <div class="filterline"><span class="filterlabel">জেলা</span><select id="dist" aria-label="জেলা"><option value="">সব জেলা</option>__DISTRICTS__</select></div>
  <div class="divider"></div>
  <div class="filterline"><span class="filterlabel">ক্যাটাগরি</span><div class="row" id="cats"><button class="chip on" data-c="">সব ক্যাটাগরি</button>__CHIPS__</div></div>
 </section>
@@ -725,11 +756,11 @@ __LIST__
 <a href="__SITE__/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7"/><path d="M5 9v11h14V9M9 20v-6h6v6"/></svg><span>হোম</span></a>
 <a href="#q" onclick="document.getElementById('q').focus()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>খুঁজুন</span></a>
 <a href="#kinds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 9h8M8 13h5"/></svg><span>ফিল্টার</span></a>
-<a href="#feed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 5h16M4 12h16M4 19h16"/></svg><span>তালিকা</span></a>
+<a href="/cv/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 5h16M4 12h16M4 19h16"/></svg><span>সিভি বানান</span></a>
 </nav>
 <script>
 (function(){
-var k="all",c="",q=document.getElementById("q"),clearq=document.getElementById("clearq"),
+var dist=document.getElementById("dist")||{value:"",addEventListener:function(){}},k="all",c="",q=document.getElementById("q"),clearq=document.getElementById("clearq"),
 jobs=[].slice.call(document.querySelectorAll(".job")),
 grps=[].slice.call(document.querySelectorAll(".grp")),
 none=document.getElementById("none");
@@ -740,9 +771,9 @@ document.querySelectorAll("#cats .chip").forEach(function(x){x.classList.toggle(
 clearq.style.display=q.value?"block":"none";
 }
 function run(){
-var s=q.value.trim().toLowerCase(),shown=0;
+var s=q.value.trim().toLowerCase().normalize("NFC"),d=dist.value,shown=0;
 jobs.forEach(function(j){
-var ok=(k==="all"||j.dataset.k===k)&&(!c||j.dataset.c===c)&&(!s||j.dataset.q.indexOf(s)>-1);
+var ok=(k==="all"||j.dataset.k===k)&&(!c||j.dataset.c===c)&&(!s||j.dataset.q.indexOf(s)>-1)&&(!d||j.dataset.d.split(" ").indexOf(d)>-1);
 j.style.display=ok?"":"none";if(ok)shown++;});
 grps.forEach(function(g){
 var n=0;g.querySelectorAll(".job").forEach(function(j){if(j.style.display!=="none")n++});
@@ -750,16 +781,17 @@ g.style.display=n?"":"none";
 var sm=g.querySelector("small");if(sm)sm.textContent=bn(n)+"টি";});
 /* ধরন + সার্চ উভয়ই চিপের সংখ্যায় ধরা হয়; সিলেক্টেড চিপ ০ হলেও দৃশ্যমান থাকে */
 document.querySelectorAll("#cats .chip:not([data-c=''])").forEach(function(b){
-var n=jobs.filter(function(j){return (k==="all"||j.dataset.k===k)&&(!s||j.dataset.q.indexOf(s)>-1)&&j.dataset.c===b.dataset.c}).length;
+var n=jobs.filter(function(j){return (k==="all"||j.dataset.k===k)&&(!s||j.dataset.q.indexOf(s)>-1)&&(!d||j.dataset.d.split(" ").indexOf(d)>-1)&&j.dataset.c===b.dataset.c}).length;
 b.style.display=(n||b.dataset.c===c)?"":"none";
 var sm=b.querySelector("small");if(sm)sm.textContent=bn(n);});
 none.style.display=(shown||!jobs.length)?"none":"block";
 mark();}
 document.querySelectorAll("#kinds .chip").forEach(function(b){b.addEventListener("click",function(){k=b.dataset.k;run()})});
 document.querySelectorAll("#cats .chip").forEach(function(b){b.addEventListener("click",function(){c=b.dataset.c;run()})});
-document.getElementById("reset").addEventListener("click",function(){k="all";c="";q.value="";run()});
+document.getElementById("reset").addEventListener("click",function(){k="all";c="";q.value="";dist.value="";run()});
 clearq.addEventListener("click",function(){q.value="";run();q.focus()});
 q.addEventListener("input",run);
+dist.addEventListener("change",run);
 
 /* থিম টগল — চাকরি সংগ্রহ বা শিডিউল অটোমেশনে কোনো প্রভাব নেই */
 var themeBtn=document.getElementById("theme"),root=document.documentElement,icon=document.getElementById("themeIcon");
@@ -793,6 +825,7 @@ html = (
     .replace("__COUNT__", bn(len(jobs)))
     .replace("__UPD__", escape(upd))
     .replace("__CHIPS__", chips)
+    .replace("__DISTRICTS__", "".join(f"<option>{d}</option>" for d in DISTRICTS))
     .replace("__LIST__", body)
 )
 
@@ -853,7 +886,7 @@ def write_sitemap(extra_urls=None):
     _write_atomic("sitemap.xml", "\n".join(lines) + "\n")
 
 
-write_sitemap()
+write_sitemap(["/cv/"])
 
 _write_atomic(
     "robots.txt",
@@ -879,7 +912,7 @@ try:
 
     if _extra:
         try:
-            write_sitemap(_extra)
+            write_sitemap(["/cv/", *_extra])
             print(
                 f"sitemap.xml extended with {len(_extra)} extra URL(s)"
             )
