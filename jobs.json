@@ -1,8 +1,63 @@
 {
- "updated": "2026-12-30T17:03:11+06:00",
- "count": 4108,
+ "updated": "2026-12-30T17:17:10+06:00",
+ "count": 4113,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "be1417a544e2",
+   "title": "আইপিডিসি ফাইন্যান্সের নিয়োগ বিজ্ঞপ্তি, কর্মস্থল ঢাকা",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBod2xKdU5SZTd0b2diZGpoUWE2dk9Ud1dHc28xcmhVaHhpWjFza0tUTzhmWjYwRFBfTFdVMzJTdW54VFAycTlOektWYmlPUW5lcTVacHRNYnBBZkxWM1E?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "আইপিডিসি ফাইন্যান্সের নিয়োগ বিজ্ঞপ্তি",
+   "category": "ব্যাংক",
+   "deadline": "",
+   "first_seen": "2026-12-30T17:17:10+06:00"
+  },
+  {
+   "id": "daefbfded690",
+   "title": "Medical Promotion Officer Labaid Pharmaceuticals Ltd. Anywhere in Bangladesh Deadline 02 Jan 2027 Experience NA Anywhere in Bangladesh Education Master's/Bachelor's degree in any discipline NA Deadline: 02 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1572604?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "ল্যাবএইড ফার্মাসিউটিক্যালসে মেডিকেল প্রমোশন অফিসার পদে নিয়োগ",
+   "category": "স্বাস্থ্য",
+   "deadline": "",
+   "first_seen": "2026-12-30T17:17:10+06:00"
+  },
+  {
+   "id": "dd1989966b1d",
+   "title": "Finance & Admin Officer NGO Forum for Public Health Sunamganj Deadline 05 Jan 2027 Experience At least 5 years Sunamganj Education Master's in Accounting/Finance At least 5 years Deadline: 05 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1572533?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "এনজিও ফোরাম ফর পাবলিক হেলথে ফাইন্যান্স অ্যান্ড অ্যাডমিন অফিসার পদে নিয়োগ",
+   "category": "এনজিও",
+   "deadline": "",
+   "first_seen": "2026-12-30T17:17:10+06:00"
+  },
+  {
+   "id": "bb2983a23e58",
+   "title": "CCTV Operator's Job Vacanci in Kuwait The Nazifa Recruitment Services Kuwait Deadline 29 Jan 2027 Experience 1 to 3 years Kuwait Education SSC 1 to 3 years Deadline: 29 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1572540?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "কুয়েতে সিসিটিভি অপারেটর পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-30T17:17:10+06:00"
+  },
+  {
+   "id": "0e51a7b11552",
+   "title": "Assistant Manager - Sales - Food Ingredients Vigo Organic Savar Deadline 09 Jan 2027 Experience NA Savar NA Deadline: 09 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1572534?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "ভিগো অর্গানিক্সে অ্যাসিস্ট্যান্ট ম্যানেজার পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2026-12-30T17:17:10+06:00"
+  },
   {
    "id": "dadd1b180d4b",
    "title": "ডেসকোর ব্যবস্থাপনা পরিচালক পদে আবেদনের সময় বাড়ল",
