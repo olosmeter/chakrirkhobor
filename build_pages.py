@@ -10,7 +10,7 @@ from datetime import datetime, timezone, timedelta
 from urllib.parse import urlsplit
 
 SITE = "https://chakridak.com"
-CONTACT = "nazmul.24x@gmail.com"
+CONTACT = "info@chakridak.com"
 BD = timezone(timedelta(hours=6))
 NOW = datetime.now(BD)
 
@@ -708,6 +708,19 @@ footer{padding:20px 0 36px;text-align:center;color:var(--mut);font-size:.84rem;b
  .mobilebottom a:first-child{color:var(--green)}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.hero{padding:16px 16px 14px}
+h1{font-size:1.35rem;margin:0}
+.eyebrow,.hero p{display:none}
+.hero .eyerow{position:absolute;right:0;top:0}
+.hero h1{padding-right:44px}
+.statrow{margin-top:10px;gap:8px}
+.statbox{padding:6px 12px;min-width:0;flex:1}
+.updated{width:100%;padding:0}
+button.statbox{color:inherit;font:inherit;text-align:left;cursor:pointer;background:#fff;color:#0d3b26}
+button.statbox span{color:#0d3b26;font-weight:600}
+button.statbox.on{background:#ffd54a}
+.cvbtn{background:#e8590c;color:#fff;border-radius:999px;padding:9px 16px;font-weight:700}
+.mobilebottom a.cvnav{background:#e8590c;color:#fff;border-radius:12px;padding:3px 10px}
 </style>
 </head>
 <body>
@@ -715,7 +728,7 @@ footer{padding:20px 0 36px;text-align:center;color:var(--mut);font-size:.84rem;b
 <header class="topbar">
  <div class="nav">
   <a class="brand" href="__SITE__/" aria-label="চাকরির খবর হোম"><span class="logo">চ</span><span>চাকরির খবর</span></a>
-  <div class="navright"><a class="chip" href="/cv/">সিভি বানান</a><button class="iconbtn" id="theme" aria-label="থিম পরিবর্তন" title="থিম পরিবর্তন">
+  <div class="navright"><a class="cvbtn" href="/cv/">📄 সিভি বানান</a><button class="iconbtn" id="theme" aria-label="থিম পরিবর্তন" title="থিম পরিবর্তন">
    <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
   </button></div>
  </div>
@@ -727,7 +740,7 @@ footer{padding:20px 0 36px;text-align:center;color:var(--mut);font-size:.84rem;b
   <h1>আপনার ক্যারিয়ারের <br>পরবর্তী সুযোগ খুঁজুন</h1>
   <p>বাংলাদেশের সরকারি ও বেসরকারি নিয়োগ বিজ্ঞপ্তি—সব এক জায়গায়, সহজে খুঁজুন।</p>
   <div class="statrow">
-   <div class="statbox"><strong>__TODAY__টি</strong><span>আজকের নতুন বিজ্ঞপ্তি</span></div>
+   <button type="button" class="statbox" id="today" aria-pressed="false"><strong>__TODAY__টি</strong><span>আজকের চাকরি দেখুন ›</span></button>
    <div class="statbox"><strong>__COUNT__টি</strong><span>মোট চাকরির বিজ্ঞপ্তি</span></div>
    <div class="updated">সর্বশেষ আপডেট: __UPD__</div>
   </div>
@@ -756,7 +769,7 @@ __LIST__
 <a href="__SITE__/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7"/><path d="M5 9v11h14V9M9 20v-6h6v6"/></svg><span>হোম</span></a>
 <a href="#q" onclick="document.getElementById('q').focus()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>খুঁজুন</span></a>
 <a href="#kinds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 9h8M8 13h5"/></svg><span>ফিল্টার</span></a>
-<a href="/cv/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 5h16M4 12h16M4 19h16"/></svg><span>সিভি বানান</span></a>
+<a class="cvnav" href="/cv/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 5h16M4 12h16M4 19h16"/></svg><span>সিভি বানান</span></a>
 </nav>
 <script>
 (function(){
@@ -764,6 +777,8 @@ var dist=document.getElementById("dist")||{value:"",addEventListener:function(){
 jobs=[].slice.call(document.querySelectorAll(".job")),
 grps=[].slice.call(document.querySelectorAll(".grp")),
 none=document.getElementById("none");
+var todayOnly=false,todayBtn=document.getElementById("today");
+grps.forEach(function(g){var h=g.querySelector("h2");if(h&&h.textContent.indexOf("আজকের")===0)g.querySelectorAll(".job").forEach(function(j){j.dataset.t="1"})});
 function bn(n){return String(n).replace(/[0-9]/g,function(d){return "০১২৩৪৫৬৭৮৯"[d]})}
 function mark(){
 document.querySelectorAll("#kinds .chip").forEach(function(x){x.classList.toggle("on",x.dataset.k===k)});
@@ -773,7 +788,7 @@ clearq.style.display=q.value?"block":"none";
 function run(){
 var s=q.value.trim().toLowerCase().normalize("NFC"),d=dist.value,shown=0;
 jobs.forEach(function(j){
-var ok=(k==="all"||j.dataset.k===k)&&(!c||j.dataset.c===c)&&(!s||j.dataset.q.indexOf(s)>-1)&&(!d||j.dataset.d.split(" ").indexOf(d)>-1);
+var ok=(!todayOnly||j.dataset.t==="1")&&(k==="all"||j.dataset.k===k)&&(!c||j.dataset.c===c)&&(!s||j.dataset.q.indexOf(s)>-1)&&(!d||j.dataset.d.split(" ").indexOf(d)>-1);
 j.style.display=ok?"":"none";if(ok)shown++;});
 grps.forEach(function(g){
 var n=0;g.querySelectorAll(".job").forEach(function(j){if(j.style.display!=="none")n++});
@@ -781,16 +796,22 @@ g.style.display=n?"":"none";
 var sm=g.querySelector("small");if(sm)sm.textContent=bn(n)+"টি";});
 /* ধরন + সার্চ উভয়ই চিপের সংখ্যায় ধরা হয়; সিলেক্টেড চিপ ০ হলেও দৃশ্যমান থাকে */
 document.querySelectorAll("#cats .chip:not([data-c=''])").forEach(function(b){
-var n=jobs.filter(function(j){return (k==="all"||j.dataset.k===k)&&(!s||j.dataset.q.indexOf(s)>-1)&&(!d||j.dataset.d.split(" ").indexOf(d)>-1)&&j.dataset.c===b.dataset.c}).length;
+var n=jobs.filter(function(j){return (!todayOnly||j.dataset.t==="1")&&(k==="all"||j.dataset.k===k)&&(!s||j.dataset.q.indexOf(s)>-1)&&(!d||j.dataset.d.split(" ").indexOf(d)>-1)&&j.dataset.c===b.dataset.c}).length;
 b.style.display=(n||b.dataset.c===c)?"":"none";
 var sm=b.querySelector("small");if(sm)sm.textContent=bn(n);});
 none.style.display=(shown||!jobs.length)?"none":"block";
 mark();}
 document.querySelectorAll("#kinds .chip").forEach(function(b){b.addEventListener("click",function(){k=b.dataset.k;run()})});
 document.querySelectorAll("#cats .chip").forEach(function(b){b.addEventListener("click",function(){c=b.dataset.c;run()})});
-document.getElementById("reset").addEventListener("click",function(){k="all";c="";q.value="";dist.value="";run()});
+document.getElementById("reset").addEventListener("click",function(){k="all";c="";q.value="";todayOnly=false;todayBtn.classList.remove("on");dist.value="";run()});
 clearq.addEventListener("click",function(){q.value="";run();q.focus()});
 q.addEventListener("input",run);
+todayBtn.addEventListener("click",function(){
+todayOnly=!todayOnly;todayBtn.classList.toggle("on",todayOnly);todayBtn.setAttribute("aria-pressed",todayOnly);
+if(todayOnly){k="all";c="";q.value="";dist.value=""}
+run();
+if(todayOnly)document.getElementById("feed").scrollIntoView();
+});
 dist.addEventListener("change",run);
 
 /* থিম টগল — চাকরি সংগ্রহ বা শিডিউল অটোমেশনে কোনো প্রভাব নেই */
