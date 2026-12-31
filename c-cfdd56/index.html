@@ -3,16 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>ChakriDak.com | বাংলাদেশের সরকারি ও বেসরকারি চাকরি</title>
-  <meta name="description" content="বাংলাদেশের সরকারি ও বেসরকারি চাকরির বিজ্ঞপ্তি, আবেদন লিংক ও ক্যারিয়ার টুলস এক জায়গায়।">
+  <title>ChakriDak.com | বাংলাদেশের সরকারি ও বেসরকারি চাকরির খবর</title>
+  <meta name="description" content="বাংলাদেশের সর্বশেষ সরকারি ও বেসরকারি চাকরির বিজ্ঞপ্তি, বিভাগ ও জেলাভিত্তিক চাকরি, বেতন এবং আবেদনের সরাসরি লিংক।">
+  <link rel="canonical" href="https://chakridak.com/c-cfdd56/">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ChakriDak.com | বাংলাদেশের সরকারি ও বেসরকারি চাকরির খবর">
+  <meta property="og:description" content="প্রতিদিনের সরকারি ও বেসরকারি চাকরির বিজ্ঞপ্তি, বিভাগ ও জেলাভিত্তিক ফিল্টার এবং আবেদনের লিংক।">
+  <meta property="og:url" content="https://chakridak.com/c-cfdd56/">
+  <meta property="og:site_name" content="ChakriDak.com">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ChakriDak.com | বাংলাদেশের সরকারি ও বেসরকারি চাকরির খবর">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600&display=swap">
   <style>
     :root {
       --bg: #f4f2ec;
       --bg-2: #eae5d9;
-      --glass: rgba(255, 255, 255, 0.72);
-      --glass-strong: rgba(255, 255, 255, 0.88);
+      --glass: rgba(255, 255, 255, 0.78);
+      --glass-strong: rgba(255, 255, 255, 0.92);
       --surface: #ffffff;
       --surface-2: #f1eee7;
       --ink: #090c12;
@@ -34,15 +43,14 @@
       --hero-fg: #f8f7f4;
       --shadow-sm: 0 10px 30px -18px rgba(9, 12, 18, 0.16);
       --shadow-lg: 0 36px 90px -28px rgba(9, 12, 18, 0.28);
-      --r: 24px;
+      --r: 22px;
       color-scheme: light;
     }
-
     :root[data-theme="dark"] {
       --bg: #04060a;
       --bg-2: #0a0e17;
-      --glass: rgba(12, 16, 26, 0.72);
-      --glass-strong: rgba(14, 19, 32, 0.9);
+      --glass: rgba(12, 16, 26, 0.78);
+      --glass-strong: rgba(14, 19, 32, 0.92);
       --surface: #0c111b;
       --surface-2: #141c2c;
       --ink: #f4f6fa;
@@ -66,120 +74,89 @@
       --shadow-lg: 0 40px 100px -28px rgba(0, 0, 0, 0.9);
       color-scheme: dark;
     }
-
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; max-width: 100%; overflow-x: clip; }
     body {
-      margin: 0;
-      min-height: 100dvh;
-      color: var(--ink);
-      font-family: "Hind Siliguri", system-ui, sans-serif;
-      line-height: 1.55;
-      background-color: var(--bg);
-      overflow-x: hidden;
-      padding: 0 max(16px, env(safe-area-inset-left)) 110px max(16px, env(safe-area-inset-right));
+      margin: 0; max-width: 100%; min-height: 100dvh; color: var(--ink);
+      font-family: "Hind Siliguri", system-ui, sans-serif; line-height: 1.55;
+      background-color: var(--bg); overflow-x: clip;
+      padding: 0 max(12px, env(safe-area-inset-left)) 110px max(12px, env(safe-area-inset-right));
     }
-
-    /* Ambient Mesh + Subtle Grid */
     .aurora { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
-    .aurora span {
-      position: absolute; border-radius: 50%; filter: blur(105px); opacity: 0.48;
-      animation: drift 22s ease-in-out infinite alternate;
-    }
+    .aurora span { position: absolute; border-radius: 50%; filter: blur(105px); opacity: 0.44; animation: drift 22s ease-in-out infinite alternate; }
     .aurora span:nth-child(1) { width: 46vw; height: 46vw; top: -18vw; right: -8vw; background: var(--brand-soft); }
     .aurora span:nth-child(2) { width: 38vw; height: 38vw; bottom: -14vw; left: -10vw; background: var(--cobalt-soft); animation-delay: -7s; }
-    .aurora span:nth-child(3) { width: 32vw; height: 32vw; top: 38vh; left: 30vw; background: var(--violet-soft); opacity: 0.28; animation-delay: -13s; }
-    @keyframes drift {
-      from { transform: translate3d(0, 0, 0) scale(1); }
-      to { transform: translate3d(3vw, -2vh, 0) scale(1.08); }
-    }
-
-    .wrap { max-width: 1290px; margin: 0 auto; }
+    .aurora span:nth-child(3) { width: 32vw; height: 32vw; top: 38vh; left: 30vw; background: var(--violet-soft); opacity: 0.25; animation-delay: -13s; }
+    @keyframes drift { from { transform: translate3d(0,0,0) scale(1); } to { transform: translate3d(3vw,-2vh,0) scale(1.08); } }
+    .wrap { width: 100%; max-width: 1290px; margin: 0 auto; }
     .mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
     .num-font { font-family: "Plus Jakarta Sans", "Hind Siliguri", sans-serif; }
     button, input, select, textarea, a { font: inherit; color: inherit; }
     :focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
 
-    /* Top Nav */
-    .nav { position: sticky; top: max(10px, env(safe-area-inset-top)); z-index: 40; padding-block: 12px; }
+    .nav { position: sticky; top: max(8px, env(safe-area-inset-top)); z-index: 40; padding-block: 10px; }
     .nav-shell {
-      display: flex; align-items: center; gap: 10px;
-      padding: 8px 10px 8px 14px; border-radius: 999px;
+      display: flex; align-items: center; gap: 8px; min-width: 0;
+      padding: 7px 8px 7px 12px; border-radius: 999px;
       background: var(--glass); border: 1px solid var(--line);
-      backdrop-filter: blur(28px) saturate(1.7); -webkit-backdrop-filter: blur(28px) saturate(1.7);
+      backdrop-filter: blur(26px) saturate(1.7); -webkit-backdrop-filter: blur(26px) saturate(1.7);
       box-shadow: var(--shadow-sm);
     }
     .logo {
-      width: 38px; height: 38px; border-radius: 12px; flex: none;
-      display: grid; place-items: center; font-weight: 800; font-size: 19px; color: #fff;
+      width: 34px; height: 34px; border-radius: 10px; flex: none;
+      display: grid; place-items: center; font-weight: 800; font-size: 17px; color: #fff;
       background: linear-gradient(135deg, var(--brand), var(--brand-2));
-      box-shadow: 0 10px 24px -8px var(--brand);
+      box-shadow: 0 8px 20px -8px var(--brand);
     }
-    .brand-name { font-weight: 700; font-size: 18px; letter-spacing: -0.02em; white-space: nowrap; }
+    .brand-name { font-weight: 700; font-size: 16.5px; letter-spacing: -0.02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .beta-tag {
       font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px;
-      background: linear-gradient(135deg, var(--brand-soft), var(--violet-soft));
-      color: var(--brand); white-space: nowrap;
+      background: var(--emerald-soft); color: var(--emerald); white-space: nowrap; flex: none;
     }
     .cmd-trigger {
-      margin-left: auto; display: inline-flex; align-items: center; gap: 10px;
-      padding: 8px 14px; border-radius: 999px;
+      margin-left: auto; display: inline-flex; align-items: center; gap: 8px; min-width: 0;
+      padding: 7px 12px; border-radius: 999px;
       background: var(--surface); border: 1px solid var(--line);
       color: var(--muted); font-size: 13px; cursor: pointer;
       transition: border-color .2s ease, color .2s ease;
     }
     .cmd-trigger:hover { border-color: var(--brand); color: var(--ink); }
-    .kbd {
-      font-family: "JetBrains Mono", monospace; font-size: 11px;
-      padding: 2px 6px; border-radius: 6px; background: var(--surface-2); border: 1px solid var(--line);
-    }
+    .kbd { font-family: "JetBrains Mono", monospace; font-size: 11px; padding: 2px 6px; border-radius: 6px; background: var(--surface-2); border: 1px solid var(--line); }
     .icon-btn {
-      position: relative; width: 38px; height: 38px; border-radius: 50%; flex: none;
+      position: relative; width: 34px; height: 34px; border-radius: 50%; flex: none;
       border: 1px solid var(--line); background: var(--surface);
-      display: grid; place-items: center; cursor: pointer; font-size: 15px;
+      display: grid; place-items: center; cursor: pointer; font-size: 14px;
       transition: transform .2s ease, border-color .2s ease;
     }
     .icon-btn:hover { transform: translateY(-1px); border-color: var(--brand); }
-    .notif-dot {
-      position: absolute; top: 7px; right: 8px; width: 7px; height: 7px;
-      border-radius: 50%; background: var(--brand); box-shadow: 0 0 0 2px var(--surface);
-    }
+    .notif-dot { position: absolute; top: 6px; right: 7px; width: 7px; height: 7px; border-radius: 50%; background: var(--brand); box-shadow: 0 0 0 2px var(--surface); }
 
-    /* Live Ticker */
     .ticker-wrap {
-      overflow: hidden; border-radius: 999px; border: 1px solid var(--line);
+      position: relative; overflow: hidden; border-radius: 999px; border: 1px solid var(--line);
       background: var(--glass); backdrop-filter: blur(12px);
-      padding: 7px 14px; margin-bottom: 12px; display: flex; align-items: center; gap: 12px;
-      font-size: 13px;
+      padding: 7px 12px; margin-bottom: 12px; display: flex; align-items: center; gap: 10px; font-size: 13px;
     }
     .ticker-label {
-      flex: none; font-weight: 700; font-size: 11px; color: var(--brand);
-      padding: 2px 9px; border-radius: 999px; background: var(--brand-soft);
+      position: relative; z-index: 2; flex: none; font-weight: 700; font-size: 11px; color: var(--brand);
+      padding: 2px 9px; border-radius: 999px; background: var(--surface); box-shadow: 6px 0 12px var(--surface);
     }
-    .ticker-track { display: flex; gap: 28px; white-space: nowrap; animation: marquee 28s linear infinite; }
+    .ticker-mask { flex: 1; min-width: 0; overflow: hidden; }
+    .ticker-track { display: flex; width: max-content; gap: 28px; white-space: nowrap; animation: marquee 32s linear infinite; }
     .ticker-wrap:hover .ticker-track { animation-play-state: paused; }
     @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
-    /* Bento Hero */
     .hero { display: grid; grid-template-columns: minmax(0, 1.66fr) minmax(0, 1fr); gap: 16px; }
     .hero-main {
-      position: relative; overflow: hidden;
-      border-radius: calc(var(--r) + 6px);
-      padding: clamp(26px, 4.2vw, 48px);
-      background:
-        radial-gradient(44rem 30rem at 96% -8%, rgba(255, 69, 24, 0.4), transparent 62%),
-        radial-gradient(32rem 22rem at -6% 106%, rgba(124, 58, 237, 0.28), transparent 68%),
-        var(--hero-bg);
-      color: var(--hero-fg);
-      box-shadow: var(--shadow-lg);
-      display: flex; flex-direction: column; justify-content: space-between; gap: 22px;
+      position: relative; overflow: hidden; border-radius: calc(var(--r) + 6px);
+      padding: clamp(24px, 4vw, 46px);
+      background: radial-gradient(44rem 30rem at 96% -8%, rgba(255,69,24,0.38), transparent 62%), radial-gradient(32rem 22rem at -6% 106%, rgba(124,58,237,0.25), transparent 68%), var(--hero-bg);
+      color: var(--hero-fg); box-shadow: var(--shadow-lg);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 20px;
     }
     .hero-grid-bg {
       position: absolute; inset: 0; pointer-events: none;
-      background-image: linear-gradient(rgba(255,255,255,0.038) 1px, transparent 1px),
-                        linear-gradient(90deg, rgba(255,255,255,0.038) 1px, transparent 1px);
-      background-size: 36px 36px;
-      mask-image: radial-gradient(circle at 74% 22%, black, transparent 74%);
+      background-image: linear-gradient(rgba(255,255,255,0.038) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.038) 1px, transparent 1px);
+      background-size: 36px 36px; mask-image: radial-gradient(circle at 74% 22%, black, transparent 74%);
     }
     .hero-main > * { position: relative; z-index: 1; }
     .live-badge {
@@ -187,264 +164,122 @@
       padding: 6px 13px; border-radius: 999px; font-size: 13px;
       background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14);
     }
-    .pulse {
-      width: 8px; height: 8px; border-radius: 50%; background: #34d399;
-      box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.24);
-      animation: pulse 2s ease-in-out infinite;
-    }
+    .pulse { width: 8px; height: 8px; border-radius: 50%; background: #34d399; box-shadow: 0 0 0 4px rgba(52,211,153,0.24); animation: pulse 2s ease-in-out infinite; }
     @keyframes pulse { 50% { box-shadow: 0 0 0 9px transparent; } }
-
-    h1 {
-      margin: 14px 0 10px;
-      font-size: clamp(32px, 4.9vw, 56px);
-      line-height: 1.05; letter-spacing: -0.03em; font-weight: 700; text-wrap: balance;
-    }
-    h1 em {
-      font-style: normal;
-      background: linear-gradient(92deg, #ff8f6b 0%, #ffd28a 48%, #a78bfa 100%);
-      -webkit-background-clip: text; background-clip: text; color: transparent;
-    }
-    .hero-sub { margin: 0; max-width: 54ch; opacity: 0.82; font-size: 15.5px; }
-
+    h1 { margin: 14px 0 10px; font-size: clamp(30px, 4.7vw, 54px); line-height: 1.08; letter-spacing: -0.025em; font-weight: 700; text-wrap: balance; }
+    h1 em { font-style: normal; background: linear-gradient(92deg, #ff8f6b 0%, #ffd28a 52%, #a78bfa 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero-sub { margin: 0; max-width: 54ch; opacity: 0.84; font-size: 15px; }
     .search-bar {
-      display: flex; align-items: center; gap: 8px;
-      padding: 6px 6px 6px 16px; border-radius: 999px;
-      background: var(--surface); color: var(--ink);
-      border: 1px solid rgba(255,255,255,0.22);
-      box-shadow: 0 22px 50px -20px rgba(0, 0, 0, 0.65);
+      display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 14px; border-radius: 999px;
+      background: var(--surface); color: var(--ink); border: 1px solid rgba(255,255,255,0.22);
+      box-shadow: 0 22px 50px -20px rgba(0,0,0,0.65);
     }
-    .search-bar input {
-      flex: 1; min-width: 0; border: 0; background: transparent;
-      padding: 11px 0; font-size: 15px; outline: none;
-    }
+    .search-bar input { flex: 1; min-width: 0; border: 0; background: transparent; padding: 10px 0; font-size: 15px; outline: none; }
     .btn {
-      border: 0; border-radius: 999px; padding: 10px 18px;
-      cursor: pointer; font-weight: 600; font-size: 14px; text-decoration: none;
+      border: 0; border-radius: 999px; padding: 10px 18px; cursor: pointer; font-weight: 600; font-size: 14px; text-decoration: none;
       display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-      transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
-      white-space: nowrap;
+      transition: transform .18s ease, box-shadow .18s ease, background .18s ease; white-space: nowrap;
     }
     .btn:active { transform: scale(0.97); }
-    .btn.primary {
-      background: linear-gradient(135deg, var(--brand), var(--brand-2));
-      color: #fff; box-shadow: 0 12px 24px -10px var(--brand);
-    }
-    .btn.violet {
-      background: linear-gradient(135deg, var(--violet), #9f67ff);
-      color: #fff; box-shadow: 0 12px 24px -10px var(--violet);
-    }
+    .btn.primary { background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: #fff; box-shadow: 0 12px 24px -10px var(--brand); }
+    .btn.violet { background: linear-gradient(135deg, var(--violet), #9f67ff); color: #fff; box-shadow: 0 12px 24px -10px var(--violet); }
     .btn.ghost { background: transparent; border: 1px solid var(--line); color: var(--ink); }
     .btn.ghost:hover { border-color: var(--brand); }
-
     .intents { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
     .intent-chip {
-      border: 1px solid rgba(255,255,255,0.16);
-      background: rgba(255,255,255,0.06);
-      color: rgba(255,255,255,0.92);
-      padding: 5px 12px; border-radius: 999px; font-size: 12.5px; cursor: pointer;
-      transition: background .2s ease, border-color .2s ease;
+      border: 1px solid rgba(255,255,255,0.16); background: rgba(255,255,255,0.06); color: rgba(255,255,255,0.92);
+      padding: 5px 12px; border-radius: 999px; font-size: 12.5px; cursor: pointer; transition: background .2s ease, border-color .2s ease;
     }
     .intent-chip:hover { background: rgba(255,255,255,0.16); border-color: var(--brand-2); }
-
     .hero-side { display: grid; gap: 16px; grid-template-rows: 1.05fr 0.95fr; }
-    .bento {
-      border-radius: var(--r); padding: 20px 22px;
-      background: var(--surface); border: 1px solid var(--line);
-      box-shadow: var(--shadow-sm);
-      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
-    }
+    .bento { border-radius: var(--r); padding: 20px 22px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-sm); display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
     .bento-top { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted); }
     .big-stat { font-size: clamp(34px, 3.6vw, 46px); font-weight: 800; line-height: 1; letter-spacing: -0.03em; }
     .big-stat small { font-family: "Hind Siliguri", sans-serif; font-size: 15px; font-weight: 600; color: var(--muted); margin-left: 4px; }
     .split-bars { display: grid; gap: 7px; }
-    .sbar { display: grid; grid-template-columns: 74px 1fr 26px; align-items: center; gap: 8px; font-size: 12.5px; color: var(--muted); }
+    .sbar { display: grid; grid-template-columns: 74px 1fr 34px; align-items: center; gap: 8px; font-size: 12.5px; color: var(--muted); }
     .sbar-track { height: 7px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
     .sbar-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--brand), var(--brand-2)); }
     .sbar-fill.gov { background: linear-gradient(90deg, var(--emerald), #34d399); }
     .sbar-fill.int { background: linear-gradient(90deg, var(--cobalt), #60a5fa); }
-
     .profile-pill-row { display: flex; flex-wrap: wrap; gap: 6px; }
-    .skill-chip {
-      font-size: 12px; padding: 3px 9px; border-radius: 999px;
-      background: var(--violet-soft); color: var(--violet); font-weight: 600;
-    }
-
+    .skill-chip { font-size: 12px; padding: 3px 9px; border-radius: 999px; background: var(--violet-soft); color: var(--violet); font-weight: 600; }
     .note { margin: 12px 4px 0; font-size: 12.5px; color: var(--muted); }
 
-    /* Control Dock */
     .dock {
       margin-top: 16px; padding: 12px 14px; border-radius: var(--r);
-      background: var(--glass); border: 1px solid var(--line);
-      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
-      box-shadow: var(--shadow-sm);
-      display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+      background: var(--glass); border: 1px solid var(--line); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      box-shadow: var(--shadow-sm); display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
     }
-    .seg {
-      display: inline-flex; flex-wrap: wrap; padding: 3px; border-radius: 999px;
-      background: var(--surface-2); border: 1px solid var(--line);
-    }
-    .seg button {
-      border: 0; background: transparent; padding: 7px 13px; border-radius: 999px;
-      cursor: pointer; font-size: 13.5px; color: var(--muted); font-weight: 500;
-      transition: background .2s ease, color .2s ease;
-    }
+    .seg { display: inline-flex; flex-wrap: wrap; padding: 3px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); }
+    .seg button { border: 0; background: transparent; padding: 7px 13px; border-radius: 999px; cursor: pointer; font-size: 13.5px; color: var(--muted); font-weight: 500; }
     .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
-    .select {
-      appearance: none;
-      padding: 8px 26px 8px 13px; border-radius: 999px;
-      border: 1px solid var(--line); background: var(--surface);
-      font-size: 13.5px; cursor: pointer;
-    }
+    .select { appearance: none; padding: 8px 26px 8px 13px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); font-size: 13.5px; cursor: pointer; }
     .result-count { margin-left: auto; font-size: 13px; color: var(--muted); padding-inline: 6px; }
 
-    /* Spotlight Cards */
-    .grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 16px; padding-block: 18px 40px;
-    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 16px; padding-block: 18px 40px; }
     .card {
-      position: relative; overflow: hidden;
-      display: flex; flex-direction: column; gap: 13px;
-      padding: 22px; border-radius: var(--r);
-      background: var(--surface); border: 1px solid var(--line);
-      box-shadow: var(--shadow-sm); cursor: pointer;
-      transition: transform .24s cubic-bezier(.2,.8,.2,1), border-color .24s ease, box-shadow .24s ease;
+      position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 12px;
+      padding: 20px; border-radius: var(--r); background: var(--surface); border: 1px solid var(--line);
+      box-shadow: var(--shadow-sm); cursor: pointer; transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease;
     }
-    .card::before {
-      content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0;
-      background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), var(--brand-soft), transparent 45%);
-      transition: opacity .25s ease;
-    }
-    .card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--brand) 48%, var(--line)); box-shadow: var(--shadow-lg); }
-    .card:hover::before { opacity: 1; }
-    .card > * { position: relative; z-index: 1; }
-
+    .card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--brand) 48%, var(--line)); box-shadow: var(--shadow-lg); }
     .card-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-    .avatar {
-      width: 46px; height: 46px; border-radius: 14px;
-      display: grid; place-items: center; font-weight: 800; font-size: 19px;
-      background: var(--surface-2); border: 1px solid var(--line);
-    }
-    .match-pill {
-      font-size: 11.5px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
-      background: var(--emerald-soft); color: var(--emerald);
-    }
+    .avatar { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; font-weight: 800; font-size: 18px; background: var(--surface-2); border: 1px solid var(--line); }
+    .match-pill { font-size: 11.5px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--emerald-soft); color: var(--emerald); }
     .match-pill.mid { background: var(--amber-soft); color: var(--amber); }
-    .cmp-btn, .save-btn {
-      width: 34px; height: 34px; border-radius: 50%;
-      border: 1px solid var(--line); background: transparent;
-      cursor: pointer; font-size: 14px; color: var(--muted); display: grid; place-items: center;
-    }
+    .cmp-btn, .save-btn { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line); background: transparent; cursor: pointer; font-size: 14px; color: var(--muted); display: grid; place-items: center; }
     .save-btn[aria-pressed="true"] { background: var(--brand-soft); border-color: transparent; color: var(--brand); }
     .cmp-btn[aria-pressed="true"] { background: var(--violet-soft); border-color: transparent; color: var(--violet); }
-    .card h3 { margin: 0; font-size: 19px; line-height: 1.3; }
+    .card h3 { margin: 0; font-size: 18.5px; line-height: 1.32; }
     .org { font-size: 13.5px; color: var(--muted); margin-top: 2px; }
     .salary-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
-    .salary { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; }
+    .salary { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
     .salary small { font-family: "Hind Siliguri", sans-serif; font-size: 12.5px; color: var(--muted); font-weight: 500; }
-    .sal-meter { width: 76px; height: 6px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+    .sal-meter { width: 70px; height: 6px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
     .sal-meter i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--brand), var(--brand-2)); }
-
     .tags { display: flex; flex-wrap: wrap; gap: 6px; }
-    .tag {
-      font-size: 12px; padding: 3px 10px; border-radius: 999px;
-      background: var(--surface-2); color: var(--muted); border: 1px solid var(--line);
-    }
+    .tag { font-size: 12px; padding: 3px 10px; border-radius: 999px; background: var(--surface-2); color: var(--muted); border: 1px solid var(--line); }
     .tag.gov { background: var(--emerald-soft); color: var(--emerald); border-color: transparent; font-weight: 600; }
     .tag.hot { background: var(--brand-soft); color: var(--brand); border-color: transparent; font-weight: 600; }
     .tag.int { background: var(--cobalt-soft); color: var(--cobalt); border-color: transparent; font-weight: 600; }
-
-    .card-foot {
-      margin-top: auto; padding-top: 12px; border-top: 1px dashed var(--line);
-      display: flex; align-items: center; justify-content: space-between; gap: 8px;
-      font-size: 13px; color: var(--muted);
-    }
-    .badge {
-      font-family: "JetBrains Mono", monospace; font-size: 11.5px; font-weight: 600;
-      padding: 4px 10px; border-radius: 999px; background: var(--surface-2);
-    }
+    .card-foot { margin-top: auto; padding-top: 12px; border-top: 1px dashed var(--line); display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--muted); }
+    .badge { font-family: "JetBrains Mono", monospace; font-size: 11.5px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--surface-2); }
     .badge.soon { background: var(--brand-soft); color: var(--brand); }
     .badge.past { opacity: 0.5; }
-    .stage-pill {
-      font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
-      background: var(--emerald-soft); color: var(--emerald);
-    }
+    .stage-pill { font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--emerald-soft); color: var(--emerald); }
 
-    /* Timeline View */
     .timeline { display: grid; gap: 20px; padding-block: 18px 40px; }
     .t-group { display: grid; gap: 10px; }
     .t-head { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; }
     .t-head span { font-size: 12px; padding: 2px 9px; border-radius: 999px; background: var(--surface-2); color: var(--muted); }
-    .t-row {
-      display: grid; grid-template-columns: 115px 1fr auto; align-items: center; gap: 16px;
-      padding: 16px 20px; border-radius: 18px;
-      background: var(--surface); border: 1px solid var(--line); cursor: pointer;
-      transition: border-color .2s ease, transform .2s ease;
-    }
-    .t-row:hover { border-color: var(--brand); transform: translateX(3px); }
+    .t-row { display: grid; grid-template-columns: 115px 1fr auto; align-items: center; gap: 16px; padding: 16px 20px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); cursor: pointer; }
+    .t-row:hover { border-color: var(--brand); }
 
-    /* Analytics View */
     .insights { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding-block: 18px 40px; }
-    .chart-card {
-      background: var(--surface); border: 1px solid var(--line); border-radius: var(--r);
-      padding: 24px; box-shadow: var(--shadow-sm); display: grid; gap: 15px;
-    }
+    .chart-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 24px; box-shadow: var(--shadow-sm); display: grid; gap: 14px; }
     .chart-card h3 { margin: 0; font-size: 18px; }
     .h-bar { display: grid; grid-template-columns: 110px 1fr 78px; align-items: center; gap: 10px; font-size: 13.5px; }
     .h-track { height: 10px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
     .h-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--brand), var(--brand-2)); }
 
-    /* Kanban Tracker */
-    .board {
-      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 14px; padding-block: 18px 40px; align-items: start;
-    }
-    .col {
-      background: var(--surface); border: 1px solid var(--line);
-      border-radius: var(--r); padding: 14px; display: grid; gap: 10px;
-      box-shadow: var(--shadow-sm);
-    }
+    .board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; padding-block: 18px 40px; align-items: start; }
+    .col { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 14px; display: grid; gap: 10px; box-shadow: var(--shadow-sm); }
     .col-head { display: flex; justify-content: space-between; align-items: center; padding: 4px 6px; font-weight: 700; font-size: 14px; }
     .col-head b { font-family: "JetBrains Mono", monospace; font-size: 12px; padding: 2px 8px; border-radius: 999px; background: var(--surface-2); }
-    .mini {
-      border: 1px solid var(--line); background: var(--bg);
-      border-radius: 16px; padding: 13px; display: grid; gap: 6px;
-    }
+    .mini { border: 1px solid var(--line); background: var(--bg); border-radius: 16px; padding: 13px; display: grid; gap: 6px; }
     .mini-actions { display: flex; flex-wrap: wrap; gap: 6px; }
-    .mini-btn {
-      border: 1px solid var(--line); background: var(--surface);
-      border-radius: 999px; padding: 3px 10px; font-size: 12px; cursor: pointer;
-    }
+    .mini-btn { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 3px 10px; font-size: 12px; cursor: pointer; }
     .mini-btn:hover { border-color: var(--brand); color: var(--brand); }
+    .empty { grid-column: 1 / -1; text-align: center; padding: 56px 20px; border-radius: var(--r); border: 1px dashed var(--line-strong); background: var(--surface); color: var(--muted); }
 
-    .empty {
-      grid-column: 1 / -1; text-align: center; padding: 56px 20px;
-      border-radius: var(--r); border: 1px dashed var(--line-strong);
-      background: var(--surface); color: var(--muted);
-    }
-
-    /* Floating Compare Tray */
-    .compare-tray {
-      position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%) translateY(150%);
-      z-index: 45; display: flex; align-items: center; gap: 12px;
-      padding: 10px 14px 10px 18px; border-radius: 999px;
-      background: var(--hero-bg); color: var(--hero-fg);
-      border: 1px solid rgba(255,255,255,0.14);
-      box-shadow: var(--shadow-lg);
-      transition: transform .3s cubic-bezier(.2,.8,.2,1);
-    }
+    .compare-tray { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%) translateY(150%); z-index: 45; display: flex; align-items: center; gap: 12px; padding: 10px 14px 10px 18px; border-radius: 999px; background: var(--hero-bg); color: var(--hero-fg); border: 1px solid rgba(255,255,255,0.14); box-shadow: var(--shadow-lg); transition: transform .3s ease; }
     .compare-tray.show { transform: translateX(-50%) translateY(0); }
 
-    /* Dialogs */
-    dialog {
-      border: 1px solid var(--line); padding: 0; border-radius: 26px;
-      background: var(--surface); color: var(--ink);
-      width: min(680px, calc(100vw - 24px)); max-height: 88dvh;
-      box-shadow: var(--shadow-lg);
-    }
+    dialog { border: 1px solid var(--line); padding: 0; border-radius: 26px; background: var(--surface); color: var(--ink); width: min(680px, calc(100vw - 24px)); max-height: 88dvh; box-shadow: var(--shadow-lg); }
     dialog::backdrop { background: rgba(5, 7, 12, 0.68); backdrop-filter: blur(8px); }
-    .sheet { padding: 26px; display: grid; gap: 16px; }
-    .sheet h2 { margin: 0; font-size: 24px; line-height: 1.2; }
+    .sheet { padding: 24px; display: grid; gap: 15px; }
+    .sheet h2 { margin: 0; font-size: 22px; line-height: 1.25; }
     .sheet p { margin: 0; color: var(--muted); }
     .kv { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
     .kv div { padding: 12px 14px; border-radius: 16px; background: var(--surface-2); font-size: 12.5px; color: var(--muted); }
@@ -452,59 +287,37 @@
     .req { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
     .req li { padding: 10px 14px; border-radius: 12px; background: var(--surface-2); font-size: 14px; }
     .rem-box { padding: 14px; border-radius: 18px; background: var(--surface-2); display: grid; gap: 10px; }
-    .note-area, .cover-area {
-      width: 100%; min-height: 76px; resize: vertical;
-      border-radius: 14px; border: 1px solid var(--line-strong);
-      background: var(--bg); padding: 10px 12px; outline: none;
-    }
+    .note-area, .cover-area { width: 100%; min-height: 76px; resize: vertical; border-radius: 14px; border: 1px solid var(--line-strong); background: var(--bg); padding: 10px 12px; outline: none; }
     .cover-area { min-height: 180px; line-height: 1.6; }
     .actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
-
     .skill-check { display: flex; flex-wrap: wrap; gap: 6px; }
     .sc-ok { background: var(--emerald-soft); color: var(--emerald); padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
     .sc-miss { background: var(--amber-soft); color: var(--amber); padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
-
     .cmp-table { width: 100%; border-collapse: collapse; font-size: 14px; }
     .cmp-table th, .cmp-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); }
     .cmp-table th { color: var(--muted); font-weight: 600; width: 110px; }
-
     .cmd-list { display: grid; gap: 6px; max-height: 320px; overflow-y: auto; }
-    .cmd-item {
-      width: 100%; text-align: left; border: 1px solid transparent;
-      background: var(--surface-2); border-radius: 12px; padding: 10px 14px;
-      cursor: pointer; display: flex; justify-content: space-between; align-items: center;
-    }
+    .cmd-item { width: 100%; text-align: left; border: 1px solid transparent; background: var(--surface-2); border-radius: 12px; padding: 10px 14px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
     .cmd-item:hover { border-color: var(--brand); }
-
     .profile-grid { display: flex; flex-wrap: wrap; gap: 8px; }
-    .p-chip {
-      border: 1px solid var(--line-strong); background: var(--surface-2);
-      padding: 6px 13px; border-radius: 999px; cursor: pointer; font-size: 13px;
-    }
-    .p-chip[aria-pressed="true"] {
-      background: var(--violet-soft); color: var(--violet); border-color: var(--violet); font-weight: 600;
-    }
-
-    footer {
-      padding: 20px 0 28px; text-align: center; color: var(--muted);
-      font-size: 13px; border-top: 1px solid var(--line);
-    }
+    .p-chip { border: 1px solid var(--line-strong); background: var(--surface-2); padding: 6px 13px; border-radius: 999px; cursor: pointer; font-size: 13px; }
+    .p-chip[aria-pressed="true"] { background: var(--violet-soft); color: var(--violet); border-color: var(--violet); font-weight: 600; }
+    footer { padding: 20px 0 28px; text-align: center; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); }
 
     @media (max-width: 980px) { .board { grid-template-columns: repeat(2, minmax(0, 1fr)); } .insights { grid-template-columns: 1fr; } }
-    @media (max-width: 860px) {
-      .hero { grid-template-columns: 1fr; }
-      .hero-side { grid-template-rows: auto; grid-template-columns: 1fr 1fr; }
-      .t-row { grid-template-columns: 1fr auto; }
-    }
+    @media (max-width: 860px) { .hero { grid-template-columns: 1fr; } .hero-side { grid-template-rows: auto; grid-template-columns: 1fr 1fr; } .t-row { grid-template-columns: 1fr auto; } }
     @media (max-width: 580px) {
-      .hero-side, .board, .kv { grid-template-columns: 1fr; }
-      .beta-tag, .cmd-trigger .label-text { display: none; }
+      .hero-side, .board, .kv, .grid { grid-template-columns: 1fr; }
+      .brand-name { font-size: 15px; }
+      .beta-tag, .cmd-trigger .label-text, .cmd-trigger .kbd { display: none; }
+      .cmd-trigger { padding: 7px 10px; gap: 0; }
+      .icon-btn { width: 32px; height: 32px; font-size: 13px; }
+      .search-bar { border-radius: 22px; padding: 6px 10px; }
+      .search-bar .btn { padding: 9px 14px; font-size: 13px; }
       .result-count { width: 100%; margin-left: 0; }
       .t-row { grid-template-columns: 1fr; gap: 8px; }
     }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { transition: none !important; animation: none !important; }
-    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
   .pagenav{margin-top:14px}.pagenav .row{padding-bottom:3px}a.chip{display:inline-flex;align-items:center;gap:4px}.intro{margin-top:14px;padding:13px 16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;color:var(--mut);font-size:.95rem;line-height:1.7}.footlinks{margin-top:8px}.footlinks a{margin:0 8px;color:var(--green);font-weight:600}.article{margin-top:14px;padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:20px}.article h1{font-size:1.7rem;margin:0 0 12px}.article h2{font-size:1.1rem;margin:20px 0 6px}.article a{color:var(--green);font-weight:600}</style>
 </head>
 <body>
@@ -514,13 +327,13 @@
     <div class="nav-shell">
       <div class="logo" aria-hidden="true">ক</div>
       <div class="brand-name">ChakriDak.com</div>
-      <span class="beta-tag">OS v6 Ultra</span>
-      <button class="cmd-trigger" id="cmdBtn" type="button" aria-label="কমান্ড প্যালেট খুলুন">
+      <span class="beta-tag">লাইভ ফিড</span>
+      <button class="cmd-trigger" id="cmdBtn" type="button" aria-label="দ্রুত খুঁজুন">
         <span>⌕</span>
         <span class="label-text">দ্রুত খুঁজুন বা অ্যাকশন...</span>
         <span class="kbd">Ctrl+K</span>
       </button>
-      <button class="icon-btn" id="profileBtn" type="button" aria-label="আমার স্কিল প্রোফাইল" title="স্কিল প্রোফাইল সেট করুন">✦</button>
+      <button class="icon-btn" id="profileBtn" type="button" aria-label="স্কিল প্রোফাইল" title="স্কিল প্রোফাইল">✦</button>
       <button class="icon-btn" id="notifBtn" type="button" aria-label="নোটিফিকেশন" title="সর্বশেষ আপডেট">🔔<span class="notif-dot"></span></button>
       <button class="icon-btn" id="themeBtn" type="button" aria-label="থিম বদলান" title="লাইট/ডার্ক থিম">◐</button>
     </div>
@@ -529,22 +342,21 @@
   <main class="wrap">
     <div class="ticker-wrap" aria-label="সর্বশেষ আপডেট">
       <span class="ticker-label">LIVE</span>
-      <div class="ticker-track" id="tickerTrack"></div>
+      <div class="ticker-mask"><div class="ticker-track" id="tickerTrack"></div></div>
     </div>
 
     <section class="hero">
       <div class="hero-main">
         <div class="hero-grid-bg" aria-hidden="true"></div>
         <div>
-          <div class="live-badge"><span class="pulse" aria-hidden="true"></span> এআই জব ওএস • সংস্করণ ৬ আল্ট্রা</div>
-          <h1>বাংলাদেশের <em>সবচেয়ে আধুনিক</em><br>ক্যারিয়ার প্ল্যাটফর্ম</h1>
-          <p class="hero-sub">ডাইনামিক স্কিল ম্যাচিং, এক ক্লিকে বাংলা/ইংরেজি কভার লেটার জেনারেটর, পার্সোনাল নোট, ৩টি চাকরি তুলনা, স্যালারি অ্যানালিটিক্স ও কানবান ট্র্যাকার।</p>
+          <div class="live-badge"><span class="pulse" aria-hidden="true"></span> সরকারি ও বেসরকারি চাকরির বিজ্ঞপ্তি</div>
+          <h1>বাংলাদেশের <em>সবচেয়ে নির্ভরযোগ্য</em><br>চাকরির পোর্টাল</h1>
+          <p class="hero-sub">বিভাগ ও জেলাভিত্তিক ফিল্টার, বেতন ও শেষ তারিখের তথ্য, এক ক্লিকে বাংলা/ইংরেজি কভার লেটার খসড়া এবং ব্যক্তিগত আবেদন ট্র্যাকার।</p>
         </div>
-
         <div>
           <form class="search-bar" id="searchForm">
             <span aria-hidden="true">⌕</span>
-            <input id="q" type="search" placeholder="পদবি, প্রতিষ্ঠান, স্কিল বা জেলা লিখুন..." autocomplete="off" aria-label="চাকরি খুঁজুন">
+            <input id="q" type="search" placeholder="পদবি, প্রতিষ্ঠান, বিভাগ বা জেলা লিখুন..." autocomplete="off" aria-label="চাকরি খুঁজুন">
             <button class="btn primary" type="submit">খুঁজুন</button>
           </form>
           <div class="intents" aria-label="দ্রুত ফিল্টার">
@@ -555,47 +367,41 @@
           </div>
         </div>
       </div>
-
       <div class="hero-side">
         <div class="bento">
-          <div class="bento-top">
-            <span>সক্রিয় বিজ্ঞপ্তি</span>
-            <span class="mono" style="color:var(--brand)">LIVE FEED</span>
-          </div>
-          <div class="big-stat num-font" id="sTotal">০<small>টি</small></div>
+          <div class="bento-top"><span>সক্রিয় বিজ্ঞপ্তি</span><span class="mono" style="color:var(--brand)">আপডেট: ৩১/১২/২০২৬, রাত ১১:৩৩</span></div>
+          <div class="big-stat num-font" id="sTotal">১০০<small>টি</small></div>
           <div class="split-bars" id="splitBars"></div>
         </div>
-
         <div class="bento">
-          <div class="bento-top">
-            <span>আপনার স্কিল প্রোফাইল</span>
-            <button class="mini-btn" type="button" id="editSkillQuick">এডিট করুন</button>
-          </div>
+          <div class="bento-top"><span>আপনার স্কিল প্রোফাইল</span><button class="mini-btn" type="button" id="editSkillQuick">এডিট করুন</button></div>
           <div class="profile-pill-row" id="activeSkillsPreview"></div>
         </div>
       </div>
     </section>
 
-    <p class="note">* যেকোনো চাকরির বিস্তারিত খুলে <strong>«কভার লেটার তৈরি করুন»</strong> বাটনে ক্লিক করে তাৎক্ষণিক আবেদনের খসড়া তৈরি ও কপি করতে পারবেন।</p>
+    <p class="note">* যেকোনো চাকরির বিস্তারিত খুলে <strong>«কভার লেটার তৈরি করুন»</strong> বাটনে ক্লিক করে তাৎক্ষণিক আবেদনের খসড়া তৈরি ও কপি করতে পারবেন।</p>
 
     <section class="dock" aria-label="কন্ট্রোল ডক">
       <div class="seg" id="viewSeg" role="group" aria-label="ভিউ মোড">
         <button type="button" data-view="grid" aria-pressed="true">বোর্ড</button>
         <button type="button" data-view="timeline" aria-pressed="false">টাইমলাইন</button>
         <button type="button" data-view="insights" aria-pressed="false">অ্যানালিটিক্স</button>
+        <button type="button" data-view="tracker" aria-pressed="false">ট্র্যাকার</button>
       </div>
       <div class="seg" id="typeSeg" role="group" aria-label="চাকরির ধরন"></div>
       <select class="select" id="catSelect" aria-label="ক্যাটাগরি"></select>
+      <select class="select" id="divSelect" aria-label="বিভাগ"></select>
       <select class="select" id="districtSelect" aria-label="জেলা"></select>
       <select class="select" id="sortSelect" aria-label="সাজান">
-        <option value="match">ম্যাচ স্কোর (সেরা আগে)</option>
         <option value="due">শেষ তারিখ (নিকটতম)</option>
+        <option value="match">ম্যাচ স্কোর (সেরা আগে)</option>
         <option value="salary">বেতন (বেশি থেকে কম)</option>
       </select>
       <span class="result-count mono" id="count"></span>
     </section>
 
-    <section id="main" aria-live="polite"></section>
+    <section id="main" aria-live="polite"><noscript><section class="grp"><h2>আজকের চাকরির খবর<small>৫টি</small></h2><div class="list"><a class="job private" href="https://hotjobs1.bdjobs.com/jobs/ffmerchantbank5.html" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="টেম্পোরারি মেসেঞ্জার-কাম-গার্ড পদে চাকরি temporary messenger-cum-guar... bdjobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">টেম্পোরারি মেসেঞ্জার-কাম-গার্ড পদে চাকরি<i class=dot title=নতুন></i></span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs</span><span class="when">৩ ঘণ্টা আগে</span></span></a><a class="job govt" href="https://bdjobs.com/h/details/1572835?ln=1" target="_blank" rel="nofollow noopener" data-k="govt" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ক্লিনার ক্লিনার rajuk uttara model college uttara deadline 14 jan 2027 experience at least 7 years uttara education ন্যূনতম ৮ম শ্রেণি পাশ at least 7 years 14 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">ক্লিনার<i class=dot title=নতুন></i></span><span class="meta"><b class="tag">সরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">৩ ঘণ্টা আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1572752?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ড্রাইভার পদে চাকরি private driver (হাইব্রিড) organiconline mohammadpur deadline 10 jan 2027 experience 1 to 3 years mohammadpur 1 to 3 years deadline: 10 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">ড্রাইভার পদে চাকরি<i class=dot title=নতুন></i></span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">১২ ঘণ্টা আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1572738?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="কম্পিউটার ও ফটোকপি অপারেটর এবং ইলেকট্রিশিয়ান আবশ্যক জরুরি ধানমন্ডিতে দোকানের কাজের জন্য কম্পিউটার ও ফটোকপি অপারেটর এবং দক্ষ ইলেকট্রিশিয়ান আবশ্যক panorama enterprise dhanmondi deadline 09 jan 2027 experience 1 to 3 years dhanmondi 1 to 3 years deadline: 09 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">কম্পিউটার ও ফটোকপি অপারেটর এবং ইলেকট্রিশিয়ান আবশ্যক<i class=dot title=নতুন></i></span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">২০ ঘণ্টা আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1572727?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিকিউরিটি গার্ড - কুয়েত security guard( kuwait ) the nazifa recruitment services kuwait deadline 29 jan 2027 experience 1 to 3 years kuwait education ssc 1 to 3 years deadline: 29 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিকিউরিটি গার্ড - কুয়েত<i class=dot title=নতুন></i></span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">২০ ঘণ্টা আগে</span></span></a></div></section><section class="grp"><h2>গতকালের চাকরির খবর<small>৪টি</small></h2><div class="list"><a class="job private" href="https://bdjobs.com/h/details/1572540?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="কুয়েতে সিসিটিভি অপারেটর পদে নিয়োগ cctv operator&#x27;s job vacanci in kuwait the nazifa recruitment services kuwait deadline 29 jan 2027 experience 1 to 3 years kuwait education ssc 1 to 3 years deadline: 29 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">কুয়েতে সিসিটিভি অপারেটর পদে নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">১ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/diploma-technical-jobs/212470" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ডেসপ্যাচ রাইডার despatch raider jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">ডেসপ্যাচ রাইডার</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">১ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/diploma-technical-jobs/212460" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সহকারী গোডাউন গার্ড assistant godown guard jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">সহকারী গোডাউন গার্ড</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">১ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/diploma-technical-jobs/212458" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিকিউরিটি ইন্সপেক্টর security inspector jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিকিউরিটি ইন্সপেক্টর</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">১ দিন আগে</span></span></a></div></section><section class="grp"><h2>এই সপ্তাহের চাকরির খবর<small>২৪টি</small></h2><div class="list"><a class="job private" href="https://www.jagojobs.com/security-support-service/212400" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="নিরাপত্তা প্রহরী security guard jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">নিরাপত্তা প্রহরী</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">২ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1572020?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="হেভি ট্রাক ড্রাইভার - সৌদি আরব হেভি ট্রাক ড্রাইভার (সৌদি আরব) bizbon international saudi arabia deadline 27 jan 2027 experience at least 2 years saudi arabia at least 2 years deadline: 27 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">হেভি ট্রাক ড্রাইভার - সৌদি আরব</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">২ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/software-it/212379" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিকিউরিটি অফিসার security officer jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিকিউরিটি অফিসার</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">৩ দিন আগে</span></span></a><a class="job private" href="https://bdjobstoday.com/hotjobs_details.php?id=294967" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="কার ড্রাইভার পদে চাকরি ➧ car driver bd jobs today নিরাপত্তা ও ড্রাইভার"><span class="ttl">কার ড্রাইভার পদে চাকরি</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>BD Jobs Today</span><span class="when">৩ দিন আগে</span></span></a><a class="job private" href="https://hotjobs1.bdjobs.com/digitech-label-solution-ltd-/digiteclabel4.html" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="মেশিন অপারেটর machine operator bdjobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">মেশিন অপারেটর</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs</span><span class="when">৩ দিন আগে</span></span></a><a class="job private" href="https://hotjobs1.bdjobs.com/brac-university/bracuniv706.html" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="অ্যাসোসিয়েট সিকিউরিটি সুপারভাইজার associate security supervisor bdjobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">অ্যাসোসিয়েট সিকিউরিটি সুপারভাইজার</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs</span><span class="when">৩ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1571677?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ড্রাইভার নিয়োগ driver (school &amp; family duty) studio metrodesk panthapath deadline 26 jan 2027 experience at least 3 years panthapath at least 3 years deadline: 26 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">ড্রাইভার নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">৩ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1571657?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="গার্ডিয়ান লাইফ ইন্স্যুরেন্স লিমিটেডে সাইবার সিকিউরিটি অফিসার পদে নিয়োগ cyber security officer guardian life insurance limited dhaka deadline 26 jan 2027 experience na dhaka na deadline: 26 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">গার্ডিয়ান লাইফ ইন্স্যুরেন্স লিমিটেডে সাইবার সিকিউরিটি অফিসার পদে নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">৩ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/security-support-service/212364" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="লিফট অপারেটর lift operator jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">লিফট অপারেটর</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">৫ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/security-support-service/212361" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="চিলড্রেন গেম জোন অপারেটর বা ক্রু children game zone operator / crew jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">চিলড্রেন গেম জোন অপারেটর বা ক্রু</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">৫ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/security-support-service/212359" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="গ্যালারি বিল্ডিং অপারেটর / ক্রু gallery building operator / crew jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">গ্যালারি বিল্ডিং অপারেটর / ক্রু</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">৫ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/security-support-service/212358" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="জিপলাইন অপারেটর ও সহকারী zipline operator &amp; assistant jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">জিপলাইন অপারেটর ও সহকারী</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">৫ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/security-support-service/212357" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সফট প্লে রাইড অপারেটর ও সহকারী soft play ride operator &amp; assistant jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">সফট প্লে রাইড অপারেটর ও সহকারী</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">৫ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/security-support-service/212350" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিকিউরিটি গার্ড security guard jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিকিউরিটি গার্ড</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">৫ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/diploma-technical-jobs/212341" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সহকারী অপারেটর (অপারেশন) assistant operator (operation) jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">সহকারী অপারেটর (অপারেশন)</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">৫ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/diploma-technical-jobs/212339" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="টিকেটিং অপারেটর বা ক্যাশিয়ার নিয়োগ ticketing operator/ cashier jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">টিকেটিং অপারেটর বা ক্যাশিয়ার নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">৫ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/software-it/212338" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিসিটিভি অপারেটর নিয়োগ cctv operator jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিসিটিভি অপারেটর নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">৫ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/software-it/212337" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সাউন্ড সিস্টেম অপারেটর নিয়োগ sound system operator jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">সাউন্ড সিস্টেম অপারেটর নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">৫ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/security-support-service/212334" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিকিউরিটি গার্ড পদে চাকরি security guard jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিকিউরিটি গার্ড পদে চাকরি</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">৬ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/diploma-technical-jobs/212326" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ট্রাক্টর ড্রাইভার পদে চাকরি tructor driver jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">ট্রাক্টর ড্রাইভার পদে চাকরি</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">৬ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1570785?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="নিরাপত্তা প্রহরী নিরাপত্তা প্রহরী team security services limited dhaka deadline 23 jan 2027 experience na dhaka na deadline: 23 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">নিরাপত্তা প্রহরী</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">৭ দিন আগে</span></span></a><a class="job private" href="https://hotjobs1.bdjobs.com/digitech-label-solution-ltd-/digiteclabel3.html" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="প্যাকেজিং মেশিন অপারেটর পদে নিয়োগ packaging machine operator bdjobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">প্যাকেজিং মেশিন অপারেটর পদে নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs</span><span class="when">৭ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1570571?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ড্রাইভার - ইস্টার্ন হাউজিং লিমিটেড driver eastern housing ltd. gulshan deadline 22 jan 2027 experience 3 to 5 years gulshan education ssc hsc minimum ssc / high school, diploma (flexible based on experience). 3 to 5 years 22 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">ড্রাইভার - ইস্টার্ন হাউজিং লিমিটেড</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">৭ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1570235?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="কিচেন অ্যাসিস্ট্যান্ট কাম ক্লিনার কিচেন অ্যাসিস্ট্যান্ট কাম ক্লিনার(kitchen assistant cum cleaner) future vision bd limited sonaimuri deadline 02 jan 2027 experience 2 to 5 years sonaimuri 2 to 5 years deadline: 02 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">কিচেন অ্যাসিস্ট্যান্ট কাম ক্লিনার</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">৭ দিন আগে</span></span></a></div></section><section class="grp"><h2>আগের চাকরির বিজ্ঞপ্তি<small>৬৭টি</small></h2><div class="list"><a class="job private" href="https://www.jagojobs.com/security-support-service/212242" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="মালী নিয়োগ gardener jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">মালী নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">৯ দিন আগে</span></span></a><a class="job private" href="https://hotjobs1.bdjobs.com/bangladesh-red-crescent-society--bdrcs--/bdrcs615.html" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ড্রাইভার কাম মেকানিক driver cum mechanic bdjobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">ড্রাইভার কাম মেকানিক</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs</span><span class="when">১০ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/diploma-technical-jobs/212137" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="মেশিনম্যান কাম ক্লিনার machineman cum cleaner jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">মেশিনম্যান কাম ক্লিনার</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">১১ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/diploma-technical-jobs/212131" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="টেকনিক্যাল অপারেটর technical operator jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">টেকনিক্যাল অপারেটর</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">১১ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1569015?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ক্লিনার কাম কিচেন হেল্পার পদে চাকরি ক্লিনার কাম কিচেন হেল্পার (cleaner cum kitchen helper-kula bd) greenland group. dhaka deadline 18 jan 2027 experience na dhaka education ssc na deadline: 18 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">ক্লিনার কাম কিচেন হেল্পার পদে চাকরি</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">১১ দিন আগে</span></span></a><a class="job private" href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjQV9tbWZiY0NrUEp6NEJwSjVaYXJqSHhvVEtKUFdvaUVFTmhTa2otSnNsX3JmRUlON2w5QjRxRWEwOFlqeFZtSHlFVER6WjJoS0VFUENXZ3E5TVNuY1k3UEVKRkfSAWpBVV95cUxNT0J3TDFRYVY2RDZOYzdXcFdWWHJhS1FnSjRELXRDVkRoUDZ1cVR6Yi1wa1AySmNqaklYOGtLSWFwODgtRXAzdzgyVXc4SGF5TWozMjNXV3VyT3dzcXJmRkQyY2FmQU9aOU5B?oc=5" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="বিএসআরএম গ্রুপে সিকিউরিটি বিভাগে নিয়োগ সিকিউরিটি বিভাগে নিয়োগ দেবে বিএসআরএম গ্রুপ, আবেদন শেষ ৩০ ডিসেম্বর আজকের পত্রিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">বিএসআরএম গ্রুপে সিকিউরিটি বিভাগে নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>আজকের পত্রিকা</span><span class="when">১২ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1568826?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিকিউরিটি গার্ড সিকিউরিটি গার্ড baolee security service &amp; property management ltd. gulshan deadline 29 dec 2026 experience na gulshan na deadline: 29 dec 2026 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিকিউরিটি গার্ড</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">১২ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1568823?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিকিউরিটি সুপারভাইজার - পলি প্ল্যান লিমিটেড security supervisor (সিকিউরিটি সুপারভাইজার) poly plan limited ashulia deadline 18 jan 2027 experience at least 2 years ashulia education hsc at least 2 years deadline: 18 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিকিউরিটি সুপারভাইজার - পলি প্ল্যান লিমিটেড</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">১২ দিন আগে</span></span></a><a class="job private" href="https://bdjobstoday.com/hotjobs_details.php?id=294754" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ড্রাইভার ➧ driver bd jobs today নিরাপত্তা ও ড্রাইভার"><span class="ttl">ড্রাইভার</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>BD Jobs Today</span><span class="when">১৩ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1568289?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="লেজার মেশিন অপারেটর পদে চাকরি লেজার মেশিন অপারেটর (নতুন ও দক্ষ লোক প্রয়োজন) perfect quality traders narayanganj deadline 26 dec 2026 experience na narayanganj education 5 pass ssc na deadline: 26 dec 2026 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">লেজার মেশিন অপারেটর পদে চাকরি</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">১৪ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1568274?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="এক্সিকিউটিভ/সিনিয়র এক্সিকিউটিভ - সিকিউরিটি অ্যান্ড সেফটি পদে চাকরি executive/sr. executive-security &amp; safety ismartu technology bd ltd. narayanganj deadline 31 dec 2026 experience 3 to 5 years narayanganj 3 to 5 years deadline: 31 dec 2026 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">এক্সিকিউটিভ/সিনিয়র এক্সিকিউটিভ - সিকিউরিটি অ্যান্ড সেফটি পদে চাকরি</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">১৪ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1568251?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিকিউরিটি অফিসার পদে চাকরি সিকিউরিটি অফিসার axies group maldives deadline 21 dec 2026 experience na maldives na deadline: 21 dec 2026 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিকিউরিটি অফিসার পদে চাকরি</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">১৫ দিন আগে</span></span></a><a class="job private" href="https://hotjobs1.bdjobs.com/actionaid-bangladesh/actionaid1322a.html" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ক্লিনার cleaner (ক্লিনার) - পরিচ্ছন্... bdjobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">ক্লিনার</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs</span><span class="when">১৬ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/security-support-service/212117" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিকিউরিটি গার্ড নিয়োগ security guard jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিকিউরিটি গার্ড নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">১৬ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/diploma-technical-jobs/212079" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="মেইল গার্ড mail guard jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">মেইল গার্ড</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">১৬ দিন আগে</span></span></a><a class="job private" href="https://bdjobstoday.com/hotjobs_details.php?id=294721" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="কার ড্রাইভার নিয়োগ ➧ car driver bd jobs today নিরাপত্তা ও ড্রাইভার"><span class="ttl">কার ড্রাইভার নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>BD Jobs Today</span><span class="when">১৬ দিন আগে</span></span></a><a class="job private" href="https://bdjobstoday.com/hotjobs_details.php?id=294722" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="মেশিনম্যান কাম ক্লিনার নিয়োগ ➧ machineman cum cleaner bd jobs today নিরাপত্তা ও ড্রাইভার"><span class="ttl">মেশিনম্যান কাম ক্লিনার নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>BD Jobs Today</span><span class="when">১৬ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1567732?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিকিউরিটি সুপারভাইজার পদে নিয়োগ security supervisor walton hi-tech industries plc. kaliakair deadline 21 dec 2026 experience at least 10 years kaliakair education ssc/hsc from any reputed institute. at least 10 years deadline: 21 dec 2026 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিকিউরিটি সুপারভাইজার পদে নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">১৭ দিন আগে</span></span></a><a class="job private" href="https://bdjobstoday.com/hotjobs_details.php?id=294691" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ডিসপ্যাচ রাইডার ➧ dispatch rider bd jobs today নিরাপত্তা ও ড্রাইভার"><span class="ttl">ডিসপ্যাচ রাইডার</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>BD Jobs Today</span><span class="when">১৭ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/driving-and-motor-technician/212041" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ড্রাইভার (লাইট) নিয়োগ driver (light) jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">ড্রাইভার (লাইট) নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">১৭ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/diploma-technical-jobs/212020" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ডিসপ্যাচ রাইডার পদে চাকরি despatch rider jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">ডিসপ্যাচ রাইডার পদে চাকরি</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">১৭ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/diploma-technical-jobs/212016" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ওয়্যারলেস অপারেটর পদে চাকরি wireless operator jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">ওয়্যারলেস অপারেটর পদে চাকরি</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">১৭ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1567480?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="অপারেটর/অ্যাসিস্ট্যান্ট অপারেটর - প্রোডাকশন - আকিজ বায়াক্স ফিল্মস অপারেটর/ এ্যাসিস্ট্যান্ট অপারেটর – প্রোডাকশন (bopp স্লিটিং) akij biax films ltd. trishal deadline 27 dec 2026 experience at least 5 years trishal education hsc at least 5 years deadline: 27 dec 2026 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">অপারেটর/অ্যাসিস্ট্যান্ট অপারেটর - প্রোডাকশন - আকিজ বায়াক্স ফিল্মস</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">১৭ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1567354?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="প্রাইভেট কার ড্রাইভার পদে চাকরি driver - private car driver femina lightings uttara deadline 23 dec 2026 experience 5 to 10 years uttara 5 to 10 years deadline: 23 dec 2026 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">প্রাইভেট কার ড্রাইভার পদে চাকরি</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">১৭ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/security-support-service/211998" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিকিউরিটি অফিসার নিয়োগ security officer jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিকিউরিটি অফিসার নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">১৮ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/diploma-technical-jobs/211990" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ডকেট রাইডার নিয়োগ docket rider jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">ডকেট রাইডার নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">১৮ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1567077?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ড্রাইভার - রিয়াজাউর রহমান অ্যান্ড অ্যাসোসিয়েটস driver reazaur rahman &amp; associates banglamotor, kallyanpur deadline 12 jan 2027 experience at least 10 years banglamotor, kallyanpur education 5 pass at least 10 years deadline: 12 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">ড্রাইভার - রিয়াজাউর রহমান অ্যান্ড অ্যাসোসিয়েটস</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">১৮ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1566797?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ম্যানেজার পদে নিয়োগ - রাইডার লেদার ব্যাগস অ্যান্ড লাগেজ manager (raw materialstore) rider leather bags &amp; luggage factory ltd. ashuganj deadline 31 dec 2026 experience 5 to 8 years ashuganj 5 to 8 years deadline: 31 dec 2026 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">ম্যানেজার পদে নিয়োগ - রাইডার লেদার ব্যাগস অ্যান্ড লাগেজ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">১৮ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1566792?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সহকারী ম্যানেজার পদে নিয়োগ - রাইডার লেদার ব্যাগস অ্যান্ড লাগেজ assistant manager – freight forwarding operations rider leather bags &amp; luggage factory ltd. uttara deadline 31 dec 2026 experience 4 to 7 years uttara 4 to 7 years deadline: 31 dec 2026 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">সহকারী ম্যানেজার পদে নিয়োগ - রাইডার লেদার ব্যাগস অ্যান্ড লাগেজ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">১৮ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1566443?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="কার ড্রাইভার নিয়োগ car driver proyozon shop sutrapur deadline 10 jan 2027 experience 5 to 7 years sutrapur education hsc 5 to 7 years deadline: 10 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">কার ড্রাইভার নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">২০ দিন আগে</span></span></a><a class="job private" href="https://bdjobstoday.com/hotjobs_details.php?id=294364" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="মেইল গার্ড নিয়োগ ➧ mail guard bd jobs today নিরাপত্তা ও ড্রাইভার"><span class="ttl">মেইল গার্ড নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>BD Jobs Today</span><span class="when">২০ দিন আগে</span></span></a><a class="job private" href="https://bdjobstoday.com/hotjobs_details.php?id=294373" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="নিরাপত্তা প্রহরী নিয়োগ ➧ security guard bd jobs today নিরাপত্তা ও ড্রাইভার"><span class="ttl">নিরাপত্তা প্রহরী নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>BD Jobs Today</span><span class="when">২০ দিন আগে</span></span></a><a class="job private" href="https://bdjobstoday.com/hotjobs_details.php?id=294377" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="পোস্টাল অপারেটর নিয়োগ ➧ postal operator bd jobs today নিরাপত্তা ও ড্রাইভার"><span class="ttl">পোস্টাল অপারেটর নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>BD Jobs Today</span><span class="when">২০ দিন আগে</span></span></a><a class="job private" href="https://bdjobstoday.com/hotjobs_details.php?id=294378" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="মেইল অপারেটর নিয়োগ ➧ mail operator bd jobs today নিরাপত্তা ও ড্রাইভার"><span class="ttl">মেইল অপারেটর নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>BD Jobs Today</span><span class="when">২০ দিন আগে</span></span></a><a class="job private" href="https://bdjobstoday.com/hotjobs_details.php?id=294379" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ড্রাইভার নিয়োগ ➧ driver bd jobs today নিরাপত্তা ও ড্রাইভার"><span class="ttl">ড্রাইভার নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>BD Jobs Today</span><span class="when">২০ দিন আগে</span></span></a><a class="job private" href="https://bdjobstoday.com/hotjobs_details.php?id=294492" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="কার ড্রাইভার ➧ car driver bd jobs today নিরাপত্তা ও ড্রাইভার"><span class="ttl">কার ড্রাইভার</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>BD Jobs Today</span><span class="when">২১ দিন আগে</span></span></a><a class="job private" href="https://bdjobstoday.com/hotjobs_details.php?id=293836" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="পোস্টাল অপারেটর ➧ postal operator bd jobs today নিরাপত্তা ও ড্রাইভার"><span class="ttl">পোস্টাল অপারেটর</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>BD Jobs Today</span><span class="when">২১ দিন আগে</span></span></a><a class="job private" href="https://hotjobs1.bdjobs.com/jobs/rpgc7b.html" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিকিউরিটি ইন-চার্জ (জুনিয়র এক্সিকিউটিভ/এক্সিকিউটিভ) security in-charge (jr. executive/executive) bdjobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিকিউরিটি ইন-চার্জ (জুনিয়র এক্সিকিউটিভ/এক্সিকিউটিভ)</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs</span><span class="when">২১ দিন আগে</span></span></a><a class="job private" href="https://hotjobs1.bdjobs.com/akij-biri-factory-limited/akijbiri120.html" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ফর্কলিফট ড্রাইভার নিয়োগ ফর্কলিফট ড্রাইভার (ফ্যাক্টরী) bdjobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">ফর্কলিফট ড্রাইভার নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs</span><span class="when">২১ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1566022?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ফর্কলিফট ড্রাইভার নিয়োগ - আকিজ বিড়ি ফ্যাক্টরী ফর্কলিফট ড্রাইভার (ফ্যাক্টরী) আকিজ বিড়ি ফ্যাক্টরী লিমিটেড rangpur deadline 14 dec 2026 experience at least 3 years rangpur education 8 pass ন্যূনতম অষ্টম শ্রেণি পাস। at least 3 years deadline: 14 dec 2026 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">ফর্কলিফট ড্রাইভার নিয়োগ - আকিজ বিড়ি ফ্যাক্টরী</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">২১ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1565962?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিকিউরিটি ম্যানেজার নিয়োগ - হোটেল সারিনা security manager (military background / retired army officer) hotel sarina dhaka deadline 09 jan 2027 experience at least 5 years dhaka at least 5 years deadline: 09 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিকিউরিটি ম্যানেজার নিয়োগ - হোটেল সারিনা</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">২১ দিন আগে</span></span></a><a class="job private" href="https://hotjobs1.bdjobs.com/tasmia-cosmetics-and-toiletries-ltd--/tasmiact73.html" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ড্রাইভার পদে নিয়োগ ড্রাইভার bdjobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">ড্রাইভার পদে নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs</span><span class="when">২২ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1565758?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ড্রাইভার ড্রাইভার tasmia cosmetics &amp; toiletries ltd. dhaka deadline 08 jan 2027 experience at least 5 years dhaka education 8 pass ন্যূনতম অষ্টম শ্রেণি পাস। at least 5 years deadline: 08 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">ড্রাইভার</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">২২ দিন আগে</span></span></a><a class="job govt" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tWV9TRDlrX294eHB2SzVaWHduekUwT21rMUgxM25yWjl5a0ZJN3FQVTlSVEdQYVFaU0VkZUVHakc0dXJ1RHhuZFNSbk5VVXVQTkRIVG5PT3NxTDJiaXVzbXpHWl9PUdIBc0FVX3lxTFBheGR6ZmQ5dGNzU2h4SGQ1X2xUalNOZzM2WnlxaW8zQmI5TU1Kakg0RFZXd21KaGJsUk5tM3hnNkZWQ3lsMkZRdDdGMWMzblUxZWY3NFgzTTV4ZlFTdlVhcmxqNldXaEYweFJjMXhTS3RaNmM?oc=5" target="_blank" rel="nofollow noopener" data-k="govt" data-c="নিরাপত্তা ও ড্রাইভার" data-q="বিআরটিসিতে অপারেটর পদে চাকরি বিআরটিসিতে অপারেটর পদে চাকরি, নারীদের সুযোগ প্রথম আলো নিরাপত্তা ও ড্রাইভার"><span class="ttl">বিআরটিসিতে অপারেটর পদে চাকরি</span><span class="meta"><b class="tag">সরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>প্রথম আলো</span><span class="when">২৩ দিন আগে</span></span></a><a class="job private" href="https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Security-Officer--SC8--Cox-s-Bazar_JR129096" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিকিউরিটি অফিসার security officer, sc8 bdjobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিকিউরিটি অফিসার</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs</span><span class="when">২৩ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/security-support-service/211766" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="নিরাপত্তা প্রহরী, টঙ্গী security guard, tongi jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">নিরাপত্তা প্রহরী, টঙ্গী</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">২৪ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/security-support-service/211765" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="নিরাপত্তা প্রহরী, কোনাবাড়ি security guard, konabari jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">নিরাপত্তা প্রহরী, কোনাবাড়ি</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">২৪ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/ngo-development/211759" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="লিফটম্যান (পুরুষ) liftman (male) jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">লিফটম্যান (পুরুষ)</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">২৪ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/driving-and-motor-technician/211754" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ড্রাইভার (পুরুষ) driver (male) jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">ড্রাইভার (পুরুষ)</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">২৪ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1563975?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিকিউরিটি গার্ড পদে নিয়োগ সিকিউরিটি গার্ড neways international company limited dhaka deadline 04 jan 2027 experience 1 to 3 years dhaka education ssc hsc 1 to 3 years deadline: 04 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিকিউরিটি গার্ড পদে নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">২৫ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1563854?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিকিউরিটি পার্সোনেল পদে নিয়োগ security personnel banani society banani deadline 04 jan 2027 experience na banani education secondary, ssc, hsc na deadline: 04 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিকিউরিটি পার্সোনেল পদে নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">২৬ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/security-support-service/211672" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="মালী gardener jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">মালী</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">২৬ দিন আগে</span></span></a><a class="job private" href="https://hotjobs1.bdjobs.com/ad-din-foundation/addinf87.html" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ড্রাইভার পদে চাকরি ড্রাইভার bdjobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">ড্রাইভার পদে চাকরি</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs</span><span class="when">২৬ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/security-support-service/211650" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="নাইট গার্ড night guard jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">নাইট গার্ড</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">২৬ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1563724?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ট্রাক ড্রাইভার নিয়োগ truck driver hector technologies lithuania, poland deadline 14 dec 2026 experience at least 2 years lithuania, poland education hsc at least 2 years deadline: 14 dec 2026 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">ট্রাক ড্রাইভার নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">২৭ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1563721?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সহকারী সুপারভাইজার পদে নিয়োগ সহকারী সুপারভাইজার (সিকিউরিটি অপারেশন) fcss private limited dhaka deadline 03 jan 2027 experience na dhaka education ssc na deadline: 03 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">সহকারী সুপারভাইজার পদে নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">২৭ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1563653?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="এসএস গ্রুপে সিকিউরিটি সুপারভাইজার পদে চাকরি security supervisor ss group dhaka deadline 02 jan 2027 experience at least 5 years dhaka at least 5 years deadline: 02 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">এসএস গ্রুপে সিকিউরিটি সুপারভাইজার পদে চাকরি</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">২৭ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/security-support-service/211638" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="নিরাপত্তা প্রহরী পদে নিয়োগ security guard jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">নিরাপত্তা প্রহরী পদে নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">২৮ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/security-support-service/211636" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="পিয়ন পদে নিয়োগ swearch peon jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">পিয়ন পদে নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">২৮ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/diploma-technical-jobs/211629" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="আর্মড গার্ড পদে নিয়োগ armed guard jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">আর্মড গার্ড পদে নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">২৮ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/diploma-technical-jobs/211620" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="পোস্টাল অপারেটর postal operator jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">পোস্টাল অপারেটর</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">২৮ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/driving-and-motor-technician/211614" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ড্রাইভার (হালকা) driver (light) jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">ড্রাইভার (হালকা)</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">২৮ দিন আগে</span></span></a><a class="job private" href="https://www.jagojobs.com/diploma-technical-jobs/211608" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="মনোটাইপ কাস্টার অপারেটর monotype custer operator jagojobs নিরাপত্তা ও ড্রাইভার"><span class="ttl">মনোটাইপ কাস্টার অপারেটর</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>JagoJobs</span><span class="when">২৮ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1563315?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সহকারী অপারেটর - ম্যাকফেয়ার কোল্ড স্টোরেজ লিমিটেড সহকারী অপারেটর makfare cold storage limited ashulia deadline 20 dec 2026 experience at least 3 years ashulia at least 3 years deadline: 20 dec 2026 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">সহকারী অপারেটর - ম্যাকফেয়ার কোল্ড স্টোরেজ লিমিটেড</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">২৮ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1563314?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="মেশিন অপারেটর - ম্যাকফেয়ার কোল্ড স্টোরেজ লিমিটেড মেশিন অপারেটর makfare cold storage limited ashulia deadline 20 dec 2026 experience at least 3 years ashulia education hsc এইচএসসি/সমমান পাস। at least 3 years deadline: 20 dec 2026 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">মেশিন অপারেটর - ম্যাকফেয়ার কোল্ড স্টোরেজ লিমিটেড</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">২৮ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1563164?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="ড্রেজার অপারেটর নিয়োগ dredger operator munshi hr solutions ltd. serbia deadline 01 jan 2027 experience at least 2 years serbia at least 2 years deadline: 01 jan 2027 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">ড্রেজার অপারেটর নিয়োগ</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">২৮ দিন আগে</span></span></a><a class="job private" href="https://bdjobs.com/h/details/1562671?ln=1" target="_blank" rel="nofollow noopener" data-k="private" data-c="নিরাপত্তা ও ড্রাইভার" data-q="সিকিউরিটি প্রটোকল অফিসার security protocol officer (for md) chaity group uttara sector 7 deadline 31 dec 2026 experience at least 5 years uttara sector 7 education bachelor of arts (ba) at least 5 years deadline: 31 dec 2026 bdjobs জব তালিকা নিরাপত্তা ও ড্রাইভার"><span class="ttl">সিকিউরিটি প্রটোকল অফিসার</span><span class="meta"><b class="tag">বেসরকারি</b><span>নিরাপত্তা ও ড্রাইভার</span><span>Bdjobs জব তালিকা</span><span class="when">২৯ দিন আগে</span></span></a></div></section></noscript></section>
   </main>
 
   <div class="compare-tray" id="cmpTray" role="region" aria-label="তুলনা ট্রে">
@@ -614,7 +420,7 @@
   <dialog id="cmdDlg">
     <div class="sheet">
       <div style="display:flex;justify-content:space-between;align-items:center">
-        <strong style="font-size:15px">কমান্ড প্যালেট</strong>
+        <strong style="font-size:15px">দ্রুত খুঁজুন</strong>
         <button class="btn ghost" type="button" id="closeCmd" style="padding:4px 10px;font-size:12px">ESC</button>
       </div>
       <input id="cmdInput" type="search" placeholder="চাকরি খুঁজুন বা অ্যাকশন লিখুন..." style="width:100%;padding:12px 14px;border-radius:14px;border:1px solid var(--line-strong);background:var(--bg);outline:none">
@@ -626,9 +432,9 @@
     const TODAY = new Date();
     const ALL_SKILLS = ["JavaScript", "Excel", "SQL", "রিমোট", "স্নাতক", "স্নাতকোত্তর", "বিএড", "হিসাববিজ্ঞান", "সোশ্যাল মিডিয়া", "সিভিল", "ডিপ্লোমা", "এসএসসি", "প্রশিক্ষণ", "৩+ বছর"];
     const JOBS = __JOBS_JSON__;
-
     const TYPES = ["সব", "সরকারি", "বেসরকারি", "ইন্টার্নশিপ"];
     const CATEGORIES = ["সব ক্যাটাগরি", ...new Set(JOBS.map(j => j.cat))];
+    const DIVISIONS = ["সব বিভাগ", ...new Set(JOBS.map(j => j.division))];
     const DISTRICTS = ["সব জেলা", ...new Set(JOBS.map(j => j.district))];
     const STAGES = [
       { key: "saved", label: "সেভ করা" },
@@ -637,21 +443,13 @@
       { key: "result", label: "ফলাফল" }
     ];
     const BN_MONTHS = ["জানুয়ারি", "ফেব্রুয়ারি", "মার্চ", "এপ্রিল", "মে", "জুন", "জুলাই", "আগস্ট", "সেপ্টেম্বর", "অক্টোবর", "নভেম্বর", "ডিসেম্বর"];
-
-    const state = { view: "grid", type: "সব", cat: "সব ক্যাটাগরি", district: "সব জেলা", sort: "match", q: "", minSal: 0 };
-    let compareIds = [];
-    let track = {};
-    let notes = {};
-    let userSkills = [];
-
+    const state = { view: "grid", type: "সব", cat: "সব ক্যাটাগরি", div: "সব বিভাগ", district: "সব জেলা", sort: "due", q: "", minSal: 0 };
+    let compareIds = []; let track = {}; let notes = {}; let userSkills = [];
     try { track = JSON.parse(localStorage.getItem("job-track") || "{}"); } catch {}
     try { notes = JSON.parse(localStorage.getItem("job-notes") || "{}"); } catch {}
     try { const s = JSON.parse(localStorage.getItem("job-skills")); if (Array.isArray(s)) userSkills = s; } catch {}
-
     const persistTrack = () => { try { localStorage.setItem("job-track", JSON.stringify(track)); } catch {} };
-    const persistNotes = () => { try { localStorage.setItem("job-notes", JSON.stringify(notes)); } catch {} };
     const persistSkills = () => { try { localStorage.setItem("job-skills", JSON.stringify(userSkills)); } catch {} };
-
     const bn = s => String(s).replace(/\d/g, d => "০১২৩৪৫৬৭৮৯"[d]);
     const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     const stageOf = id => track[id] || null;
@@ -669,72 +467,60 @@
     };
     const countdown = n => n === null ? { text: "তারিখ নেই", cls: "" } : n < 0 ? { text: "শেষ", cls: "past" } : n === 0 ? { text: "আজই শেষ", cls: "soon" } : { text: `${bn(n)} দিন বাকি`, cls: n <= 10 ? "soon" : "" };
     const typeClass = t => t === "সরকারি" ? "gov" : t === "ইন্টার্নশিপ" ? "int" : "hot";
-
     function computeMatch(job) {
       const tags = job.tags || [];
       if (!tags.length) return 0;
-      const hits = tags.filter(t => userSkills.includes(t)).length;
-      return Math.round((hits / tags.length) * 100);
+      return Math.round((tags.filter(t => userSkills.includes(t)).length / tags.length) * 100);
     }
-
     function calLink(j, daysBefore) {
       const [y, m, d] = j.due.split("-").map(Number);
       const dt = new Date(Date.UTC(y, m - 1, d));
       dt.setUTCDate(dt.getUTCDate() - daysBefore);
       const ymd = dt.toISOString().slice(0, 10).replace(/-/g, "");
-      const text = encodeURIComponent(`আবেদনের শেষ ${bn(daysBefore)} দিন বাকি: ${j.title}`);
-      const details = encodeURIComponent(`${j.org}। শেষ তারিখ: ${dueLabel(j.due)}`);
-      return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${text}&dates=${ymd}T090000/${ymd}T093000&details=${details}&ctz=Asia/Dhaka`;
+      return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(`আবেদনের শেষ ${bn(daysBefore)} দিন বাকি: ${j.title}`)}&dates=${ymd}T090000/${ymd}T093000&details=${encodeURIComponent(`${j.org}। শেষ তারিখ: ${dueLabel(j.due)}`)}&ctz=Asia/Dhaka`;
     }
-
     function renderTicker() {
-      const items = JOBS.slice(0, 5).map(j => `<span><strong>${esc(j.title)}</strong> (${esc(j.district)}) — ৳${bn(j.salary)} ${esc(j.unit)}</span>`).join("<span>•</span>");
+      const items = JOBS.slice(0, 5).map(j => `<span><strong>${esc(j.title)}</strong> (${esc(j.district)})${j.salaryMax > 0 ? ` — ৳${bn(j.salary)} ${esc(j.unit)}` : ""}</span>`).join("<span>•</span>");
       document.getElementById("tickerTrack").innerHTML = `${items}<span>•</span>${items}`;
     }
-
     function filteredJobs() {
       const q = state.q.trim().toLowerCase();
       const list = JOBS.filter(j =>
         (state.type === "সব" || j.type === state.type) &&
         (state.cat === "সব ক্যাটাগরি" || j.cat === state.cat) &&
+        (state.div === "সব বিভাগ" || j.division === state.div) &&
         (state.district === "সব জেলা" || j.district === state.district) &&
         (j.salaryMax >= state.minSal) &&
-        (!q || [j.title, j.org, j.cat, j.district, ...j.tags].join(" ").toLowerCase().includes(q))
+        (!q || [j.title, j.org, j.cat, j.division, j.district, ...j.tags].join(" ").toLowerCase().includes(q))
       );
       if (state.sort === "salary") return [...list].sort((a, b) => b.salaryMax - a.salaryMax);
       if (state.sort === "match") return [...list].sort((a, b) => computeMatch(b) - computeMatch(a));
-      return [...list].sort((a, b) => a.due.localeCompare(b.due));
+      return [...list].sort((a, b) => (a.due || "9999-99-99").localeCompare(b.due || "9999-99-99"));
     }
-
     function renderStats() {
-      const total = JOBS.length;
+      const total = JOBS.length || 1;
       const gov = JOBS.filter(j => j.type === "সরকারি").length;
       const pvt = JOBS.filter(j => j.type === "বেসরকারি").length;
       const intern = JOBS.filter(j => j.type === "ইন্টার্নশিপ").length;
-      document.getElementById("sTotal").innerHTML = `${bn(total)}<small>টি</small>`;
+      document.getElementById("sTotal").innerHTML = `${bn(JOBS.length)}<small>টি</small>`;
       document.getElementById("splitBars").innerHTML = `
         <div class="sbar"><span>সরকারি</span><div class="sbar-track"><div class="sbar-fill gov" style="width:${(gov/total)*100}%"></div></div><b class="mono">${bn(gov)}</b></div>
         <div class="sbar"><span>বেসরকারি</span><div class="sbar-track"><div class="sbar-fill" style="width:${(pvt/total)*100}%"></div></div><b class="mono">${bn(pvt)}</b></div>
         <div class="sbar"><span>ইন্টার্নশিপ</span><div class="sbar-track"><div class="sbar-fill int" style="width:${(intern/total)*100}%"></div></div><b class="mono">${bn(intern)}</b></div>`;
-      document.getElementById("activeSkillsPreview").innerHTML = userSkills.slice(0, 4).map(s => `<span class="skill-chip">${esc(s)}</span>`).join("") + (userSkills.length > 4 ? `<span class="skill-chip">+${bn(userSkills.length - 4)}</span>` : "");
+      document.getElementById("activeSkillsPreview").innerHTML = userSkills.slice(0, 4).map(s => `<span class="skill-chip">${esc(s)}</span>`).join("") + (userSkills.length > 4 ? `<span class="skill-chip">+${bn(userSkills.length - 4)}</span>` : (!userSkills.length ? `<span style="font-size:12.5px;color:var(--muted)">আপনার দক্ষতা যোগ করুন</span>` : ""));
     }
-
     function renderDock() {
-      document.querySelectorAll("[data-view]").forEach(b => {
-        if (b.closest("#viewSeg")) b.setAttribute("aria-pressed", String(b.dataset.view === state.view));
-      });
+      document.querySelectorAll("[data-view]").forEach(b => { if (b.closest("#viewSeg")) b.setAttribute("aria-pressed", String(b.dataset.view === state.view)); });
       document.getElementById("typeSeg").innerHTML = TYPES.map(v => `<button type="button" data-type="${esc(v)}" aria-pressed="${state.type === v}">${esc(v)}</button>`).join("");
       document.getElementById("catSelect").innerHTML = CATEGORIES.map(c => `<option ${c === state.cat ? "selected" : ""}>${esc(c)}</option>`).join("");
+      document.getElementById("divSelect").innerHTML = DIVISIONS.map(d => `<option ${d === state.div ? "selected" : ""}>${esc(d)}</option>`).join("");
       document.getElementById("districtSelect").innerHTML = DISTRICTS.map(d => `<option ${d === state.district ? "selected" : ""}>${esc(d)}</option>`).join("");
       document.getElementById("sortSelect").value = state.sort;
     }
-
     function updateCompareTray() {
-      const tray = document.getElementById("cmpTray");
-      document.getElementById("cmpText").textContent = `${bn(compareIds.length)}টি চাকরি তুলনায়`;
-      tray.classList.toggle("show", compareIds.length > 0);
+      document.getElementById("cmpText").textContent = `${bn(compareIds.length)}টি চাকরি তুলনায়`;
+      document.getElementById("cmpTray").classList.toggle("show", compareIds.length > 0);
     }
-
     function cardHTML(j) {
       const c = countdown(daysLeft(j.due));
       const st = stageOf(j.id);
@@ -742,500 +528,182 @@
       const isCmp = compareIds.includes(j.id);
       const match = computeMatch(j);
       const pct = Math.min(100, Math.round((j.salaryMax / 95) * 100));
-      const hasNote = !!(notes[j.id] && notes[j.id].trim());
+      const locLabel = j.district === j.division ? j.district : `${j.division} • ${j.district}`;
       return `
         <article class="card" data-id="${j.id}" tabindex="0" role="button" aria-label="${esc(j.title)} বিস্তারিত">
           <div class="card-top">
             <div class="avatar" aria-hidden="true">${esc(j.logo)}</div>
             <div style="display:flex;align-items:center;gap:6px">
               <span class="match-pill mono ${match < 75 ? 'mid' : ''}">${bn(match)}% ম্যাচ</span>
-              <button class="cmp-btn" type="button" data-cmp="${j.id}" aria-pressed="${isCmp}" title="তুলনায় যোগ করুন" aria-label="তুলনায় যোগ করুন">⇄</button>
+              <button class="cmp-btn" type="button" data-cmp="${j.id}" aria-pressed="${isCmp}" title="তুলনায় যোগ করুন">⇄</button>
               <button class="save-btn" type="button" data-save="${j.id}" aria-pressed="${!!st}" aria-label="সেভ করুন">${st ? "★" : "☆"}</button>
             </div>
           </div>
-          <div>
-            <h3>${esc(j.title)}</h3>
-            <div class="org">${esc(j.org)} ${hasNote ? '• <span style="color:var(--brand)">নোট আছে</span>' : ''}</div>
-          </div>
+          <div><h3>${esc(j.title)}</h3><div class="org">${esc(j.org)}</div></div>
           <div class="salary-row">
-            <div class="salary num-font">${j.salaryMax > 0 ? `৳${bn(j.salary)} <small>${esc(j.unit || "মাসিক")}</small>` : "বেতন উল্লেখ নেই"}</div>
-            <div class="sal-meter" title="বেতন তুলনা"><i style="width:${pct}%"></i></div>
+            <div class="salary num-font">${j.salaryMax > 0 ? `৳${bn(j.salary)} <small>${esc(j.unit || "মাসিক")}</small>` : "বেতন: আলোচনা সাপেক্ষে"}</div>
+            ${j.salaryMax > 0 ? `<div class="sal-meter"><i style="width:${pct}%"></i></div>` : ""}
           </div>
           <div class="tags">
             <span class="tag ${typeClass(j.type)}">${esc(j.type)}</span>
             <span class="tag">${esc(j.cat)}</span>
-            <span class="tag">${esc(j.district)}</span>
+            <span class="tag">${esc(locLabel)}</span>
             ${j.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}
           </div>
           <div class="card-foot">
-            ${stage ? `<span class="stage-pill">${esc(stage.label)}</span>` : `<span>শেষ ${dueLabel(j.due)}</span>`}
+            ${stage ? `<span class="stage-pill">${esc(stage.label)}</span>` : `<span>${j.due ? `শেষ ${dueLabel(j.due)}` : dueLabel(j.due)}</span>`}
             <span class="badge ${c.cls}">${c.text}</span>
           </div>
         </article>`;
     }
-
     function renderInsights() {
       const catStats = CATEGORIES.slice(1).map(cat => {
         const items = JOBS.filter(j => j.cat === cat);
         const paid = items.filter(j => j.salaryMax > 0);
         const avg = paid.length ? Math.round(paid.reduce((a, b) => a + b.salaryMax, 0) / paid.length) : 0;
-        return { label: cat, avg, count: items.length, paid: paid.length };
+        return { label: cat, avg, paid: paid.length };
       }).sort((a, b) => b.avg - a.avg);
-
-      const distStats = DISTRICTS.slice(1).map(d => ({
-        label: d, count: JOBS.filter(j => j.district === d).length
-      })).sort((a, b) => b.count - a.count);
-
+      const divStats = DIVISIONS.slice(1).map(d => ({ label: d, count: JOBS.filter(j => j.division === d).length })).sort((a, b) => b.count - a.count);
+      const maxDiv = Math.max(1, ...divStats.map(s => s.count));
       return `
         <div class="insights">
-          <div class="chart-card">
-            <h3>ক্যাটাগরি অনুযায়ী গড় সর্বোচ্চ বেতন</h3>
-            ${catStats.map(s => `
-              <div class="h-bar">
-                <span>${esc(s.label)}</span>
-                <div class="h-track"><div class="h-fill" style="width:${Math.round((s.avg / 90) * 100)}%"></div></div>
-                <strong class="mono" style="text-align:right">${s.paid ? `৳${bn(s.avg)}k` : "তথ্য নেই"}</strong>
-              </div>`).join("")}
-          </div>
-          <div class="chart-card">
-            <h3>জেলাভিত্তিক চাকরির ঘনত্ব</h3>
-            ${distStats.map(s => `
-              <div class="h-bar">
-                <span>${esc(s.label)}</span>
-                <div class="h-track"><div class="h-fill" style="width:${Math.round((s.count / 3) * 100)}%;background:linear-gradient(90deg,var(--emerald),#34d399)"></div></div>
-                <strong class="mono" style="text-align:right">${bn(s.count)}টি</strong>
-              </div>`).join("")}
-          </div>
+          <div class="chart-card"><h3>ক্যাটাগরি অনুযায়ী গড় সর্বোচ্চ বেতন</h3>${catStats.map(s => `<div class="h-bar"><span>${esc(s.label)}</span><div class="h-track"><div class="h-fill" style="width:${Math.round((s.avg / 90) * 100)}%"></div></div><strong class="mono" style="text-align:right">${s.paid ? `৳${bn(s.avg)}k` : "উল্লেখ নেই"}</strong></div>`).join("")}</div>
+          <div class="chart-card"><h3>বিভাগভিত্তিক চাকরির সংখ্যা</h3>${divStats.map(s => `<div class="h-bar"><span>${esc(s.label)}</span><div class="h-track"><div class="h-fill" style="width:${Math.round((s.count / maxDiv) * 100)}%;background:linear-gradient(90deg,var(--emerald),#34d399)"></div></div><strong class="mono" style="text-align:right">${bn(s.count)}টি</strong></div>`).join("")}</div>
         </div>`;
     }
-
     function renderMain() {
       const main = document.getElementById("main");
       const countEl = document.getElementById("count");
-
-      if (state.view === "insights") {
-        countEl.textContent = "মার্কেট ওভারভিউ";
-        main.innerHTML = renderInsights();
-        return;
-      }
-
+      if (state.view === "insights") { countEl.textContent = "মার্কেট ওভারভিউ"; main.innerHTML = renderInsights(); return; }
       if (state.view === "tracker") {
         const tracked = JOBS.filter(j => stageOf(j.id));
         countEl.textContent = `${bn(tracked.length)}টি ট্র্যাক হচ্ছে`;
         const exportBar = `<div style="display:flex;justify-content:flex-end;gap:8px;margin-top:14px"><button class="btn ghost" type="button" id="exportBtn">↓ ডেটা ব্যাকআপ (JSON)</button></div>`;
-        if (!tracked.length) {
-          main.innerHTML = `<div class="empty" style="margin-top:16px"><p>এখনো কোনো চাকরি ট্র্যাকারে যোগ করেননি। যেকোনো কার্ডের ☆ বাটনে ক্লিক করুন।</p><button class="btn primary" type="button" data-view="grid">চাকরি দেখুন</button></div>`;
-          return;
-        }
+        if (!tracked.length) { main.innerHTML = `<div class="empty" style="margin-top:16px"><p>এখনো কোনো চাকরি ট্র্যাকারে যোগ করেননি। যেকোনো কার্ডের ☆ বাটনে ক্লিক করুন।</p><button class="btn primary" type="button" data-view="grid">চাকরি দেখুন</button></div>`; return; }
         main.innerHTML = exportBar + `<div class="board">${STAGES.map((s, idx) => {
           const items = tracked.filter(j => stageOf(j.id) === s.key);
           const next = STAGES[idx + 1];
-          return `
-            <div class="col">
-              <div class="col-head">${esc(s.label)} <b>${bn(items.length)}</b></div>
-              ${items.length ? items.map(j => `
-                <div class="mini">
-                  <strong>${esc(j.title)}</strong>
-                  <span style="font-size:12.5px;color:var(--muted)">${esc(j.org)} • ${dueLabel(j.due)}</span>
-                  <div class="mini-actions">
-                    ${next ? `<button class="mini-btn" type="button" data-move="${j.id}" data-to="${next.key}">→ ${esc(next.label)}</button>` : ""}
-                    <button class="mini-btn" type="button" data-open="${j.id}">বিস্তারিত</button>
-                  </div>
-                </div>`).join("") : `<div style="font-size:13px;color:var(--muted);padding:8px">খালি</div>`}
-            </div>`;
+          return `<div class="col"><div class="col-head">${esc(s.label)} <b>${bn(items.length)}</b></div>${items.length ? items.map(j => `<div class="mini"><strong>${esc(j.title)}</strong><span style="font-size:12.5px;color:var(--muted)">${esc(j.org)} • ${dueLabel(j.due)}</span><div class="mini-actions">${next ? `<button class="mini-btn" type="button" data-move="${j.id}" data-to="${next.key}">→ ${esc(next.label)}</button>` : ""}<button class="mini-btn" type="button" data-open="${j.id}">বিস্তারিত</button></div></div>`).join("") : `<div style="font-size:13px;color:var(--muted);padding:8px">খালি</div>`}</div>`;
         }).join("")}</div>`;
-        const eb = document.getElementById("exportBtn");
-        if (eb) eb.onclick = exportData;
+        const eb = document.getElementById("exportBtn"); if (eb) eb.onclick = exportData;
         return;
       }
-
       const list = filteredJobs();
       countEl.textContent = `${bn(list.length)}টি চাকরি`;
-
-      if (!list.length) {
-        main.innerHTML = `<div class="grid"><div class="empty"><p>এই ফিল্টারে কোনো চাকরি মেলেনি।</p><button class="btn ghost" type="button" id="resetBtn">সব ফিল্টার রিসেট</button></div></div>`;
-        document.getElementById("resetBtn").onclick = resetAll;
-        return;
-      }
-
+      if (!list.length) { main.innerHTML = `<div class="grid"><div class="empty"><p>এই ফিল্টারে কোনো চাকরি মেলেনি।</p><button class="btn ghost" type="button" id="resetBtn">সব ফিল্টার রিসেট</button></div></div>`; document.getElementById("resetBtn").onclick = resetAll; return; }
       if (state.view === "timeline") {
         const soon = list.filter(j => j.due && daysLeft(j.due) <= 12);
         const later = list.filter(j => !j.due || daysLeft(j.due) > 12);
-        const groupHTML = (title, items) => items.length ? `
-          <div class="t-group">
-            <div class="t-head">${title} <span class="mono">${bn(items.length)}</span></div>
-            ${items.map(j => {
-              const c = countdown(daysLeft(j.due));
-              const match = computeMatch(j);
-              return `
-                <div class="t-row" data-id="${j.id}">
-                  <span class="badge ${c.cls}">${c.text}</span>
-                  <div>
-                    <strong>${esc(j.title)}</strong>
-                    <div style="font-size:13px;color:var(--muted)">${esc(j.org)} • ${esc(j.district)} • ${j.salaryMax > 0 ? `৳${bn(j.salary)} ${esc(j.unit)}` : "বেতন উল্লেখ নেই"}</div>
-                  </div>
-                  <span class="match-pill mono ${match < 75 ? 'mid' : ''}">${bn(match)}% ম্যাচ</span>
-                </div>`;
-            }).join("")}
-          </div>` : "";
-        main.innerHTML = `<div class="timeline">${groupHTML("দ্রুত শেষ হচ্ছে (১২ দিনের মধ্যে)", soon)}${groupHTML("পরবর্তী সময়সীমা", later)}</div>`;
+        const groupHTML = (title, items) => items.length ? `<div class="t-group"><div class="t-head">${title} <span class="mono">${bn(items.length)}</span></div>${items.map(j => { const c = countdown(daysLeft(j.due)); const match = computeMatch(j); return `<div class="t-row" data-id="${j.id}"><span class="badge ${c.cls}">${c.text}</span><div><strong>${esc(j.title)}</strong><div style="font-size:13px;color:var(--muted)">${esc(j.org)} • ${esc(j.division)} • ${esc(j.district)} • ${j.salaryMax > 0 ? `৳${bn(j.salary)} ${esc(j.unit)}` : "আলোচনা সাপেক্ষে"}</div></div><span class="match-pill mono ${match < 75 ? 'mid' : ''}">${bn(match)}% ম্যাচ</span></div>`; }).join("")}</div>` : "";
+        main.innerHTML = `<div class="timeline">${groupHTML("দ্রুত শেষ হচ্ছে (১২ দিনের মধ্যে)", soon)}${groupHTML("পরবর্তী সময়সীমা", later)}</div>`;
         return;
       }
-
       main.innerHTML = `<div class="grid">${list.map(cardHTML).join("")}</div>`;
     }
-
     function render() { renderStats(); renderDock(); renderMain(); updateCompareTray(); }
-
     function exportData() {
-      const payload = JSON.stringify({ track, notes, userSkills, exportedAt: new Date().toISOString() }, null, 2);
-      const blob = new Blob([payload], { type: "application/json" });
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob);
-      a.download = "chakridak-career-backup.json";
-      a.click();
-      toast("ব্যাকআপ ফাইল ডাউনলোড হয়েছে");
+      const blob = new Blob([JSON.stringify({ track, notes, userSkills, exportedAt: new Date().toISOString() }, null, 2)], { type: "application/json" });
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "chakridak-career-backup.json"; a.click(); toast("ব্যাকআপ ফাইল ডাউনলোড হয়েছে");
     }
-
     function resetAll() {
-      Object.assign(state, { view: "grid", type: "সব", cat: "সব ক্যাটাগরি", district: "সব জেলা", sort: "match", q: "", minSal: 0 });
-      document.getElementById("q").value = "";
-      render();
+      Object.assign(state, { view: "grid", type: "সব", cat: "সব ক্যাটাগরি", div: "সব বিভাগ", district: "সব জেলা", sort: "due", q: "", minSal: 0 });
+      document.getElementById("q").value = ""; render();
     }
-
     const coverDlg = document.getElementById("coverDlg");
     function openCoverLetter(j) {
-      const bnDraft = `বিষয়: ${j.title} পদে চাকরির জন্য আবেদন।
-
-মহোদয়,
-${j.org}-এ প্রকাশিত «${j.title}» পদের বিজ্ঞপ্তি দেখে আমি অত্যন্ত আগ্রহী। আমার দক্ষতা ও অভিজ্ঞতা (${userSkills.join(", ")}) এই পদের চাহিদার সাথে সামঞ্জস্যপূর্ণ।
-
-আমি বিশ্বাস করি, আমার কাজের প্রতি নিষ্ঠা ও দ্রুত শেখার মানসিকতা দিয়ে আপনার প্রতিষ্ঠানে কার্যকর ভূমিকা রাখতে পারবো। বিস্তারিত আলোচনার জন্য সাক্ষাৎকারের সুযোগ পেলে কৃতজ্ঞ থাকবো।
-
-বিনীত নিবেদক,
-[আপনার নাম]
-ফোন: [আপনার মোবাইল নম্বর]`;
-      const enDraft = `Subject: Application for ${j.title} at ${j.org}
-
-Dear Hiring Manager,
-I am excited to apply for the ${j.title} position at ${j.org}. With my skills in ${userSkills.join(", ")}, I am confident in my ability to contribute effectively to your team.
-
-I would welcome the opportunity to discuss how my background aligns with your goals. Thank you for your time and consideration.
-
-Sincerely,
-[Your Name]
-Phone: [Your Phone Number]`;
-
-      document.getElementById("coverBody").innerHTML = `
-        <div style="display:flex;justify-content:space-between;align-items:center">
-          <h2>✦ এআই কভার লেটার জেনারেটর</h2>
-          <button class="btn ghost" type="button" id="closeCover">বন্ধ</button>
-        </div>
-        <p>${esc(j.title)} — ${esc(j.org)} এর জন্য তাৎক্ষণিক খসড়া।</p>
-        <div class="seg" role="group" aria-label="ভাষা">
-          <button type="button" id="clBn" aria-pressed="true">বাংলা</button>
-          <button type="button" id="clEn" aria-pressed="false">English</button>
-        </div>
-        <textarea class="cover-area" id="coverText">${esc(bnDraft)}</textarea>
-        <div class="actions">
-          <button class="btn primary" type="button" id="copyCover">কপি করুন</button>
-        </div>`;
-
+      const bnDraft = `বিষয়: ${j.title} পদে চাকরির জন্য আবেদন।\n\nমহোদয়,\n${j.org}-এ প্রকাশিত «${j.title}» পদের বিজ্ঞপ্তি দেখে আমি অত্যন্ত আগ্রহী। আমার দক্ষতা ও অভিজ্ঞতা (${userSkills.join(", ") || "প্রাসঙ্গিক দক্ষতা"}) এই পদের চাহিদার সাথে সামঞ্জস্যপূর্ণ।\n\nবিনীত নিবেদক,\n[আপনার নাম]\nফোন: [আপনার মোবাইল নম্বর]`;
+      const enDraft = `Subject: Application for ${j.title} at ${j.org}\n\nDear Hiring Manager,\nI am interested in applying for the ${j.title} position at ${j.org}. With my skills in ${userSkills.join(", ") || "relevant areas"}, I am confident I can contribute effectively.\n\nSincerely,\n[Your Name]\nPhone: [Your Phone Number]`;
+      document.getElementById("coverBody").innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center"><h2>কভার লেটার খসড়া</h2><button class="btn ghost" type="button" id="closeCover">বন্ধ</button></div><p>${esc(j.title)} — ${esc(j.org)}</p><div class="seg"><button type="button" id="clBn" aria-pressed="true">বাংলা</button><button type="button" id="clEn" aria-pressed="false">English</button></div><textarea class="cover-area" id="coverText">${esc(bnDraft)}</textarea><div class="actions"><button class="btn primary" type="button" id="copyCover">কপি করুন</button></div>`;
       const txt = document.getElementById("coverText");
-      document.getElementById("clBn").onclick = e => {
-        txt.value = bnDraft;
-        e.target.setAttribute("aria-pressed", "true");
-        document.getElementById("clEn").setAttribute("aria-pressed", "false");
-      };
-      document.getElementById("clEn").onclick = e => {
-        txt.value = enDraft;
-        e.target.setAttribute("aria-pressed", "true");
-        document.getElementById("clBn").setAttribute("aria-pressed", "false");
-      };
-      document.getElementById("copyCover").onclick = () => {
-        navigator.clipboard?.writeText(txt.value);
-        toast("কভার লেটার কপি হয়েছে");
-      };
-      document.getElementById("closeCover").onclick = () => coverDlg.close();
-      coverDlg.showModal();
+      document.getElementById("clBn").onclick = e => { txt.value = bnDraft; e.target.setAttribute("aria-pressed", "true"); document.getElementById("clEn").setAttribute("aria-pressed", "false"); };
+      document.getElementById("clEn").onclick = e => { txt.value = enDraft; e.target.setAttribute("aria-pressed", "true"); document.getElementById("clBn").setAttribute("aria-pressed", "false"); };
+      document.getElementById("copyCover").onclick = () => { navigator.clipboard?.writeText(txt.value); toast("কভার লেটার কপি হয়েছে"); };
+      document.getElementById("closeCover").onclick = () => coverDlg.close(); coverDlg.showModal();
     }
-
     const dlg = document.getElementById("dlg");
     function openJob(id) {
-      const j = JOBS.find(x => x.id === Number(id));
-      if (!j) return;
-      const c = countdown(daysLeft(j.due));
-      const cur = stageOf(j.id);
-      const match = computeMatch(j);
-      const skillGapHTML = j.tags.map(t => userSkills.includes(t)
-        ? `<span class="sc-ok">✓ ${esc(t)}</span>`
-        : `<span class="sc-miss">+ ${esc(t)} (শেখার সুযোগ)</span>`).join("");
-
-      document.getElementById("sheetBody").innerHTML = `
-        <div style="display:flex;align-items:center;gap:12px">
-          <div class="avatar" style="background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border:0">${esc(j.logo)}</div>
-          <div style="flex:1">
-            <h2>${esc(j.title)}</h2>
-            <p>${esc(j.org)}</p>
-          </div>
-          <span class="match-pill mono ${match < 75 ? 'mid' : ''}">${bn(match)}% ম্যাচ</span>
-        </div>
-        <div class="kv">
-          <div>বেতন<b>${j.salaryMax > 0 ? `৳${bn(j.salary)} ${esc(j.unit)}` : "উল্লেখ নেই"}</b></div>
-          <div>কর্মস্থল<b>${esc(j.district)}</b></div>
-          <div>ধরন ও ক্যাটাগরি<b>${esc(j.type)} • ${esc(j.cat)}</b></div>
-          <div>শেষ তারিখ<b>${dueLabel(j.due)} <span class="badge ${c.cls}">${c.text}</span></b></div>
-        </div>
-        <div>
-          <div style="font-size:12.5px;color:var(--muted);margin-bottom:6px">আপনার স্কিল ম্যাচ বিশ্লেষণ</div>
-          <div class="skill-check">${skillGapHTML}</div>
-        </div>
-        <p>${esc(j.desc)}</p>
-        <ul class="req">${j.req.map(r => `<li>${esc(r)}</li>`).join("")}</ul>
-        <div class="rem-box">
-          <div style="font-size:12.5px;color:var(--muted)">স্মার্ট টুলস ও রিমাইন্ডার</div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap">
-            <button class="btn violet" type="button" id="genCoverBtn">✦ কভার লেটার তৈরি করুন</button>
-            ${j.due ? `<a class="btn ghost" href="${calLink(j, 7)}" target="_blank" rel="noopener">৭ দিন আগে</a>
-            <a class="btn ghost" href="${calLink(j, 1)}" target="_blank" rel="noopener">১ দিন আগে</a>` : ""}
-            <button class="btn ghost" type="button" id="copyBtn">কপি</button>
-          </div>
-        </div>
-        <div class="actions">
-          <button class="btn ghost" type="button" id="closeDlg">বন্ধ</button>
-          <button class="btn primary" type="button" id="applyBtn">আবেদন করুন</button>
-        </div>`;
+      const j = JOBS.find(x => x.id === Number(id)); if (!j) return;
+      const c = countdown(daysLeft(j.due)); const match = computeMatch(j);
+      const skillGapHTML = j.tags.map(t => userSkills.includes(t) ? `<span class="sc-ok">✓ ${esc(t)}</span>` : `<span class="sc-miss">+ ${esc(t)}</span>`).join("");
+      document.getElementById("sheetBody").innerHTML = `<div style="display:flex;align-items:center;gap:12px"><div class="avatar" style="background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border:0">${esc(j.logo)}</div><div style="flex:1"><h2>${esc(j.title)}</h2><p>${esc(j.org)}</p></div><span class="match-pill mono ${match < 75 ? 'mid' : ''}">${bn(match)}% ম্যাচ</span></div><div class="kv"><div>বেতন<b>${j.salaryMax > 0 ? `৳${bn(j.salary)} ${esc(j.unit)}` : "আলোচনা সাপেক্ষে"}</b></div><div>অবস্থান<b>${esc(j.division)} • ${esc(j.district)}</b></div><div>ধরন ও ক্যাটাগরি<b>${esc(j.type)} • ${esc(j.cat)}</b></div><div>শেষ তারিখ<b>${dueLabel(j.due)} <span class="badge ${c.cls}">${c.text}</span></b></div></div>${skillGapHTML ? `<div><div style="font-size:12.5px;color:var(--muted);margin-bottom:6px">স্কিল ম্যাচ</div><div class="skill-check">${skillGapHTML}</div></div>` : ""}<p>${esc(j.desc || "বিস্তারিত তথ্য ও যোগ্যতা জানতে মূল বিজ্ঞপ্তি দেখুন।")}</p><ul class="req">${j.req.map(r => `<li>${esc(r)}</li>`).join("")}</ul><div class="rem-box"><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn violet" type="button" id="genCoverBtn">✦ কভার লেটার</button>${j.due ? `<a class="btn ghost" href="${calLink(j, 7)}" target="_blank" rel="noopener">৭ দিন আগে</a><a class="btn ghost" href="${calLink(j, 1)}" target="_blank" rel="noopener">১ দিন আগে</a>` : ""}<button class="btn ghost" type="button" id="copyBtn">কপি</button></div></div><div class="actions"><button class="btn ghost" type="button" id="closeDlg">বন্ধ</button><button class="btn primary" type="button" id="applyBtn">আবেদন করুন</button></div>`;
       document.getElementById("genCoverBtn").onclick = () => openCoverLetter(j);
       document.getElementById("closeDlg").onclick = () => dlg.close();
-      document.getElementById("copyBtn").onclick = () => {
-        navigator.clipboard?.writeText(`${j.title} — ${j.org} (শেষ: ${dueLabel(j.due)})`);
-        toast("বিজ্ঞপ্তির তথ্য কপি হয়েছে");
-      };
-      document.getElementById("applyBtn").onclick = () => {
-        const link = j.url || j.link || "";
-        if (/^https?:\/\//i.test(link)) window.open(link, "_blank", "noopener");
-        else toast("এই চাকরির আবেদনের লিংক যোগ করা নেই");
-      };
-      document.querySelectorAll("[data-stage]").forEach(btn => {
-        btn.onclick = () => {
-          const val = btn.dataset.stage;
-          if (val) track[j.id] = val; else delete track[j.id];
-          persistTrack(); render(); openJob(j.id);
-        };
-      });
+      document.getElementById("copyBtn").onclick = () => { navigator.clipboard?.writeText(`${j.title} — ${j.org} (শেষ: ${dueLabel(j.due)})`); toast("বিজ্ঞপ্তির তথ্য কপি হয়েছে"); };
+      document.getElementById("applyBtn").onclick = () => { if (/^https?:\/\//i.test(j.url || "")) window.open(j.url, "_blank", "noopener"); else toast("আবেদনের লিংক পাওয়া যায়নি"); };
       if (!dlg.open) dlg.showModal();
     }
-
-    // Skill Profile Modal
     const profileDlg = document.getElementById("profileDlg");
     function openProfile() {
-      document.getElementById("profileBody").innerHTML = `
-        <div style="display:flex;justify-content:space-between;align-items:center">
-          <h2>আপনার স্কিল প্রোফাইল</h2>
-          <button class="btn ghost" type="button" id="closeProfile">বন্ধ</button>
-        </div>
-        <p>নিজের দক্ষতা ও যোগ্যতাগুলো নির্বাচন করুন — সব চাকরির ম্যাচ স্কোর ও কভার লেটার সাথে সাথে আপডেট হবে।</p>
-        <div class="profile-grid">
-          ${ALL_SKILLS.map(s => `<button class="p-chip" type="button" data-skill="${esc(s)}" aria-pressed="${userSkills.includes(s)}">${esc(s)}</button>`).join("")}
-        </div>
-        <div class="actions">
-          <button class="btn primary" type="button" id="saveProfile">সেভ করুন</button>
-        </div>`;
-      document.querySelectorAll("[data-skill]").forEach(btn => {
-        btn.onclick = () => {
-          const sk = btn.dataset.skill;
-          if (userSkills.includes(sk)) userSkills = userSkills.filter(x => x !== sk);
-          else userSkills.push(sk);
-          btn.setAttribute("aria-pressed", String(userSkills.includes(sk)));
-        };
-      });
+      document.getElementById("profileBody").innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center"><h2>আপনার স্কিল প্রোফাইল</h2><button class="btn ghost" type="button" id="closeProfile">বন্ধ</button></div><p>দক্ষতা নির্বাচন করুন — চাকরির ম্যাচ স্কোর আপডেট হবে।</p><div class="profile-grid">${ALL_SKILLS.map(s => `<button class="p-chip" type="button" data-skill="${esc(s)}" aria-pressed="${userSkills.includes(s)}">${esc(s)}</button>`).join("")}</div><div class="actions"><button class="btn primary" type="button" id="saveProfile">সেভ করুন</button></div>`;
+      document.querySelectorAll("[data-skill]").forEach(btn => { btn.onclick = () => { const sk = btn.dataset.skill; userSkills = userSkills.includes(sk) ? userSkills.filter(x => x !== sk) : [...userSkills, sk]; btn.setAttribute("aria-pressed", String(userSkills.includes(sk))); }; });
       document.getElementById("closeProfile").onclick = () => profileDlg.close();
-      document.getElementById("saveProfile").onclick = () => {
-        persistSkills(); profileDlg.close(); render(); toast("প্রোফাইল ও ম্যাচ স্কোর আপডেট হয়েছে");
-      };
+      document.getElementById("saveProfile").onclick = () => { persistSkills(); profileDlg.close(); render(); toast("প্রোফাইল আপডেট হয়েছে"); };
       profileDlg.showModal();
     }
-
-    // Notifications Modal
     const notifDlg = document.getElementById("notifDlg");
     function openNotifs() {
-      const soon = JOBS.filter(j => daysLeft(j.due) <= 12).sort((a, b) => a.due.localeCompare(b.due));
-      document.getElementById("notifBody").innerHTML = `
-        <div style="display:flex;justify-content:space-between;align-items:center">
-          <h2>জরুরি নোটিফিকেশন</h2>
-          <button class="btn ghost" type="button" id="closeNotif">বন্ধ</button>
-        </div>
-        <ul class="req">
-          ${soon.map(j => `<li style="cursor:pointer" data-nopen="${j.id}"><strong>${esc(j.title)}</strong> — ${esc(j.org)}<br><span style="font-size:12.5px;color:var(--brand)">শেষ হতে বাকি: ${bn(daysLeft(j.due))} দিন</span></li>`).join("")}
-        </ul>`;
+      const soon = JOBS.filter(j => { const d = daysLeft(j.due); return d !== null && d >= 0 && d <= 12; }).sort((a, b) => a.due.localeCompare(b.due));
+      document.getElementById("notifBody").innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center"><h2>জরুরি নোটিফিকেশন</h2><button class="btn ghost" type="button" id="closeNotif">বন্ধ</button></div><ul class="req">${soon.length ? soon.map(j => `<li style="cursor:pointer" data-nopen="${j.id}"><strong>${esc(j.title)}</strong> — ${esc(j.org)}<br><span style="font-size:12.5px;color:var(--brand)">শেষ হতে বাকি: ${bn(daysLeft(j.due))} দিন</span></li>`).join("") : `<li>সামনে ১২ দিনের মধ্যে শেষ হওয়ার মতো কোনো বিজ্ঞপ্তি নেই।</li>`}</ul>`;
       document.getElementById("closeNotif").onclick = () => notifDlg.close();
-      document.querySelectorAll("[data-nopen]").forEach(el => {
-        el.onclick = () => { notifDlg.close(); openJob(el.dataset.nopen); };
-      });
+      document.querySelectorAll("[data-nopen]").forEach(el => { el.onclick = () => { notifDlg.close(); openJob(el.dataset.nopen); }; });
       notifDlg.showModal();
     }
-
-    // Compare Modal
     const cmpDlg = document.getElementById("cmpDlg");
     document.getElementById("openCmpBtn").onclick = () => {
       const items = JOBS.filter(j => compareIds.includes(j.id));
-      document.getElementById("cmpBody").innerHTML = `
-        <div style="display:flex;justify-content:space-between;align-items:center">
-          <h2>পাশাপাশি তুলনা</h2>
-          <button class="btn ghost" type="button" id="closeCmp">বন্ধ</button>
-        </div>
-        <div style="overflow-x:auto">
-          <table class="cmp-table">
-            <tr><th>পদবি</th>${items.map(j => `<td><strong>${esc(j.title)}</strong></td>`).join("")}</tr>
-            <tr><th>প্রতিষ্ঠান</th>${items.map(j => `<td>${esc(j.org)}</td>`).join("")}</tr>
-            <tr><th>ধরন</th>${items.map(j => `<td>${esc(j.type)}</td>`).join("")}</tr>
-            <tr><th>বেতন</th>${items.map(j => `<td><strong>৳${bn(j.salary)} ${esc(j.unit)}</strong></td>`).join("")}</tr>
-            <tr><th>কর্মস্থল</th>${items.map(j => `<td>${esc(j.district)}</td>`).join("")}</tr>
-            <tr><th>ম্যাচ</th>${items.map(j => `<td><span class="match-pill mono">${bn(computeMatch(j))}%</span></td>`).join("")}</tr>
-            <tr><th>শেষ তারিখ</th>${items.map(j => `<td>${dueLabel(j.due)}</td>`).join("")}</tr>
-          </table>
-        </div>`;
-      document.getElementById("closeCmp").onclick = () => cmpDlg.close();
-      cmpDlg.showModal();
+      document.getElementById("cmpBody").innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center"><h2>পাশাপাশি তুলনা</h2><button class="btn ghost" type="button" id="closeCmp">বন্ধ</button></div><div style="overflow-x:auto"><table class="cmp-table"><tr><th>পদবি</th>${items.map(j => `<td><strong>${esc(j.title)}</strong></td>`).join("")}</tr><tr><th>প্রতিষ্ঠান</th>${items.map(j => `<td>${esc(j.org)}</td>`).join("")}</tr><tr><th>বিভাগ / জেলা</th>${items.map(j => `<td>${esc(j.division)} • ${esc(j.district)}</td>`).join("")}</tr><tr><th>বেতন</th>${items.map(j => `<td><strong>${j.salaryMax > 0 ? `৳${bn(j.salary)} ${esc(j.unit)}` : "আলোচনা সাপেক্ষে"}</strong></td>`).join("")}</tr><tr><th>শেষ তারিখ</th>${items.map(j => `<td>${dueLabel(j.due)}</td>`).join("")}</tr></table></div>`;
+      document.getElementById("closeCmp").onclick = () => cmpDlg.close(); cmpDlg.showModal();
     };
     document.getElementById("clearCmpBtn").onclick = () => { compareIds = []; render(); };
-
-    // Command Palette
     const cmdDlg = document.getElementById("cmdDlg");
     function renderCmd(filter = "") {
       const f = filter.trim().toLowerCase();
       const actions = [
         { label: "আমার স্কিল প্রোফাইল এডিট করুন", meta: "প্রোফাইল", run: () => { cmdDlg.close(); openProfile(); } },
-        { label: "সব ডেটা ব্যাকআপ নিন (JSON)", meta: "এক্সপোর্ট", run: () => { cmdDlg.close(); exportData(); } },
-        { label: "সব ফিল্টার রিসেট করুন", meta: "অ্যাকশন", run: () => { resetAll(); cmdDlg.close(); } },
-        { label: "স্যালারি অ্যানালিটিক্স দেখুন", meta: "ভিউ", run: () => { state.view = "insights"; render(); cmdDlg.close(); } },
-        { label: "টাইমলাইন ভিউ চালু করুন", meta: "ভিউ", run: () => { state.view = "timeline"; render(); cmdDlg.close(); } },
         { label: "আমার ট্র্যাকার খুলুন", meta: "ভিউ", run: () => { state.view = "tracker"; render(); cmdDlg.close(); } },
+        { label: "অ্যানালিটিক্স দেখুন", meta: "ভিউ", run: () => { state.view = "insights"; render(); cmdDlg.close(); } },
         { label: "থিম বদলান (লাইট/ডার্ক)", meta: "থিম", run: () => { toggleTheme(); cmdDlg.close(); } },
-        ...JOBS.map(j => ({ label: `${j.title} — ${j.org}`, meta: j.district, run: () => { cmdDlg.close(); openJob(j.id); } }))
+        ...JOBS.slice(0, 60).map(j => ({ label: `${j.title} — ${j.org}`, meta: j.district, run: () => { cmdDlg.close(); openJob(j.id); } }))
       ];
       const matches = actions.filter(a => !f || a.label.toLowerCase().includes(f) || a.meta.toLowerCase().includes(f));
       const listEl = document.getElementById("cmdList");
       listEl.innerHTML = matches.map((m, i) => `<button class="cmd-item" type="button" data-cmd="${i}"><span>${esc(m.label)}</span><span class="kbd">${esc(m.meta)}</span></button>`).join("");
-      listEl.querySelectorAll("[data-cmd]").forEach(btn => {
-        btn.onclick = () => matches[Number(btn.dataset.cmd)].run();
-      });
+      listEl.querySelectorAll("[data-cmd]").forEach(btn => { btn.onclick = () => matches[Number(btn.dataset.cmd)].run(); });
     }
-    function openCmd() {
-      document.getElementById("cmdInput").value = "";
-      renderCmd(); cmdDlg.showModal(); document.getElementById("cmdInput").focus();
-    }
-
-    function toggleTheme() {
-      const root = document.documentElement;
-      const isDark = root.dataset.theme === "dark" || (!root.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
-      root.dataset.theme = isDark ? "light" : "dark";
-    }
-
+    function openCmd() { document.getElementById("cmdInput").value = ""; renderCmd(); cmdDlg.showModal(); document.getElementById("cmdInput").focus(); }
+    function toggleTheme() { const root = document.documentElement; const isDark = root.dataset.theme === "dark" || (!root.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches); root.dataset.theme = isDark ? "light" : "dark"; }
     function toast(msg) {
       let t = document.getElementById("toast");
-      if (!t) {
-        t = document.createElement("div");
-        t.id = "toast"; t.setAttribute("role", "status");
-        t.style.cssText = "position:fixed;left:50%;bottom:74px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:14px;z-index:60;pointer-events:none;transition:opacity .25s ease";
-        document.body.appendChild(t);
-      }
-      t.textContent = msg; t.style.opacity = "1";
-      clearTimeout(t._t); t._t = setTimeout(() => { t.style.opacity = "0"; }, 2200);
+      if (!t) { t = document.createElement("div"); t.id = "toast"; t.setAttribute("role", "status"); t.style.cssText = "position:fixed;left:50%;bottom:74px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:14px;z-index:60;pointer-events:none;transition:opacity .25s ease"; document.body.appendChild(t); }
+      t.textContent = msg; t.style.opacity = "1"; clearTimeout(t._t); t._t = setTimeout(() => { t.style.opacity = "0"; }, 2200);
     }
-
-    document.addEventListener("pointermove", e => {
-      const card = e.target.closest && e.target.closest(".card");
-      if (!card) return;
-      const r = card.getBoundingClientRect();
-      card.style.setProperty("--mx", `${e.clientX - r.left}px`);
-      card.style.setProperty("--my", `${e.clientY - r.top}px`);
-    });
-
     document.addEventListener("click", e => {
-      const vBtn = e.target.closest("[data-view]");
-      if (vBtn) { if (vBtn.dataset.view === "tracker") { return document.getElementById("homeTracker").scrollIntoView({ behavior: "smooth" }); } state.view = vBtn.dataset.view; return render(); }
-
-      const tBtn = e.target.closest("[data-type]");
-      if (tBtn) { state.type = tBtn.dataset.type; state.minSal = 0; return render(); }
-
+      const vBtn = e.target.closest("[data-view]"); if (vBtn) { state.view = vBtn.dataset.view; return render(); }
+      const tBtn = e.target.closest("[data-type]"); if (tBtn) { state.type = tBtn.dataset.type; state.minSal = 0; return render(); }
       const intent = e.target.closest("[data-intent]");
       if (intent) {
-        const k = intent.dataset.intent;
-        state.q = ""; document.getElementById("q").value = ""; state.minSal = 0; state.type = "সব"; state.cat = "সব ক্যাটাগরি";
-        if (k === "gov") state.type = "সরকারি";
-        if (k === "remote") { state.q = "রিমোট"; document.getElementById("q").value = "রিমোট"; }
-        if (k === "high") state.minSal = 50;
-        if (k === "intern") state.type = "ইন্টার্নশিপ";
-        state.view = "grid"; render();
-        return document.querySelector(".dock").scrollIntoView({ behavior: "smooth" });
+        const k = intent.dataset.intent; state.q = ""; document.getElementById("q").value = ""; state.minSal = 0; state.type = "সব"; state.cat = "সব ক্যাটাগরি";
+        if (k === "gov") state.type = "সরকারি"; if (k === "remote") { state.q = "রিমোট"; document.getElementById("q").value = "রিমোট"; } if (k === "high") state.minSal = 50; if (k === "intern") state.type = "ইন্টার্নশিপ";
+        state.view = "grid"; render(); return document.querySelector(".dock").scrollIntoView({ behavior: "smooth" });
       }
-
-      const cmpBtn = e.target.closest("[data-cmp]");
-      if (cmpBtn) {
-        e.stopPropagation();
-        const id = Number(cmpBtn.dataset.cmp);
-        if (compareIds.includes(id)) compareIds = compareIds.filter(x => x !== id);
-        else if (compareIds.length < 3) compareIds.push(id);
-        else return toast("সর্বোচ্চ ৩টি চাকরি তুলনা করা যাবে");
-        return render();
-      }
-
-      const saveBtn = e.target.closest("[data-save]");
-      if (saveBtn) {
-        e.stopPropagation();
-        const id = Number(saveBtn.dataset.save);
-        if (track[id]) delete track[id]; else track[id] = "saved";
-        persistTrack(); return render();
-      }
-
-      const moveBtn = e.target.closest("[data-move]");
-      if (moveBtn) {
-        e.stopPropagation();
-        track[Number(moveBtn.dataset.move)] = moveBtn.dataset.to;
-        persistTrack(); toast("ধাপ আপডেট হয়েছে"); return render();
-      }
-
-      const openBtn = e.target.closest("[data-open]");
-      if (openBtn) return openJob(openBtn.dataset.open);
-
-      const card = e.target.closest(".card, .t-row");
-      if (card) openJob(card.dataset.id);
+      const cmpBtn = e.target.closest("[data-cmp]"); if (cmpBtn) { e.stopPropagation(); const id = Number(cmpBtn.dataset.cmp); compareIds = compareIds.includes(id) ? compareIds.filter(x => x !== id) : (compareIds.length < 3 ? [...compareIds, id] : compareIds); return render(); }
+      const saveBtn = e.target.closest("[data-save]"); if (saveBtn) { e.stopPropagation(); const id = Number(saveBtn.dataset.save); if (track[id]) delete track[id]; else track[id] = "saved"; persistTrack(); return render(); }
+      const moveBtn = e.target.closest("[data-move]"); if (moveBtn) { e.stopPropagation(); track[Number(moveBtn.dataset.move)] = moveBtn.dataset.to; persistTrack(); toast("ধাপ আপডেট হয়েছে"); return render(); }
+      const openBtn = e.target.closest("[data-open]"); if (openBtn) return openJob(openBtn.dataset.open);
+      const card = e.target.closest(".card, .t-row"); if (card) openJob(card.dataset.id);
     });
-
-    document.addEventListener("keydown", e => {
-      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); openCmd(); }
-      const card = e.target.closest && e.target.closest(".card");
-      if (card && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openJob(card.dataset.id); }
-    });
-
-    document.getElementById("cmdBtn").onclick = openCmd;
-    document.getElementById("closeCmd").onclick = () => cmdDlg.close();
+    document.addEventListener("keydown", e => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); openCmd(); } });
+    document.getElementById("cmdBtn").onclick = openCmd; document.getElementById("closeCmd").onclick = () => cmdDlg.close();
     document.getElementById("cmdInput").addEventListener("input", e => renderCmd(e.target.value));
-    document.getElementById("profileBtn").onclick = openProfile;
-    document.getElementById("editSkillQuick").onclick = openProfile;
-    document.getElementById("notifBtn").onclick = openNotifs;
-    document.getElementById("themeBtn").onclick = toggleTheme;
-    document.getElementById("searchForm").addEventListener("submit", e => {
-      e.preventDefault(); document.querySelector(".dock").scrollIntoView({ behavior: "smooth" });
-    });
+    document.getElementById("profileBtn").onclick = openProfile; document.getElementById("editSkillQuick").onclick = openProfile;
+    document.getElementById("notifBtn").onclick = openNotifs; document.getElementById("themeBtn").onclick = toggleTheme;
+    document.getElementById("searchForm").addEventListener("submit", e => { e.preventDefault(); document.querySelector(".dock").scrollIntoView({ behavior: "smooth" }); });
     document.getElementById("q").addEventListener("input", e => { state.q = e.target.value; renderMain(); });
     document.getElementById("catSelect").addEventListener("change", e => { state.cat = e.target.value; renderMain(); });
+    document.getElementById("divSelect").addEventListener("change", e => { state.div = e.target.value; renderMain(); });
     document.getElementById("districtSelect").addEventListener("change", e => { state.district = e.target.value; renderMain(); });
     document.getElementById("sortSelect").addEventListener("change", e => { state.sort = e.target.value; renderMain(); });
-
-    renderTicker();
-    render();
-    const syncSaved = () => { try { track = JSON.parse(localStorage.getItem("job-track") || "{}"); notes = JSON.parse(localStorage.getItem("job-notes") || "{}"); } catch {} render(); };
-    addEventListener("storage", syncSaved); addEventListener("pageshow", syncSaved);
-    const isOutside = e => {
-      if (!e.target.matches("dialog")) return false;
-      const r = e.target.getBoundingClientRect();
-      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
-    };
-    let downOutside = false;
-    document.addEventListener("pointerdown", e => { downOutside = isOutside(e); }, true);
-    document.addEventListener("click", e => { if (downOutside && isOutside(e)) e.target.close(); });
+    renderTicker(); render();
   </script>
 </body>
 </html>
