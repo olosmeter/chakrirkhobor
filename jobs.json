@@ -1,8 +1,19 @@
 {
- "updated": "2027-01-01T00:36:56+06:00",
- "count": 4055,
+ "updated": "2027-01-01T00:50:17.791531+06:00",
+ "count": 4056,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "5fc74dbc3747",
+   "title": "অভিজ্ঞতা ছাড়াই নিয়োগ দেবে সজীব গ্রুপ, কর্মস্থল ঢাকা",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hZDdheV9FaHltdTVpMVJBOFVXUXcwR0dQeElockszSm9ZSUVCR0NiSjhZM29KeHMwREhDaUZheFprU0JoNzRteWZBc3FINVUyN1ZyZm9RRERCNU1MblE?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "title_bn": "সজীব গ্রুপে অভিজ্ঞতা ছাড়া চাকরির নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2027-01-01T00:49:38+06:00"
+  },
   {
    "id": "1a4c2a67725e",
    "title": "৮৭৯ পদে বাংলাদেশ পানি উন্নয়ন বোর্ড নিয়োগ বিজ্ঞপ্তি ২০২৭ – BWDB Job Circular 2027",
@@ -44607,6 +44618,50 @@
    "category": "আইটি",
    "deadline": "",
    "first_seen": "2026-12-02T01:53:23+06:00"
+  },
+  {
+   "id": "0013405d279d",
+   "title": "প্রজ্ঞাপন/বিজ্ঞপ্তি",
+   "title_bn": "প্রজ্ঞাপন/বিজ্ঞপ্তি",
+   "url": "https://dpe.gov.bd/pages/notification-circulars",
+   "source": "জনপ্রশাসন মন্ত্রণালয়",
+   "type": "govt",
+   "category": "",
+   "deadline": "",
+   "first_seen": "2027-01-01T00:49:45.670298+06:00"
+  },
+  {
+   "id": "1273f4543747",
+   "title": "Circulars/Circular Letters",
+   "title_bn": "Circulars/Circular Letters",
+   "url": "https://www.bb.org.bd/en/index.php/mediaroom/circular",
+   "source": "বাংলাদেশ ব্যাংক",
+   "type": "govt",
+   "category": "",
+   "deadline": "",
+   "first_seen": "2027-01-01T00:49:59.152427+06:00"
+  },
+  {
+   "id": "2f66ad804218",
+   "title": "Guidelines, Circulars and Reports",
+   "title_bn": "Guidelines, Circulars and Reports",
+   "url": "https://www.bb.org.bd/en/index.php/Financialstability/reportscirulars",
+   "source": "বাংলাদেশ ব্যাংক",
+   "type": "govt",
+   "category": "",
+   "deadline": "",
+   "first_seen": "2027-01-01T00:49:59.152427+06:00"
+  },
+  {
+   "id": "0bbe170c87ce",
+   "title": "E-Recruitment",
+   "title_bn": "E-Recruitment",
+   "url": "https://erecruitment.bb.org.bd",
+   "source": "বাংলাদেশ ব্যাংক",
+   "type": "govt",
+   "category": "",
+   "deadline": "",
+   "first_seen": "2027-01-01T00:49:59.152427+06:00"
   }
  ]
 }
