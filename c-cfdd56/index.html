@@ -102,6 +102,7 @@
       backdrop-filter: blur(26px) saturate(1.7); -webkit-backdrop-filter: blur(26px) saturate(1.7);
       box-shadow: var(--shadow-sm);
     }
+    .brand-link { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; min-width: 0; cursor: pointer; }
     .logo {
       width: 34px; height: 34px; border-radius: 10px; flex: none;
       display: grid; place-items: center; font-weight: 800; font-size: 17px; color: #fff;
@@ -233,7 +234,9 @@
     .cmp-btn[aria-pressed="true"] { background: var(--violet-soft); border-color: transparent; color: var(--violet); }
     .card h3 { margin: 0; font-size: 18.5px; line-height: 1.32; }
     .org { font-size: 13.5px; color: var(--muted); margin-top: 2px; }
-    .salary-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+    .salary-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; }
+    .deadline-line { font-size: 14px; color: var(--ink); }
+    .salary-sub { font-size: 12.5px; color: var(--muted); }
     .salary { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
     .salary small { font-family: "Hind Siliguri", sans-serif; font-size: 12.5px; color: var(--muted); font-weight: 500; }
     .sal-meter { width: 70px; height: 6px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
@@ -320,13 +323,12 @@
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
   .pagenav{margin-top:14px}.pagenav .row{padding-bottom:3px}a.chip{display:inline-flex;align-items:center;gap:4px}.intro{margin-top:14px;padding:13px 16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;color:var(--mut);font-size:.95rem;line-height:1.7}.footlinks{margin-top:8px}.footlinks a{margin:0 8px;color:var(--green);font-weight:600}.article{margin-top:14px;padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:20px}.article h1{font-size:1.7rem;margin:0 0 12px}.article h2{font-size:1.1rem;margin:20px 0 6px}.article a{color:var(--green);font-weight:600}</style>
 </head>
-<body>
+<body id="top">
   <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
 
   <header class="nav wrap">
     <div class="nav-shell">
-      <div class="logo" aria-hidden="true">ক</div>
-      <div class="brand-name">ChakriDak.com</div>
+      <a class="brand-link" href="#top" id="homeLink" aria-label="ChakriDak.com হোম"><span class="logo" aria-hidden="true">ক</span><span class="brand-name">ChakriDak.com</span></a>
       <span class="beta-tag">লাইভ ফিড</span>
       <button class="cmd-trigger" id="cmdBtn" type="button" aria-label="দ্রুত খুঁজুন">
         <span>⌕</span>
@@ -369,7 +371,7 @@
       </div>
       <div class="hero-side">
         <div class="bento">
-          <div class="bento-top"><span>সক্রিয় বিজ্ঞপ্তি</span><span class="mono" style="color:var(--brand)">আপডেট: ৩১/১২/২০২৬, রাত ১১:৩৩</span></div>
+          <div class="bento-top"><span>সক্রিয় বিজ্ঞপ্তি</span><span class="mono" style="color:var(--brand)">আপডেট: ৩১/১২/২০২৬, রাত ১১:৪৯</span></div>
           <div class="big-stat num-font" id="sTotal">১০০<small>টি</small></div>
           <div class="split-bars" id="splitBars"></div>
         </div>
@@ -480,7 +482,7 @@
       return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(`আবেদনের শেষ ${bn(daysBefore)} দিন বাকি: ${j.title}`)}&dates=${ymd}T090000/${ymd}T093000&details=${encodeURIComponent(`${j.org}। শেষ তারিখ: ${dueLabel(j.due)}`)}&ctz=Asia/Dhaka`;
     }
     function renderTicker() {
-      const items = JOBS.slice(0, 5).map(j => `<span><strong>${esc(j.title)}</strong> (${esc(j.district)})${j.salaryMax > 0 ? ` — ৳${bn(j.salary)} ${esc(j.unit)}` : ""}</span>`).join("<span>•</span>");
+      const items = JOBS.slice(0, 5).map(j => `<span><strong>${esc(j.title)}</strong> (${esc(j.division)} • ${esc(j.district)}) — শেষ: ${esc(dueLabel(j.due))}</span>`).join("<span>•</span>");
       document.getElementById("tickerTrack").innerHTML = `${items}<span>•</span>${items}`;
     }
     function filteredJobs() {
@@ -541,8 +543,8 @@
           </div>
           <div><h3>${esc(j.title)}</h3><div class="org">${esc(j.org)}</div></div>
           <div class="salary-row">
-            <div class="salary num-font">${j.salaryMax > 0 ? `৳${bn(j.salary)} <small>${esc(j.unit || "মাসিক")}</small>` : "বেতন: আলোচনা সাপেক্ষে"}</div>
-            ${j.salaryMax > 0 ? `<div class="sal-meter"><i style="width:${pct}%"></i></div>` : ""}
+            <div class="deadline-line">শেষ তারিখ: <strong>${dueLabel(j.due)}</strong></div>
+            ${j.salaryMax > 0 ? `<div class="salary-sub num-font">বেতন: ৳${bn(j.salary)} ${esc(j.unit || "মাসিক")}</div>` : ""}
           </div>
           <div class="tags">
             <span class="tag ${typeClass(j.type)}">${esc(j.type)}</span>
@@ -551,7 +553,7 @@
             ${j.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}
           </div>
           <div class="card-foot">
-            ${stage ? `<span class="stage-pill">${esc(stage.label)}</span>` : `<span>${j.due ? `শেষ ${dueLabel(j.due)}` : dueLabel(j.due)}</span>`}
+            ${stage ? `<span class="stage-pill">${esc(stage.label)}</span> <span>${dueLabel(j.due)}</span>` : `<span>${dueLabel(j.due)}</span>`}
             <span class="badge ${c.cls}">${c.text}</span>
           </div>
         </article>`;
@@ -693,7 +695,7 @@
       const card = e.target.closest(".card, .t-row"); if (card) openJob(card.dataset.id);
     });
     document.addEventListener("keydown", e => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); openCmd(); } });
-    document.getElementById("cmdBtn").onclick = openCmd; document.getElementById("closeCmd").onclick = () => cmdDlg.close();
+    const homeLink = document.getElementById("homeLink"); if (homeLink) homeLink.addEventListener("click", e => { e.preventDefault(); resetAll(); window.scrollTo({ top: 0, behavior: "smooth" }); }); document.getElementById("cmdBtn").onclick = openCmd; document.getElementById("closeCmd").onclick = () => cmdDlg.close();
     document.getElementById("cmdInput").addEventListener("input", e => renderCmd(e.target.value));
     document.getElementById("profileBtn").onclick = openProfile; document.getElementById("editSkillQuick").onclick = openProfile;
     document.getElementById("notifBtn").onclick = openNotifs; document.getElementById("themeBtn").onclick = toggleTheme;

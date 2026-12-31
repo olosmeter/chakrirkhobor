@@ -85,6 +85,7 @@
       backdrop-filter: blur(26px) saturate(1.7); -webkit-backdrop-filter: blur(26px) saturate(1.7);
       box-shadow: var(--shadow-sm);
     }
+    .brand-link { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; min-width: 0; cursor: pointer; }
     .logo {
       width: 34px; height: 34px; border-radius: 10px; flex: none;
       display: grid; place-items: center; font-weight: 800; font-size: 17px; color: #fff;
@@ -216,7 +217,9 @@
     .cmp-btn[aria-pressed="true"] { background: var(--violet-soft); border-color: transparent; color: var(--violet); }
     .card h3 { margin: 0; font-size: 18.5px; line-height: 1.32; }
     .org { font-size: 13.5px; color: var(--muted); margin-top: 2px; }
-    .salary-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+    .salary-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; }
+    .deadline-line { font-size: 14px; color: var(--ink); }
+    .salary-sub { font-size: 12.5px; color: var(--muted); }
     .salary { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
     .salary small { font-family: "Hind Siliguri", sans-serif; font-size: 12.5px; color: var(--muted); font-weight: 500; }
     .sal-meter { width: 70px; height: 6px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
