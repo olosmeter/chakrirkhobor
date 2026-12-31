@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T00:50:17.791531+06:00",
- "count": 4056,
+ "updated": "2027-01-01T01:02:17.875603+06:00",
+ "count": 4059,
  "bdjobs_api_purged": true,
  "jobs": [
   {
@@ -44620,17 +44620,6 @@
    "first_seen": "2026-12-02T01:53:23+06:00"
   },
   {
-   "id": "0013405d279d",
-   "title": "প্রজ্ঞাপন/বিজ্ঞপ্তি",
-   "title_bn": "প্রজ্ঞাপন/বিজ্ঞপ্তি",
-   "url": "https://dpe.gov.bd/pages/notification-circulars",
-   "source": "জনপ্রশাসন মন্ত্রণালয়",
-   "type": "govt",
-   "category": "",
-   "deadline": "",
-   "first_seen": "2027-01-01T00:49:45.670298+06:00"
-  },
-  {
    "id": "1273f4543747",
    "title": "Circulars/Circular Letters",
    "title_bn": "Circulars/Circular Letters",
@@ -44662,6 +44651,17 @@
    "category": "",
    "deadline": "",
    "first_seen": "2027-01-01T00:49:59.152427+06:00"
+  },
+  {
+   "id": "0013405d279d",
+   "title": "প্রজ্ঞাপন/বিজ্ঞপ্তি",
+   "title_bn": "প্রজ্ঞাপন/বিজ্ঞপ্তি",
+   "url": "https://dpe.gov.bd/pages/notification-circulars",
+   "source": "জনপ্রশাসন মন্ত্রণালয়",
+   "type": "govt",
+   "category": "",
+   "deadline": "",
+   "first_seen": "2027-01-01T01:01:43.301576+06:00"
   }
  ]
 }

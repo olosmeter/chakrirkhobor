@@ -321,6 +321,16 @@
       .t-row { grid-template-columns: 1fr; gap: 8px; }
     }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
+
+    /* ---- হালকা পারফরম্যান্স (ল্যাগ কমাতে) ---- */
+    * { -webkit-tap-highlight-color: transparent; }
+    .aurora { display: none; }
+    .ticker-track, .pulse { animation: none; }
+    .nav-shell, .dock, .bento, .hero-main, .ticker-wrap, .compare-tray, dialog { backdrop-filter: none; -webkit-backdrop-filter: none; }
+    .card:hover { transform: none; }
+    .card { transition: border-color .15s ease; }
+    .more-wrap { display: flex; justify-content: center; padding: 8px 0 40px; }
+    .more-btn { border: 1px solid var(--line-strong); background: var(--surface); padding: 10px 22px; border-radius: 999px; cursor: pointer; font-size: 14px; font-weight: 600; }
   .pagenav{margin-top:14px}.pagenav .row{padding-bottom:3px}a.chip{display:inline-flex;align-items:center;gap:4px}.intro{margin-top:14px;padding:13px 16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;color:var(--mut);font-size:.95rem;line-height:1.7}.footlinks{margin-top:8px}.footlinks a{margin:0 8px;color:var(--green);font-weight:600}.article{margin-top:14px;padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:20px}.article h1{font-size:1.7rem;margin:0 0 12px}.article h2{font-size:1.1rem;margin:20px 0 6px}.article a{color:var(--green);font-weight:600}</style>
 </head>
 <body id="top">
@@ -371,7 +381,7 @@
       </div>
       <div class="hero-side">
         <div class="bento">
-          <div class="bento-top"><span>সক্রিয় বিজ্ঞপ্তি</span><span class="mono" style="color:var(--brand)">আপডেট: ০১/০১/২০২৭, রাত ১২:৫০</span></div>
+          <div class="bento-top"><span>সক্রিয় বিজ্ঞপ্তি</span><span class="mono" style="color:var(--brand)">আপডেট: ০১/০১/২০২৭, রাত ১:০২</span></div>
           <div class="big-stat num-font" id="sTotal">১০০<small>টি</small></div>
           <div class="split-bars" id="splitBars"></div>
         </div>
@@ -445,7 +455,8 @@
       { key: "result", label: "ফলাফল" }
     ];
     const BN_MONTHS = ["জানুয়ারি", "ফেব্রুয়ারি", "মার্চ", "এপ্রিল", "মে", "জুন", "জুলাই", "আগস্ট", "সেপ্টেম্বর", "অক্টোবর", "নভেম্বর", "ডিসেম্বর"];
-    const state = { view: "grid", type: "সব", cat: "সব ক্যাটাগরি", div: "সব বিভাগ", district: "সব জেলা", sort: "due", q: "", minSal: 0 };
+    const state = { view: "grid", type: "সব", cat: "সব ক্যাটাগরি", div: "সব বিভাগ", district: "সব জেলা", sort: "due", q: "", minSal: 0, limit: 40 };
+    function resetLimit() { state.limit = 40; }
     let compareIds = []; let track = {}; let notes = {}; let userSkills = [];
     try { track = JSON.parse(localStorage.getItem("job-track") || "{}"); } catch {}
     try { notes = JSON.parse(localStorage.getItem("job-notes") || "{}"); } catch {}
@@ -600,7 +611,13 @@
         main.innerHTML = `<div class="timeline">${groupHTML("দ্রুত শেষ হচ্ছে (১২ দিনের মধ্যে)", soon)}${groupHTML("পরবর্তী সময়সীমা", later)}</div>`;
         return;
       }
-      main.innerHTML = `<div class="grid">${list.map(cardHTML).join("")}</div>`;
+      const shown = list.slice(0, state.limit);
+      main.innerHTML = `<div class="grid">${shown.map(cardHTML).join("")}</div>` +
+        (list.length > shown.length
+          ? `<div class="more-wrap"><button class="more-btn" type="button" id="moreBtn">আরও দেখুন (${bn(list.length - shown.length)}টি বাকি)</button></div>`
+          : "");
+      const mb = document.getElementById("moreBtn");
+      if (mb) mb.onclick = () => { state.limit += 40; renderMain(); };
     }
     function render() { renderStats(); renderDock(); renderMain(); updateCompareTray(); }
     function exportData() {
@@ -608,7 +625,7 @@
       const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "chakridak-career-backup.json"; a.click(); toast("ব্যাকআপ ফাইল ডাউনলোড হয়েছে");
     }
     function resetAll() {
-      Object.assign(state, { view: "grid", type: "সব", cat: "সব ক্যাটাগরি", div: "সব বিভাগ", district: "সব জেলা", sort: "due", q: "", minSal: 0 });
+      Object.assign(state, { view: "grid", type: "সব", cat: "সব ক্যাটাগরি", div: "সব বিভাগ", district: "সব জেলা", sort: "due", q: "", minSal: 0, limit: 40 });
       document.getElementById("q").value = ""; render();
     }
     const coverDlg = document.getElementById("coverDlg");
@@ -680,13 +697,13 @@
       t.textContent = msg; t.style.opacity = "1"; clearTimeout(t._t); t._t = setTimeout(() => { t.style.opacity = "0"; }, 2200);
     }
     document.addEventListener("click", e => {
-      const vBtn = e.target.closest("[data-view]"); if (vBtn) { state.view = vBtn.dataset.view; return render(); }
-      const tBtn = e.target.closest("[data-type]"); if (tBtn) { state.type = tBtn.dataset.type; state.minSal = 0; return render(); }
+      const vBtn = e.target.closest("[data-view]"); if (vBtn) { state.view = vBtn.dataset.view; resetLimit(); return render(); }
+      const tBtn = e.target.closest("[data-type]"); if (tBtn) { state.type = tBtn.dataset.type; state.minSal = 0; resetLimit(); return render(); }
       const intent = e.target.closest("[data-intent]");
       if (intent) {
         const k = intent.dataset.intent; state.q = ""; document.getElementById("q").value = ""; state.minSal = 0; state.type = "সব"; state.cat = "সব ক্যাটাগরি";
         if (k === "gov") state.type = "সরকারি"; if (k === "remote") { state.q = "রিমোট"; document.getElementById("q").value = "রিমোট"; } if (k === "high") state.minSal = 50; if (k === "intern") state.type = "ইন্টার্নশিপ";
-        state.view = "grid"; render(); return document.querySelector(".dock").scrollIntoView({ behavior: "smooth" });
+        state.view = "grid"; resetLimit(); render(); return document.querySelector(".dock").scrollIntoView({ behavior: "smooth" });
       }
       const cmpBtn = e.target.closest("[data-cmp]"); if (cmpBtn) { e.stopPropagation(); const id = Number(cmpBtn.dataset.cmp); compareIds = compareIds.includes(id) ? compareIds.filter(x => x !== id) : (compareIds.length < 3 ? [...compareIds, id] : compareIds); return render(); }
       const saveBtn = e.target.closest("[data-save]"); if (saveBtn) { e.stopPropagation(); const id = Number(saveBtn.dataset.save); if (track[id]) delete track[id]; else track[id] = "saved"; persistTrack(); return render(); }
@@ -700,11 +717,11 @@
     document.getElementById("profileBtn").onclick = openProfile; document.getElementById("editSkillQuick").onclick = openProfile;
     document.getElementById("notifBtn").onclick = openNotifs; document.getElementById("themeBtn").onclick = toggleTheme;
     document.getElementById("searchForm").addEventListener("submit", e => { e.preventDefault(); document.querySelector(".dock").scrollIntoView({ behavior: "smooth" }); });
-    document.getElementById("q").addEventListener("input", e => { state.q = e.target.value; renderMain(); });
-    document.getElementById("catSelect").addEventListener("change", e => { state.cat = e.target.value; renderMain(); });
-    document.getElementById("divSelect").addEventListener("change", e => { state.div = e.target.value; renderMain(); });
-    document.getElementById("districtSelect").addEventListener("change", e => { state.district = e.target.value; renderMain(); });
-    document.getElementById("sortSelect").addEventListener("change", e => { state.sort = e.target.value; renderMain(); });
+    document.getElementById("q").addEventListener("input", e => { state.q = e.target.value; resetLimit(); renderMain(); });
+    document.getElementById("catSelect").addEventListener("change", e => { state.cat = e.target.value; resetLimit(); renderMain(); });
+    document.getElementById("divSelect").addEventListener("change", e => { state.div = e.target.value; resetLimit(); renderMain(); });
+    document.getElementById("districtSelect").addEventListener("change", e => { state.district = e.target.value; resetLimit(); renderMain(); });
+    document.getElementById("sortSelect").addEventListener("change", e => { state.sort = e.target.value; resetLimit(); renderMain(); });
     renderTicker(); render();
   </script>
 </body>

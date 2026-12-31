@@ -304,4 +304,14 @@
       .t-row { grid-template-columns: 1fr; gap: 8px; }
     }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
+
+    /* ---- হালকা পারফরম্যান্স (ল্যাগ কমাতে) ---- */
+    * { -webkit-tap-highlight-color: transparent; }
+    .aurora { display: none; }
+    .ticker-track, .pulse { animation: none; }
+    .nav-shell, .dock, .bento, .hero-main, .ticker-wrap, .compare-tray, dialog { backdrop-filter: none; -webkit-backdrop-filter: none; }
+    .card:hover { transform: none; }
+    .card { transition: border-color .15s ease; }
+    .more-wrap { display: flex; justify-content: center; padding: 8px 0 40px; }
+    .more-btn { border: 1px solid var(--line-strong); background: var(--surface); padding: 10px 22px; border-radius: 999px; cursor: pointer; font-size: 14px; font-weight: 600; }
   .pagenav{margin-top:14px}.pagenav .row{padding-bottom:3px}a.chip{display:inline-flex;align-items:center;gap:4px}.intro{margin-top:14px;padding:13px 16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;color:var(--mut);font-size:.95rem;line-height:1.7}.footlinks{margin-top:8px}.footlinks a{margin:0 8px;color:var(--green);font-weight:600}.article{margin-top:14px;padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:20px}.article h1{font-size:1.7rem;margin:0 0 12px}.article h2{font-size:1.1rem;margin:20px 0 6px}.article a{color:var(--green);font-weight:600}</style><script>try{var t=localStorage.getItem("jobsite-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script></head><body><div class="wrap"><header class="topbar"><div class="nav"><a class="brand" href="/" aria-label="চাকরির খবর হোম"><span class="logo">চ</span><span>চাকরির খবর</span></a></div></header><article class="article"><h1>আমাদের সম্পর্কে</h1><p>চাকরির খবর বাংলাদেশের সরকারি ও বেসরকারি চাকরির বিজ্ঞপ্তি এক জায়গায় দেখার একটি তালিকা-সাইট।</p><h2>বিজ্ঞপ্তি কোথা থেকে আসে</h2><p>বিজ্ঞপ্তিগুলো বিভিন্ন সংবাদমাধ্যম ও চাকরির সাইট থেকে স্বয়ংক্রিয়ভাবে সংগ্রহ করে তালিকাভুক্ত করা হয়। প্রতিটি বিজ্ঞপ্তির সাথে মূল সোর্সের নাম ও লিংক দেওয়া থাকে, এবং আবেদন মূল সাইটেই করতে হয়।</p><h2>আমরা যা করি না</h2><p>আমরা নিজেরা চাকরি দিই না, কোনো আবেদন গ্রহণ করি না এবং কারও কাছ থেকে টাকা নিই না। চাকরি দেওয়ার নামে কেউ টাকা চাইলে সতর্ক থাকুন।</p><h2>ভুল পেলে জানান</h2><p>কোনো বিজ্ঞপ্তির ক্যাটাগরি, তারিখ বা লিংক ভুল মনে হলে ইমেইলে জানান: <a href="mailto:info@chakridak.com">info@chakridak.com</a>। আবেদনের আগে সবসময় মূল বিজ্ঞপ্তি যাচাই করে নিন।</p></article><footer><div class="footerbrand">চাকরির খবর</div>তথ্য সরাসরি মূল সাইট থেকে সংগৃহীত। আবেদনের আগে মূল বিজ্ঞপ্তি যাচাই করে নিন।<div class="footlinks"><a href="/about/">আমাদের সম্পর্কে</a><a href="/privacy/">গোপনীয়তা নীতি</a></div></footer></div></body></html>
