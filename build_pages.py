@@ -289,6 +289,71 @@ raw_jobs = db.get("jobs", [])
 if not isinstance(raw_jobs, list):
     raise SystemExit("ERROR: jobs.json-এর jobs অবশ্যই একটি তালিকা হতে হবে")
 
+# ---------- শিরোনাম থেকে শেষ তারিখ (যেমন "আবেদন শেষ ২ জানুয়ারি", "৯ জানুয়ারি পর্যন্ত") ----------
+_DL_BN = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
+_DL_MONTHS = {
+    "জানুয়ারি": 1, "জানুয়ারী": 1, "january": 1, "jan": 1,
+    "ফেব্রুয়ারি": 2, "ফেব্রুয়ারী": 2, "february": 2, "feb": 2,
+    "মার্চ": 3, "march": 3, "mar": 3,
+    "এপ্রিল": 4, "april": 4, "apr": 4,
+    "মে": 5, "may": 5,
+    "জুন": 6, "june": 6, "jun": 6,
+    "জুলাই": 7, "july": 7, "jul": 7,
+    "আগস্ট": 8, "august": 8, "aug": 8,
+    "সেপ্টেম্বর": 9, "september": 9, "sep": 9, "sept": 9,
+    "অক্টোবর": 10, "october": 10, "oct": 10,
+    "নভেম্বর": 11, "november": 11, "nov": 11,
+    "ডিসেম্বর": 12, "december": 12, "dec": 12,
+}
+_DL_RE = re.compile(
+    r"(?:শেষ|পর্যন্ত|deadline|last\s*date|closing)\s*(?:তারিখ\s*)?(?:[:\-–]\s*)?"
+    r"(?:(\d{1,2})\s*(?:তারিখ\s*)?([^\s\d,.\-/।:()]+)|([^\s\d,.\-/।:()]+)\s*(\d{1,2}))"
+    r"(?:[\s,.-]*(\d{4}))?",
+    re.IGNORECASE,
+)
+_DL_RE2 = re.compile(
+    r"(\d{1,2})\s*([^\s\d,.\-/।:()]+)\s*(?:পর্যন্ত|তারিখ পর্যন্ত|শেষ)",
+    re.IGNORECASE,
+)
+
+
+def title_deadline(title, first_seen=""):
+    """শিরোনামে আবেদনের শেষ তারিখ থাকলে YYYY-MM-DD দেয়, না থাকলে খালি।"""
+    t = str(title or "").translate(_DL_BN)
+    nm = re.search(r"(?:শেষ|পর্যন্ত|deadline|last\s*date|closing)\s*(?:তারিখ\s*)?[:\-–]?\s*(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})", t, re.IGNORECASE)
+    if nm:
+        try:
+            return datetime(int(nm.group(3)), int(nm.group(2)), int(nm.group(1))).strftime("%Y-%m-%d")
+        except ValueError:
+            return ""
+    m = _DL_RE.search(t)
+    if m:
+        if m.group(1):
+            day, mon, year = m.group(1), m.group(2), m.group(5)
+        else:
+            mon, day, year = m.group(3), m.group(4), m.group(5)
+    else:
+        m = _DL_RE2.search(t)
+        if not m:
+            return ""
+        day, mon, year = m.group(1), m.group(2), None
+    month = _DL_MONTHS.get(mon.lower())
+    if not month:
+        return ""
+    base = parse(first_seen) or NOW
+    if year:
+        y = int(year)
+    else:
+        # বছর না থাকলে: প্রকাশের মাসের আগের ২ মাসের বেশি পুরোনো হলে পরের বছর ধরা হয়
+        y = base.year
+        if month < base.month - 2:
+            y += 1
+    try:
+        return datetime(y, month, int(day)).strftime("%Y-%m-%d")
+    except ValueError:
+        return ""
+
+
 jobs = []
 seen_urls, seen_titles, seen_global = set(), set(), set()
 
@@ -319,6 +384,10 @@ for j in raw_jobs:
     if use_global:
         seen_global.add(gkey)
     j["title_bn"] = title_fixed
+    if not j.get("deadline"):
+        # title_bn (Gemini অনুবাদ) প্রায়ই তারিখ বাদ দেয়, তাই মূল শিরোনামও দেখা হয়
+        j["deadline"] = (title_deadline(title_fixed, j.get("first_seen", ""))
+                         or title_deadline(str(j.get("title") or ""), j.get("first_seen", "")))
     jobs.append(j)
 
 _MIN_DT = datetime.min.replace(tzinfo=BD)
@@ -358,6 +427,7 @@ for j in jobs:
         f'<span>{escape(source)}</span>'
         + deadline_html +
         f'<span class="when">{ago(dt)}</span>'
+        + (f'<span>যোগ: {bn(dt.strftime("%d/%m/%Y"))}</span>' if dt else "") +
         f'</span></a>'
     )
 
