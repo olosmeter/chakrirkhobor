@@ -725,3 +725,8 @@ def write_job_pages():
 
 
 write_job_pages()
+
+
+# ডিজাইন ও লেখার সংশোধন
+import runpy
+runpy.run_path("fix_ui.py")
