@@ -226,6 +226,27 @@ def fix_type(src, items):
     return items
 
 
+def published_date(item):
+    """RSS-এর <pubDate> থেকে বাংলাদেশ সময়ের YYYY-MM-DD; না থাকলে খালি। নতুন রিকোয়েস্ট লাগে না।"""
+    tag = item.find("pubDate") or item.find("pubdate") or item.find("published") or item.find("updated")
+    if not tag:
+        return ""
+    raw = tag.get_text(" ", strip=True)
+    if not raw:
+        return ""
+    try:
+        from email.utils import parsedate_to_datetime
+        dt = parsedate_to_datetime(raw)
+    except Exception:  # noqa
+        try:
+            dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        except Exception:  # noqa
+            return ""
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(BD_TZ).strftime("%Y-%m-%d")
+
+
 def parse_feed(src, text):
     soup = BeautifulSoup(text, "xml")
     out = {}
@@ -240,8 +261,15 @@ def parse_feed(src, text):
         if src.get("need_job") and not JOB_RE.search(title):
             continue
         jid = hashlib.md5(href.encode()).hexdigest()[:12]
-        out.setdefault(jid, {"id": jid, "title": title[:220], "url": href,
-                             "source": src["name"], "type": src["type"]})
+        rec = {"id": jid, "title": title[:220], "url": href,
+               "source": src["name"], "type": src["type"]}
+        try:  # তারিখ না পড়লেও সোর্সটি বাদ যাবে না
+            pub = published_date(it)
+        except Exception:  # noqa
+            pub = ""
+        if pub:
+            rec["published"] = pub
+        out.setdefault(jid, rec)
         if len(out) >= MAX_PER_SOURCE:
             break
     return fix_type(src, list(out.values()))
