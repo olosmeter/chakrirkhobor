@@ -191,6 +191,12 @@ def strip_filters(p):
 
 def fill(p, its, body):
     today = sum(1 for i in its if i["g"] == "আজ")
+    # পেজের স্ক্রিপ্টের জন্য শুধু এই পেজের জবগুলো (আগে __JOBS_JSON__ বদলানো হতো না, তাই পেজ খালি দেখাত)
+    import json as _json
+    urls = {str(i["j"].get("url", "")).strip() for i in its}
+    sub = [r for r in career_jobs if str(r.get("url", "")).strip() in urls]
+    jobs_json = _json.dumps(sub, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    p = p.replace("__JOBS_JSON__", jobs_json)
     return (p.replace("__SITE__", SITE).replace("__CONTACT__", CONTACT)
              .replace("__TODAY__", bn(today)).replace("__COUNT__", bn(len(its)))
              .replace("__UPD__", escape(upd)).replace("__CHIPS__", "")
@@ -247,6 +253,24 @@ for c in cat_pages:
     intro = CAT_INTRO.get(c, "আবেদনের আগে মূল বিজ্ঞপ্তিতে শেষ তারিখ, যোগ্যতা ও আবেদনের নিয়ম মিলিয়ে নিন।")
     write_page(slug, sub_page(slug, its, title, desc, h1, lead, intro))
     urls.append(SITE + "/" + slug + "/")
+
+# ---------- আজকের চাকরি (আজ প্রথম দেখা নতুন জব) ----------
+_today_str = bn(NOW.strftime("%d/%m/%Y"))
+_ajker = [i for i in xitems if i["g"] == "আজ"]
+_ajker_title = "আজকের চাকরি " + _today_str + " | আজ প্রকাশিত নতুন সরকারি ও বেসরকারি চাকরি"
+_ajker_desc = ("আজ, " + _today_str + " তারিখে প্রকাশিত নতুন সরকারি ও বেসরকারি চাকরির বিজ্ঞপ্তি, "
+               "শেষ তারিখ ও আবেদনের লিংক। প্রতিদিন সকাল থেকে হালনাগাদ।")
+_ajker_intro = "এখানে শুধু আজ প্রথম দেখা নতুন বিজ্ঞপ্তিগুলো আছে। আগের বিজ্ঞপ্তির জন্য হোমপেজে সার্চ করুন।"
+_ajker_html = sub_page("ajker-chakri", _ajker, _ajker_title, _ajker_desc,
+                       "আজকের চাকরি", "আজ প্রকাশিত নতুন চাকরির বিজ্ঞপ্তি।", _ajker_intro)
+# মূল টেমপ্লেটের শিরোনাম/বিবরণ সরাসরি বদলানো (আগের অংশে নাম না মিললে এটি কাজ করে)
+_ajker_html = re.sub(r"<title>.*?</title>", lambda _m: "<title>" + escape(_ajker_title) + "</title>", _ajker_html, count=1, flags=re.S)
+_ajker_html = re.sub(r'<meta name="description" content="[^"]*">',
+                     lambda _m: '<meta name="description" content="' + escape(_ajker_desc) + '">', _ajker_html, count=1)
+_ajker_html = re.sub(r"<h1>.*?</h1>", lambda _m: "<h1>আজকের চাকরি</h1>", _ajker_html, count=1, flags=re.S)
+_ajker_html = re.sub(r"<p class=\"hero-sub\">.*?</p>", lambda _m: "<p class=\"hero-sub\">" + escape(_ajker_intro) + "</p>", _ajker_html, count=1, flags=re.S)
+write_page("ajker-chakri", _ajker_html)
+urls.append(SITE + "/ajker-chakri/")
 
 # ---------- About ও Privacy ----------
 _m = re.search(r"<style>.*?</style>", html, re.S)
