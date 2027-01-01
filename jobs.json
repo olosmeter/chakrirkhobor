@@ -1,8 +1,41 @@
 {
- "updated": "2027-01-01T03:16:56.286681+06:00",
- "count": 4044,
+ "updated": "2027-01-01T09:54:36.624855+06:00",
+ "count": 4039,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "a5556c3aaec4",
+   "title": "পিরোজপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় নিয়োগ বিজ্ঞপ্তি ২০২৭ – PRSTU Job Circular 2027",
+   "url": "https://bdgovtjob.net/prstu-job-circular/",
+   "source": "BD Govt Job",
+   "type": "govt",
+   "title_bn": "পিরোজপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় নিয়োগ বিজ্ঞপ্তি",
+   "category": "সরকারি",
+   "deadline": "",
+   "first_seen": "2027-01-01T09:54:07+06:00"
+  },
+  {
+   "id": "887fc470b7b5",
+   "title": "দু’মাসের মধ্যে ৫ হাজার ৮৩৫ চিকিৎসক নিয়োগ উপজেলা হাসপাতাল হবে ১৫১ শয্যার",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LV0xrNC1nS3JUMkpYQ0V4X1c0NHN2YVRnaUd1WWpLd0pDM3lnc2tJTko2RjhRNi1ZcmdMeWR2a3BRZ3FmME95d2RMa1k?oc=5",
+   "source": "মানবজমিন",
+   "type": "govt",
+   "title_bn": "৫ হাজার ৮৩৫ চিকিৎসক নিয়োগ",
+   "category": "স্বাস্থ্য",
+   "deadline": "",
+   "first_seen": "2027-01-01T09:54:07+06:00"
+  },
+  {
+   "id": "89c1845de18c",
+   "title": "Senior Sales Manager THE BIYE COMPANY BD LTD. DOHS Baridhara Deadline 10 Jan 2027 Experience At least 8 years DOHS Baridhara At least 8 years Deadline: 10 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1573085?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "সিনিয়র সেলস ম্যানেজার পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2027-01-01T09:54:07+06:00"
+  },
   {
    "id": "3be70c461142",
    "title": "কারিগরি প্রশিক্ষণ কেন্দ্র নিয়োগ বিজ্ঞপ্তি ২০২৭ – TTC Job Circular 2027",
@@ -44367,94 +44400,6 @@
    "first_seen": "2026-12-02T11:02:31+06:00"
   },
   {
-   "id": "3df67d28f7b0",
-   "title": "একমি ল্যাবরেটরিজ লিমিটেড নিয়োগ বিজ্ঞপ্তি ২০২৬",
-   "url": "https://bdgovtjob.net/acme-laboratories-job-circular/",
-   "source": "BD Govt Job",
-   "type": "private",
-   "title_bn": "একমি ল্যাবরেটরিজ লিমিটেড নিয়োগ বিজ্ঞপ্তি",
-   "category": "অন্যান্য",
-   "deadline": "",
-   "first_seen": "2026-12-02T07:47:21+06:00"
-  },
-  {
-   "id": "7cfe7648de10",
-   "title": "নর্থ সাউথ ইউনিভার্সিটি নিয়োগ বিজ্ঞপ্তি ২০২৬ NSU Job Circular 2026",
-   "url": "https://bdgovtjob.net/north-south-university-job-circular/",
-   "source": "BD Govt Job",
-   "type": "private",
-   "title_bn": "নর্থ সাউথ ইউনিভার্সিটি নিয়োগ বিজ্ঞপ্তি",
-   "category": "শিক্ষা",
-   "deadline": "",
-   "first_seen": "2026-12-02T07:47:21+06:00"
-  },
-  {
-   "id": "172298cd6b6b",
-   "title": "Customer Service Officer Smart Corporation Dhaka Banglamotor Deadline 04 Dec 2026 Experience 1 to 2 years Banglamotor 1 to 2 years Deadline: 04 Dec 2026",
-   "url": "https://bdjobs.com/h/details/1562713?ln=1",
-   "source": "Bdjobs জব তালিকা",
-   "type": "private",
-   "title_bn": "স্মার্ট কর্পোরেশনে কাস্টমার সার্ভিস অফিসার পদে চাকরি",
-   "category": "অন্যান্য",
-   "deadline": "",
-   "first_seen": "2026-12-02T07:47:21+06:00"
-  },
-  {
-   "id": "f8574429b9c2",
-   "title": "Student Counsellor - Student Visa File Processing BCS CANADA GULSHAN 1 Deadline 11 Dec 2026 Experience 2 to 6 years GULSHAN 1 2 to 6 years Deadline: 11 Dec 2026",
-   "url": "https://bdjobs.com/h/details/1560841?ln=1",
-   "source": "Bdjobs জব তালিকা",
-   "type": "govt",
-   "title_bn": "বিসিএস কানাডায় স্টুডেন্ট কাউন্সেলর পদে চাকরি",
-   "category": "অন্যান্য",
-   "deadline": "",
-   "first_seen": "2026-12-02T07:47:21+06:00"
-  },
-  {
-   "id": "2c5c9cb3e6b6",
-   "title": "Creative Performance Marketer with AI Experience Simplif-Ai Inc. Anywhere in Bangladesh Deadline 30 Dec 2026 Experience 3 to 6 years Anywhere in Bangladesh 3 to 6 years Deadline: 30 Dec 2026",
-   "url": "https://bdjobs.com/h/details/1562276?ln=1",
-   "source": "Bdjobs জব তালিকা",
-   "type": "private",
-   "title_bn": "ক্রিয়েটিভ পারফরম্যান্স মার্কেটার পদে নিয়োগ",
-   "category": "আইটি",
-   "deadline": "",
-   "first_seen": "2026-12-02T04:46:17+06:00"
-  },
-  {
-   "id": "ae3ef4c6aa30",
-   "title": "Receptionist Banik Air international Sylhet Deadline 10 Dec 2026 Experience At least 1 years Sylhet Education Higher Secondary At least 1 years Deadline: 10 Dec 2026",
-   "url": "https://bdjobs.com/h/details/1562697?ln=1",
-   "source": "Bdjobs জব তালিকা",
-   "type": "private",
-   "title_bn": "রিসেপশনিস্ট পদে নিয়োগ",
-   "category": "অন্যান্য",
-   "deadline": "",
-   "first_seen": "2026-12-02T04:46:17+06:00"
-  },
-  {
-   "id": "2964a4e41cc0",
-   "title": "Radiographer Ahsania Mission Cancer & General Hospital Mirpur 14 Deadline 07 Dec 2026 Experience 1 to 2 years Mirpur 14 Education Diploma in Medical Technology in ( Radiology & Imaging) 1 to 2 years Deadline: 07 Dec 2026",
-   "url": "https://bdjobs.com/h/details/1561881?ln=1",
-   "source": "Bdjobs জব তালিকা",
-   "type": "private",
-   "title_bn": "রেডিওগ্রাফার পদে নিয়োগ",
-   "category": "স্বাস্থ্য",
-   "deadline": "",
-   "first_seen": "2026-12-02T04:46:17+06:00"
-  },
-  {
-   "id": "c9b1efd36d5c",
-   "title": "Freelance Sales Agent Verv Anywhere in Bangladesh Deadline 07 Dec 2026 Experience At least 1 years Anywhere in Bangladesh At least 1 years Deadline: 07 Dec 2026",
-   "url": "https://bdjobs.com/h/details/1562412?ln=1",
-   "source": "Bdjobs জব তালিকা",
-   "type": "private",
-   "title_bn": "ফ্রিল্যান্স সেলস এজেন্ট পদে নিয়োগ",
-   "category": "অন্যান্য",
-   "deadline": "",
-   "first_seen": "2026-12-02T04:46:17+06:00"
-  },
-  {
    "id": "1273f4543747",
    "title": "Circulars/Circular Letters",
    "title_bn": "Circulars/Circular Letters",
@@ -44496,7 +44441,7 @@
    "type": "govt",
    "category": "",
    "deadline": "",
-   "first_seen": "2027-01-01T03:16:26.214181+06:00"
+   "first_seen": "2027-01-01T09:54:15.393966+06:00"
   }
  ]
 }
