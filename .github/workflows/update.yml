@@ -1,4 +1,4 @@
-name: Update jobs
+  name: Update jobs
 
 on:
   schedule:
@@ -39,6 +39,10 @@ jobs:
 
       - name: Collect government jobs
         run: python collect_govt.py
+        continue-on-error: true
+
+      - name: Add job details
+        run: python enrich.py
         continue-on-error: true
 
       - name: Build pages
