@@ -161,6 +161,89 @@ def fetch(url):
     raise err
 
 
+# ---------- তারিখ শনাক্তকরণ ----------
+DEADLINE_LABEL = re.compile(
+    r"(শেষ\s*তারিখ|আবেদনের\s*শেষ\s*সময়|আবেদন\s*করার\s*শেষ\s*তারিখ|last\s*date|deadline|closing\s*date)"
+    r"[^0-9০-৯A-Za-z]{0,30}"
+    r"([0-9০-৯]{1,2}[\s\-/.]+[A-Za-z\u0980-\u09FF]{3,12}[\s\-/.,]+[0-9০-৯]{4}"
+    r"|[0-9০-৯]{1,2}[\-/.][0-9০-৯]{1,2}[\-/.][0-9০-৯]{4})",
+    re.IGNORECASE,
+)
+
+BN_DIGITS = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
+MONTHS = {
+    "jan": 1, "january": 1, "জানুয়ারি": 1, "জানুয়ারী": 1,
+    "feb": 2, "february": 2, "ফেব্রুয়ারি": 2, "ফেব্রুয়ারী": 2,
+    "mar": 3, "march": 3, "মার্চ": 3,
+    "apr": 4, "april": 4, "এপ্রিল": 4,
+    "may": 5, "মে": 5,
+    "jun": 6, "june": 6, "জুন": 6,
+    "jul": 7, "july": 7, "জুলাই": 7,
+    "aug": 8, "august": 8, "আগস্ট": 8,
+    "sep": 9, "sept": 9, "september": 9, "সেপ্টেম্বর": 9,
+    "oct": 10, "october": 10, "অক্টোবর": 10,
+    "nov": 11, "november": 11, "নভেম্বর": 11,
+    "dec": 12, "december": 12, "ডিসেম্বর": 12,
+}
+
+
+def parse_deadline_text(s):
+    """'30 Jan 2027', '30-01-2027', '৩০ জানুয়ারি ২০২৭' ইত্যাদি থেকে YYYY-MM-DD দেয়।"""
+    s = s.translate(BN_DIGITS).strip()
+    m = re.match(r"(\d{1,2})[\s\-/.]+([^\s\d\-/.,]+)[\s\-/.,]+(\d{4})", s)
+    if m:
+        d, mon, y = int(m.group(1)), m.group(2).lower(), int(m.group(3))
+        month = MONTHS.get(mon)
+    else:
+        m = re.match(r"(\d{1,2})[\-/.](\d{1,2})[\-/.](\d{4})", s)
+        if not m:
+            return ""
+        d, month, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    if not month:
+        return ""
+    try:
+        return datetime(y, month, d).strftime("%Y-%m-%d")
+    except ValueError:
+        return ""
+
+
+DETAIL_BUDGET_SEC = 300   # এক রানে বিস্তারিত পাতা খোঁজার সর্বোচ্চ সময়
+DETAIL_MAX = 200          # এক রানে সর্বোচ্চ কতটি পাতা খুলবে
+
+
+def find_deadline(url):
+    """বিস্তারিত পাতা থেকে শেষ তারিখ খোঁজে; না পেলে বা পাতা না খুললে খালি স্ট্রিং।"""
+    try:
+        html = fetch(url)
+    except Exception:  # noqa
+        return ""
+    text = " ".join(re.sub(r"<[^>]+>", " ", html).split())
+    m = DEADLINE_LABEL.search(text)
+    return parse_deadline_text(m.group(2)) if m else ""
+
+
+def fill_missing_deadlines(jobs):
+    """শেষ তারিখ নেই এমন জবের বিস্তারিত পাতা থেকে তারিখ নেয়। নতুনগুলো আগে (jobs-এর ক্রমে)।
+    একবার খোঁজা জবে আবার চেষ্টা হয় না (dl_tried), যাতে বাজেট ফুরিয়ে না যায়।"""
+    started = time.time()
+    done = 0
+    for j in jobs:
+        if j.get("deadline") or j.get("dl_tried"):
+            continue
+        if done >= DETAIL_MAX or time.time() - started > DETAIL_BUDGET_SEC:
+            break
+        url = str(j.get("url") or "")
+        if not url.startswith("http"):
+            j["dl_tried"] = True
+            continue
+        j["deadline"] = find_deadline(url)
+        j["dl_tried"] = True
+        done += 1
+    print(f"[deadline] বিস্তারিত পাতা খোঁজা: {done}টি, তারিখ পাওয়া গেছে: "
+          f"{sum(1 for j in jobs if j.get('deadline'))}টি (মোট)")
+    return jobs
+
+
 GOVT_RE = re.compile(
     r"সরকারি|বাংলাদেশ ব্যাংক|মন্ত্রণালয়|অধিদপ্তর|অধিদফতর|বিসিএস|পিএসসি|পুলিশ|সেনা|নৌবাহিনী|বিমান বাহিনী|রেলওয়ে|"
     r"জেলা প্রশাসক|পরিষদ|বিশ্ববিদ্যালয়|govt|government|ministry|bpsc|\bbcs\b|teletalk|police|"
@@ -676,6 +759,10 @@ def main():
         jobs = [j for j in jobs if j["id"] not in drop]
     cutoff = now() - timedelta(days=KEEP_DAYS)
     jobs = [j for j in jobs if datetime.fromisoformat(j["first_seen"]) >= cutoff]
+    try:
+        jobs = fill_missing_deadlines(jobs)
+    except Exception as e:  # noqa
+        print(f"[warn] deadline খোঁজা ব্যর্থ, বাকি কাজ চলবে: {type(e).__name__}: {str(e)[:120]}")
 
     save_json("jobs.json", {"updated": ts, "count": len(jobs), "bdjobs_api_purged": True, "jobs": jobs})
     save_json("skipped.json", skipped[-3000:])
