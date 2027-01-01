@@ -73,7 +73,7 @@ MONTHS = {
 def parse_deadline_text(s):
     """'30 Jan 2027', '30-01-2027', '৩০ জানুয়ারি ২০২৭' ইত্যাদি থেকে YYYY-MM-DD দেয়।"""
     s = s.translate(BN_DIGITS).strip()
-    m = re.match(r"(\d{1,2})[\s\-/.]+([^\W\d_]+)[\s\-/.,]+(\d{4})", s)
+    m = re.match(r"(\d{1,2})[\s\-/.]+([^\s\d\-/.,]+)[\s\-/.,]+(\d{4})", s)
     if m:
         d, mon, y = int(m.group(1)), m.group(2).lower(), int(m.group(3))
         month = MONTHS.get(mon)
