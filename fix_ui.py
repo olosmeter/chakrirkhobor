@@ -42,14 +42,19 @@ FIXES = [
      '    dialog::backdrop { background: rgba(5, 7, 12, 0.68); }'),
 ]
 
-html = read("index.html")
-if "let tapAt" not in html:  # দুবার বসানো ঠেকাতে
+FIXES.append(('n === null ? { text: "তারিখ নেই"', 'n === null ? { text: "বিস্তারিত দেখুন"'))
+
+for path in ["index.html", *glob.glob("*/index.html")]:
+    html = read(path)
+    if "const JOBS = " not in html or "let tapAt" in html:  # তালিকার পেজ না হলে বা আগে ঠিক করা থাকলে বাদ
+        continue
     for i, (old, new) in enumerate(FIXES, 1):
         if old in html:
             html = html.replace(old, new, 1)
         else:
-            print(f"::warning::fix_ui: {i} নম্বর পরিবর্তনের জায়গা পাওয়া যায়নি")
-    write("index.html", html)
+            print(f"::warning::fix_ui: {path}: {i} নম্বর পরিবর্তনের জায়গা পাওয়া যায়নি")
+    write(path, html)
+
 
 # ---------- চাকরির আলাদা পেজ ----------
 CSS = """<style>
@@ -61,6 +66,7 @@ main{max-width:616px;margin:0 12px 24px;background:#fff;border-radius:22px;paddi
 @media(min-width:640px){main{margin:0 auto 24px}}
 h1{font-size:22px;line-height:1.35;margin:0 0 16px}
 main p,main li{background:#f1eee7;border-radius:14px;padding:10px 14px;margin:0 0 10px}
+main p b{display:block;font-weight:500;font-size:13px;color:#566070}
 main ul{list-style:none;padding:0;margin:0}
 main p:has(.btn){background:none;padding:0;margin:16px 0 0}
 .btn{display:block;text-align:center;background:linear-gradient(135deg,#ff4518,#ff8a3d);color:#fff;padding:13px;border-radius:99px;text-decoration:none;font-weight:700}
