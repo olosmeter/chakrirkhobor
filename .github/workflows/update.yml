@@ -1,6 +1,5 @@
   name: Update jobs
-
-on:
+  on:
   schedule:
     - cron: "0 */3 * * *"   # প্রতি ৩ ঘণ্টায়
   workflow_dispatch:
