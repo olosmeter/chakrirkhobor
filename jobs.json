@@ -1,8 +1,133 @@
 {
- "updated": "2027-01-02T14:48:44.788001+06:00",
- "count": 3979,
+ "updated": "2027-01-02T15:46:23.367710+06:00",
+ "count": 3988,
  "bdjobs_api_purged": true,
  "jobs": [
+  {
+   "id": "e0c61ee80c22",
+   "title": "ডেকো ফুডসে নিয়োগ, অভিজ্ঞতা ছাড়াই চাকরির সুযোগ",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQNFBzM3JLdFEtTHU2V2hvaHpaazNHczJzX1hsUFFrT0R3Wk03SFNBM2w2dG5XTjZzTjhhTGFMM19jc3BoUkEwdmZnSHhfRGVpNTZvYnpxSzY2RU8ybFE?oc=5",
+   "source": "জাগো নিউজ",
+   "type": "private",
+   "published": "2027-01-02",
+   "title_bn": "ডেকো ফুডসে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2027-01-02T15:44:46+06:00",
+   "dl_tried": true
+  },
+  {
+   "id": "4f9561d2be1f",
+   "title": "Manager - Human Resources (F...",
+   "url": "https://hotjobs1.bdjobs.com/dhaka-regency-hotel---resort/dhakaregency40.html",
+   "source": "Bdjobs",
+   "type": "private",
+   "title_bn": "ম্যানেজার - হিউম্যান রিসোর্সেস পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2027-01-02T15:44:46+06:00",
+   "dl_tried": true,
+   "info_tried": true,
+   "requirements": [
+    "শিক্ষাগত যোগ্যতা: MBA/Master’s in Human Resource Management (HRM) or a related discipline.",
+    "অভিজ্ঞতা: 8–10 years of progressive HR experience, preferably in a five-star hotel."
+   ]
+  },
+  {
+   "id": "72f3f7bf3a66",
+   "title": "Asst. Manager - Human Resour...",
+   "url": "https://hotjobs1.bdjobs.com/dhaka-regency-hotel---resort/dhakaregency41.html",
+   "source": "Bdjobs",
+   "type": "private",
+   "title_bn": "সহকারী ম্যানেজার - হিউম্যান রিসোর্সেস পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2027-01-02T15:44:46+06:00",
+   "dl_tried": true,
+   "info_tried": true,
+   "requirements": [
+    "শিক্ষাগত যোগ্যতা: MBA/BBA in Human Resource Management (HRM) or a related discipline.",
+    "অভিজ্ঞতা: 5–7 years of progressive HR experience."
+   ]
+  },
+  {
+   "id": "22731cc16035",
+   "title": "Property Preservation Processor STs IT Nikunja Deadline 01 Feb 2027 Experience NA Nikunja Education Bachelor’s or Master’s degree in CSE, BBA, or MBA. NA Deadline: 01 Feb 2027",
+   "url": "https://bdjobs.com/h/details/1573177?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "প্রপার্টি প্রিজারভেশন প্রসেসর পদে নিয়োগ",
+   "category": "আইটি",
+   "deadline": "",
+   "first_seen": "2027-01-02T15:44:46+06:00",
+   "dl_tried": true,
+   "info_tried": true
+  },
+  {
+   "id": "af71a74ad108",
+   "title": "Sales Executive - Super Shop M/S Jahid & Brothers Chattogram EPZ, Patenga Deadline 12 Jan 2027 Experience NA Chattogram EPZ, Patenga Education HSC in Science NA Deadline: 12 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1573150?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "সেলস এক্সিকিউটিভ পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2027-01-02T15:44:46+06:00",
+   "dl_tried": true,
+   "info_tried": true
+  },
+  {
+   "id": "d388dab88d9b",
+   "title": "Sales Executive (E-commerce) Lharis Badda Deadline 12 Jan 2027 Experience NA Badda NA Deadline: 12 Jan 2027",
+   "url": "https://bdjobs.com/h/details/1573167?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "সেলস এক্সিকিউটিভ (ই-কমার্স) পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2027-01-02T15:44:46+06:00",
+   "dl_tried": true,
+   "info_tried": true
+  },
+  {
+   "id": "8acd8080b32c",
+   "title": "Sales Executive Rose Mart International Limited Uttara Deadline 01 Feb 2027 Experience At least 3 years Uttara At least 3 years Deadline: 01 Feb 2027",
+   "url": "https://bdjobs.com/h/details/1573154?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "সেলস এক্সিকিউটিভ পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2027-01-02T15:44:46+06:00",
+   "dl_tried": true,
+   "info_tried": true
+  },
+  {
+   "id": "6153b9007610",
+   "title": "Human Resources Administrative Assistant Best Interior Design Dhaka Deadline 01 Feb 2027 Experience At least 4 years Dhaka Education Bachelor of Business Administration (BBA) At least 4 years Deadline: 01 Feb 2027",
+   "url": "https://bdjobs.com/h/details/1573158?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "এইচআর অ্যাডমিনিস্ট্রেটিভ অ্যাসিস্ট্যান্ট পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2027-01-02T15:44:46+06:00",
+   "dl_tried": true,
+   "info_tried": true
+  },
+  {
+   "id": "8947b6aa8e30",
+   "title": "মার্কেটিং ও সেলস অফিসার PSP Essential Products Chattogram Deadline 01 Feb 2027 Experience NA Chattogram Education HSC NA Deadline: 01 Feb 2027",
+   "url": "https://bdjobs.com/h/details/1573148?ln=1",
+   "source": "Bdjobs জব তালিকা",
+   "type": "private",
+   "title_bn": "মার্কেটিং ও সেলস অফিসার পদে নিয়োগ",
+   "category": "অন্যান্য",
+   "deadline": "",
+   "first_seen": "2027-01-02T15:44:46+06:00",
+   "dl_tried": true,
+   "info_tried": true
+  },
   {
    "id": "8d514515db9f",
    "title": "Medical Promotion Officer (MPO) Pharmasia Limited Anywhere in Bangladesh Deadline 07 Jan 2027 Experience NA Anywhere in Bangladesh NA Deadline: 07 Jan 2027",
@@ -32381,7 +32506,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T22:00:24+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "81f11ed67911",
@@ -32393,7 +32519,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T22:00:24+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "d593d1a07e1b",
@@ -32405,7 +32532,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T22:00:24+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "2514f8712a49",
@@ -32417,7 +32545,8 @@
    "category": "প্রকৌশল",
    "deadline": "",
    "first_seen": "2026-12-13T22:00:24+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "37f83d04d40f",
@@ -32429,7 +32558,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T22:00:24+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "e0c570ef3f3c",
@@ -32441,7 +32571,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T22:00:24+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "a28c70c3d2f6",
@@ -32453,7 +32584,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T22:00:24+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "3208b5cc6423",
@@ -32464,7 +32596,8 @@
    "title_bn": "ব্র্যাক ব্যাংke অফিসার পদে চাকরি",
    "category": "ব্যাংক",
    "deadline": "",
-   "first_seen": "2026-12-13T19:07:18+06:00"
+   "first_seen": "2026-12-13T19:07:18+06:00",
+   "dl_tried": true
   },
   {
    "id": "0ae607e76a35",
@@ -32476,7 +32609,8 @@
    "category": "সরকারি",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "4fb872b98ccb",
@@ -32488,7 +32622,8 @@
    "category": "সরকারি",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "34181903c77f",
@@ -32500,7 +32635,8 @@
    "category": "সরকারি",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "3e835c5aa2e7",
@@ -32512,7 +32648,8 @@
    "category": "সরকারি",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "645443a1aa87",
@@ -32524,7 +32661,8 @@
    "category": "সরকারি",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "d074985b7226",
@@ -32535,7 +32673,8 @@
    "title_bn": "জেলা প্রশাসকের কার্যালয়ে নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-13T19:07:18+06:00"
+   "first_seen": "2026-12-13T19:07:18+06:00",
+   "dl_tried": true
   },
   {
    "id": "d2932c590475",
@@ -32546,7 +32685,8 @@
    "title_bn": "ধান গবেষণা ইনস্টিটিউটে নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-13T19:07:18+06:00"
+   "first_seen": "2026-12-13T19:07:18+06:00",
+   "dl_tried": true
   },
   {
    "id": "2229e0f10796",
@@ -32557,7 +32697,8 @@
    "title_bn": "আইপিডিসি ফাইন্যান্স-এ কর্মী নিয়োগ",
    "category": "ব্যাংক",
    "deadline": "",
-   "first_seen": "2026-12-13T19:07:18+06:00"
+   "first_seen": "2026-12-13T19:07:18+06:00",
+   "dl_tried": true
   },
   {
    "id": "3ae1ecebebd6",
@@ -32569,7 +32710,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "6190defd7de8",
@@ -32581,7 +32723,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "64073af7f558",
@@ -32593,7 +32736,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "5a12d61d92c8",
@@ -32605,7 +32749,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "09be9ad7ea30",
@@ -32621,7 +32766,8 @@
    "requirements": [
     "শিক্ষাগত যোগ্যতা: BBA/MBA completed from a recognized university.",
     "অভিজ্ঞতা: Minimum 3–5 years of relevant experience in Marketing."
-   ]
+   ],
+   "dl_tried": true
   },
   {
    "id": "75209710c82e",
@@ -32636,7 +32782,8 @@
    "info_tried": true,
    "requirements": [
     "বয়স: Maximum 38 Years"
-   ]
+   ],
+   "dl_tried": true
   },
   {
    "id": "04975bd0d390",
@@ -32648,7 +32795,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "df1688090862",
@@ -32658,13 +32806,14 @@
    "type": "private",
    "title_bn": "নির্বাহী পরিচালক পদে নিয়োগ",
    "category": "অন্যান্য",
-   "deadline": "",
+   "deadline": "2026-12-24",
    "first_seen": "2026-12-13T19:07:18+06:00",
    "info_tried": true,
    "requirements": [
     "শিক্ষাগত যোগ্যতা: Postgraduate degree or higher qualification in any discipline from a recognized university.",
     "বয়স: 45–60 years"
-   ]
+   ],
+   "dl_tried": true
   },
   {
    "id": "744e6485cbb4",
@@ -32679,7 +32828,8 @@
    "info_tried": true,
    "requirements": [
     "শিক্ষাগত যোগ্যতা: Master’s degree in any discipline. Preference will be given to candidates with an IT, MIS or related academic background."
-   ]
+   ],
+   "dl_tried": true
   },
   {
    "id": "a21c266b6032",
@@ -32691,7 +32841,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "d02a4529c882",
@@ -32703,7 +32854,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "25528f68125e",
@@ -32715,7 +32867,8 @@
    "category": "আইটি",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "6619d8ef57a4",
@@ -32727,7 +32880,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "222c0da22b9a",
@@ -32739,7 +32893,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "db31d664a92c",
@@ -32751,7 +32906,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "de8e6f60c39e",
@@ -32763,7 +32919,8 @@
    "category": "প্রকৌশل",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "7e7f738f8800",
@@ -32775,7 +32932,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "364bbed2577c",
@@ -32787,7 +32945,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "b9d631467213",
@@ -32799,7 +32958,8 @@
    "category": "এনজিও",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "97c6af3549bd",
@@ -32811,7 +32971,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "b478873738ba",
@@ -32823,7 +32984,8 @@
    "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "b2b78450397f",
@@ -32835,7 +32997,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "cb203a716f92",
@@ -32847,7 +33010,8 @@
    "category": "আইটি",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "580efec1b9f9",
@@ -32859,7 +33023,8 @@
    "category": "এনজিও",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "b42b2e90ebcd",
@@ -32871,7 +33036,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "021f054ca73f",
@@ -32883,7 +33049,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "74fd5a4038b3",
@@ -32895,7 +33062,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "410d6d76586f",
@@ -32907,7 +33075,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "ad0c41864884",
@@ -32919,7 +33088,8 @@
    "category": "এনজিও",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "8ea6c35c8e48",
@@ -32931,7 +33101,8 @@
    "category": "প্রকৌশল",
    "deadline": "",
    "first_seen": "2026-12-13T19:07:18+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "6dd952edf7a6",
@@ -32943,7 +33114,8 @@
    "category": "সরকারি",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "58c9b26faadd",
@@ -32955,7 +33127,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "8839dc35cb82",
@@ -32967,7 +33140,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "d0b2b909874a",
@@ -32979,7 +33153,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "cd1673ee7bbc",
@@ -32991,7 +33166,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "b5248d505acf",
@@ -33003,7 +33179,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "1844a16495d7",
@@ -33015,7 +33192,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "bc035e900860",
@@ -33027,7 +33205,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "cbf8ba9c7993",
@@ -33039,7 +33218,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "eb0943a93e53",
@@ -33051,7 +33231,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "d54bb6058aa7",
@@ -33063,7 +33244,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "d9618ac784c2",
@@ -33075,7 +33257,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "7bbd5c7093b1",
@@ -33087,7 +33270,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "9b0f5144f10b",
@@ -33099,7 +33283,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "e8f736979d1f",
@@ -33111,7 +33296,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "56618c475e3b",
@@ -33123,7 +33309,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "882fabcfd378",
@@ -33135,7 +33322,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "62bb3a4ee72c",
@@ -33147,7 +33335,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "3c7d87f5eb89",
@@ -33159,7 +33348,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "2420c1b108f7",
@@ -33171,7 +33361,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "dea2d8fcf2ca",
@@ -33183,7 +33374,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "27941d78348e",
@@ -33195,7 +33387,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "7f77e00978d8",
@@ -33207,7 +33400,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "19643335f452",
@@ -33219,7 +33413,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "b834b6688d0d",
@@ -33231,7 +33426,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "484ebbc2e83d",
@@ -33243,7 +33439,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "9c4355700d2f",
@@ -33255,7 +33452,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "66a5f5dfa101",
@@ -33267,7 +33465,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "b38a1d3a284a",
@@ -33279,7 +33478,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "f3731d2f6c0f",
@@ -33291,7 +33491,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "8e6c9441e256",
@@ -33303,7 +33504,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "dae285c6dd44",
@@ -33315,7 +33517,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "a8ff709380e9",
@@ -33327,7 +33530,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "f838ad3ec578",
@@ -33339,7 +33543,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "69c9a7d6dee3",
@@ -33351,7 +33556,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "3c044ce00fe6",
@@ -33363,7 +33569,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "79a63daaf3ab",
@@ -33375,7 +33582,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "df0757f0c5b3",
@@ -33387,7 +33595,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "9908cbcb6e24",
@@ -33399,7 +33608,8 @@
    "category": "আইটি",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "03994c450e88",
@@ -33410,7 +33620,8 @@
    "title_bn": "বম্বে সুইটসের নিয়োগ বিজ্ঞপ্তি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-13T16:24:20+06:00"
+   "first_seen": "2026-12-13T16:24:20+06:00",
+   "dl_tried": true
   },
   {
    "id": "bc38144ff8d3",
@@ -33421,7 +33632,8 @@
    "title_bn": "আইপিডিসি ফাইন্যান্সে জনবল নিয়োগ",
    "category": "ব্যাংক",
    "deadline": "",
-   "first_seen": "2026-12-13T16:24:20+06:00"
+   "first_seen": "2026-12-13T16:24:20+06:00",
+   "dl_tried": true
   },
   {
    "id": "975e4e02ca76",
@@ -33432,7 +33644,8 @@
    "title_bn": "ইস্টার্ন ব্যাংকে নিয়োগ",
    "category": "ব্যাংক",
    "deadline": "",
-   "first_seen": "2026-12-13T16:24:20+06:00"
+   "first_seen": "2026-12-13T16:24:20+06:00",
+   "dl_tried": true
   },
   {
    "id": "814729649d46",
@@ -33443,7 +33656,8 @@
    "title_bn": "মেঘনা গ্রুপে চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-13T16:24:20+06:00"
+   "first_seen": "2026-12-13T16:24:20+06:00",
+   "dl_tried": true
   },
   {
    "id": "92e028427b83",
@@ -33454,7 +33668,8 @@
    "title_bn": "লাজ ফার্মায় চাকরি",
    "category": "স্বাস্থ্য",
    "deadline": "",
-   "first_seen": "2026-12-13T16:24:20+06:00"
+   "first_seen": "2026-12-13T16:24:20+06:00",
+   "dl_tried": true
   },
   {
    "id": "d96dde81a83f",
@@ -33465,7 +33680,8 @@
    "title_bn": "র‌্যাংগস মটরসে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-13T16:24:20+06:00"
+   "first_seen": "2026-12-13T16:24:20+06:00",
+   "dl_tried": true
   },
   {
    "id": "6596a8cfa1ae",
@@ -33475,12 +33691,13 @@
    "type": "private",
    "title_bn": "কমিউনিটি ফ্যাসিলিটেটর পদে চাকরি",
    "category": "এনজিও",
-   "deadline": "",
+   "deadline": "2026-12-20",
    "first_seen": "2026-12-13T16:24:20+06:00",
    "info_tried": true,
    "requirements": [
     "শিক্ষাগত যোগ্যতা: Minimum bachelor’s degree in social science, Sociology, Social Work, Development Studies, Communication, Public Health, or relevant discipline."
-   ]
+   ],
+   "dl_tried": true
   },
   {
    "id": "c1daee4f0022",
@@ -33490,12 +33707,13 @@
    "type": "private",
    "title_bn": "কমিউনিটি ফ্যাসিলিটেটর পদে চাকরি",
    "category": "এনজিও",
-   "deadline": "",
+   "deadline": "2026-12-20",
    "first_seen": "2026-12-13T16:24:20+06:00",
    "info_tried": true,
    "requirements": [
     "শিক্ষাগত যোগ্যতা: Minimum bachelor’s degree in social science, Sociology, Social Work, Development Studies, Communication, Public Health, or relevant discipline."
-   ]
+   ],
+   "dl_tried": true
   },
   {
    "id": "0761493c039e",
@@ -33510,7 +33728,8 @@
    "info_tried": true,
    "requirements": [
     "অভিজ্ঞতা: 5–8 years of relevant experience in industrial maintenance."
-   ]
+   ],
+   "dl_tried": true
   },
   {
    "id": "cc397b062efd",
@@ -33522,7 +33741,8 @@
    "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "3bf3d42db937",
@@ -33538,7 +33758,8 @@
    "requirements": [
     "পদসংখ্যা: 02",
     "শিক্ষাগত যোগ্যতা: Bachelor/Honors"
-   ]
+   ],
+   "dl_tried": true
   },
   {
    "id": "6fcbaf4f4cea",
@@ -33550,7 +33771,8 @@
    "category": "ব্যাংক",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "2c9961e0afc6",
@@ -33562,7 +33784,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "2eec2fecbb45",
@@ -33574,7 +33797,8 @@
    "category": "আইটি",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "681f46051031",
@@ -33586,7 +33810,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "420dc5447aa6",
@@ -33598,7 +33823,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "4f7444da7949",
@@ -33610,7 +33836,8 @@
    "category": "এনজিও",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "7532c83ba423",
@@ -33622,7 +33849,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "bfe96fc18000",
@@ -33634,7 +33862,8 @@
    "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-13T16:24:20+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "b937330276a7",
@@ -33645,7 +33874,8 @@
    "title_bn": "বিভাগীয় কমিশনারের কার্যালয়ে নিয়োগ বিজ্ঞপ্তি",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-13T13:52:22+06:00"
+   "first_seen": "2026-12-13T13:52:22+06:00",
+   "dl_tried": true
   },
   {
    "id": "952f14df724b",
@@ -33656,7 +33886,8 @@
    "title_bn": "ব্যাংক এশিয়ায় জনবল নিয়োগ বিজ্ঞপ্তি",
    "category": "ব্যাংক",
    "deadline": "",
-   "first_seen": "2026-12-13T13:52:22+06:00"
+   "first_seen": "2026-12-13T13:52:22+06:00",
+   "dl_tried": true
   },
   {
    "id": "5e7075c5644b",
@@ -33667,7 +33898,8 @@
    "title_bn": "মেঘনা গ্রুপে অফিসার নিয়োগ বিজ্ঞপ্তি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-13T13:52:22+06:00"
+   "first_seen": "2026-12-13T13:52:22+06:00",
+   "dl_tried": true
   },
   {
    "id": "7c1810eb16ae",
@@ -33678,7 +33910,8 @@
    "title_bn": "আইপিডিসি ফাইন্যান্সে কর্মী নিয়োগ বিজ্ঞপ্তি",
    "category": "ব্যাংক",
    "deadline": "",
-   "first_seen": "2026-12-13T13:52:22+06:00"
+   "first_seen": "2026-12-13T13:52:22+06:00",
+   "dl_tried": true
   },
   {
    "id": "83b18f6a2e1d",
@@ -33689,7 +33922,8 @@
    "title_bn": "মেঘনা গ্রুপে নিয়োগ বিজ্ঞপ্তি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-13T13:52:22+06:00"
+   "first_seen": "2026-12-13T13:52:22+06:00",
+   "dl_tried": true
   },
   {
    "id": "f70fb4ccb81a",
@@ -33700,7 +33934,8 @@
    "title_bn": "সিঙ্গার বাংলাদেশে নিয়োগ বিজ্ঞপ্তি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-13T13:52:22+06:00"
+   "first_seen": "2026-12-13T13:52:22+06:00",
+   "dl_tried": true
   },
   {
    "id": "086a0207fbf3",
@@ -33711,7 +33946,8 @@
    "title_bn": "ওয়ালটনে নতুন নিয়োগ বিজ্ঞপ্তি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-13T13:52:22+06:00"
+   "first_seen": "2026-12-13T13:52:22+06:00",
+   "dl_tried": true
   },
   {
    "id": "e13ce68aee9e",
@@ -33727,7 +33963,8 @@
    "requirements": [
     "শিক্ষাগত যোগ্যতা: BBA/MBA in Accounting or Finance from a reputed public or private university.",
     "অভিজ্ঞতা: Minimum 5–7 years of relevant experience in Internal Audit, preferably in the pharmaceutical or manufacturing industry."
-   ]
+   ],
+   "dl_tried": true
   },
   {
    "id": "11154c415959",
@@ -33743,7 +33980,8 @@
    "requirements": [
     "শিক্ষাগত যোগ্যতা: BBA/MBA in Accounting or Finance from a reputed public or private university.",
     "অভিজ্ঞতা: Minimum 3–5 years of relevant experience in Internal Audit, preferably in the pharmaceutical or manufacturing industry."
-   ]
+   ],
+   "dl_tried": true
   },
   {
    "id": "4a6d7d8c1fe0",
@@ -33759,7 +33997,8 @@
    "requirements": [
     "শিক্ষাগত যোগ্যতা: Bachelor`s/Equivalent degree in any field.",
     "অভিজ্ঞতা: Minimum 6 months"
-   ]
+   ],
+   "dl_tried": true
   },
   {
    "id": "a38ae559c7cc",
@@ -33771,7 +34010,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T13:52:22+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "ca288b40098c",
@@ -33783,7 +34023,8 @@
    "category": "প্রকৌশল",
    "deadline": "",
    "first_seen": "2026-12-13T13:52:22+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "200b9bdc1d61",
@@ -33795,7 +34036,8 @@
    "category": "আইটি",
    "deadline": "",
    "first_seen": "2026-12-13T13:52:22+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "0345796ad5fe",
@@ -33807,7 +34049,8 @@
    "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-13T13:52:22+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "8abd8b66b273",
@@ -33819,7 +34062,8 @@
    "category": "স্বাস্থ্য",
    "deadline": "",
    "first_seen": "2026-12-13T13:52:22+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "ca333dd2b009",
@@ -33831,7 +34075,8 @@
    "category": "এনজিও",
    "deadline": "",
    "first_seen": "2026-12-13T13:52:22+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "66e9dc16528d",
@@ -33843,7 +34088,8 @@
    "category": "এনজিও",
    "deadline": "",
    "first_seen": "2026-12-13T13:52:22+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "2be864acdd98",
@@ -33855,7 +34101,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T13:52:22+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "c640437ef1ce",
@@ -33867,7 +34114,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T13:52:22+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "dae3ada39369",
@@ -33879,7 +34127,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T13:52:22+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "99749db26676",
@@ -33895,7 +34144,8 @@
    "requirements": [
     "শিক্ষাগত যোগ্যতা: বি.এসসি. ইঞ্জিনিয়ারিং (ME) / স্নাতক ডিগ্রি",
     "অভিজ্ঞতা: ৫ থেকে ১০ বছর"
-   ]
+   ],
+   "dl_tried": true
   },
   {
    "id": "65a9a8ca0b50",
@@ -33911,7 +34161,8 @@
    "requirements": [
     "শিক্ষাগত যোগ্যতা: বি.ফার্ম / এম.ফার্ম (ফার্মেসি) / এমবিবিএস / বিডিএস / স্নাতক / স্নাতকোত্তর",
     "অভিজ্ঞতা: ৩ থেকে ৭ বছরের অভিজ্ঞতা (ফার্মাসিউটিক্যাল বা মেডিসিন কোম্পানিতে কাজের অভিজ্ঞতা আবশ্যক)"
-   ]
+   ],
+   "dl_tried": true
   },
   {
    "id": "9d668c44d687",
@@ -33927,7 +34178,8 @@
    "requirements": [
     "শিক্ষাগত যোগ্যতা: কৃষি / ভেটেরিনারি / মৎস্য স্নাতক / স্নাতক / স্নাতকোত্তর",
     "অভিজ্ঞতা: ১ থেকে ৩ বছরের অভিজ্ঞতা। ফার্মাসিউটিক্যালস বা মেডিসিন কোম্পানিতে কাজের অভিজ্ঞতা থাকতে হবে।"
-   ]
+   ],
+   "dl_tried": true
   },
   {
    "id": "c0e98da4e426",
@@ -33938,7 +34190,8 @@
    "title_bn": "আইপিডিসি ফাইন্যান্সে চাকরি",
    "category": "ব্যাংক",
    "deadline": "",
-   "first_seen": "2026-12-13T10:45:33+06:00"
+   "first_seen": "2026-12-13T10:45:33+06:00",
+   "dl_tried": true
   },
   {
    "id": "b269f533bfc4",
@@ -33949,7 +34202,8 @@
    "title_bn": "দুদকে ১৫৯ পদে নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-13T10:45:33+06:00"
+   "first_seen": "2026-12-13T10:45:33+06:00",
+   "dl_tried": true
   },
   {
    "id": "380aaaada70d",
@@ -33960,7 +34214,8 @@
    "title_bn": "সাধারণ বিমা করপোরেশনে বড় নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-13T10:45:33+06:00"
+   "first_seen": "2026-12-13T10:45:33+06:00",
+   "dl_tried": true
   },
   {
    "id": "1fd157713c7b",
@@ -33971,7 +34226,8 @@
    "title_bn": "ইস্টার্ন ব্যাংকে চাকরি",
    "category": "ব্যাংক",
    "deadline": "",
-   "first_seen": "2026-12-13T10:45:33+06:00"
+   "first_seen": "2026-12-13T10:45:33+06:00",
+   "dl_tried": true
   },
   {
    "id": "fa7d8e3088b9",
@@ -33982,7 +34238,8 @@
    "title_bn": "ভূমি মন্ত্রণালয়ে নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-13T10:45:33+06:00"
+   "first_seen": "2026-12-13T10:45:33+06:00",
+   "dl_tried": true
   },
   {
    "id": "94e754735758",
@@ -33993,7 +34250,8 @@
    "title_bn": "এসএসসি পাশে ঢাকায় চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-13T10:45:33+06:00"
+   "first_seen": "2026-12-13T10:45:33+06:00",
+   "dl_tried": true
   },
   {
    "id": "31ed83d88dc0",
@@ -34004,7 +34262,8 @@
    "title_bn": "ব্র্যাকে নিয়োগ",
    "category": "এনজিও",
    "deadline": "",
-   "first_seen": "2026-12-13T10:45:33+06:00"
+   "first_seen": "2026-12-13T10:45:33+06:00",
+   "dl_tried": true
   },
   {
    "id": "fcc589b81810",
@@ -34015,7 +34274,8 @@
    "title_bn": "অভিজ্ঞতা ছাড়াই ব্যাংকে চাকরি",
    "category": "ব্যাংক",
    "deadline": "",
-   "first_seen": "2026-12-13T10:45:33+06:00"
+   "first_seen": "2026-12-13T10:45:33+06:00",
+   "dl_tried": true
   },
   {
    "id": "46cf83794e16",
@@ -34027,7 +34287,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T10:45:33+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "c46fe29d09c6",
@@ -34039,7 +34300,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T10:45:33+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "da05f29a0ddb",
@@ -34056,7 +34318,8 @@
     "পদসংখ্যা: বেতনস্কেল ও গ্রেড",
     "শিক্ষাগত যোগ্যতা: ৮ম শ্রেণি ও এইচএসসি পাস",
     "অভিজ্ঞতা: (গ) কম্পিউটারে অভিজ্ঞতাসম্পন্ন প্রার্থীদের প্রাধান্য দেয়া হবে।"
-   ]
+   ],
+   "dl_tried": true
   },
   {
    "id": "d92b46e79506",
@@ -34072,7 +34335,8 @@
    "requirements": [
     "শিক্ষাগত যোগ্যতা: ৮ম শ্রেণি, এসএসসি, এইচএসসি, ডিপ্লোমা, স্নাতক ও স্নাতকোত্তর পাস",
     "অভিজ্ঞতা: অন্যূন ৩ (তিন) বৎসরের বাস্তব কর্ম অভিজ্ঞতা।"
-   ]
+   ],
+   "dl_tried": true
   },
   {
    "id": "9ec6fe30179c",
@@ -34083,7 +34347,8 @@
    "title_bn": "আগোরায় অফিসার পদে নিয়োগ বিজ্ঞপ্তি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-13T07:30:53+06:00"
+   "first_seen": "2026-12-13T07:30:53+06:00",
+   "dl_tried": true
   },
   {
    "id": "c10eea5c626c",
@@ -34095,7 +34360,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T04:02:24+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "b51215d6e414",
@@ -34107,7 +34373,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T04:02:24+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "ac4d778038b3",
@@ -34119,7 +34386,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T04:02:24+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "f812fdfd2121",
@@ -34131,7 +34399,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T04:02:24+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "a5124f249b7f",
@@ -34143,7 +34412,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T04:02:24+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "1a4bcd5891fa",
@@ -34155,7 +34425,8 @@
    "category": "আইটি",
    "deadline": "",
    "first_seen": "2026-12-13T04:02:24+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "fa4bfc12dd51",
@@ -34167,7 +34438,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T04:02:24+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "080b881b4050",
@@ -34179,7 +34451,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T04:02:24+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "534b07828507",
@@ -34191,7 +34464,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T04:02:24+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "9403c442fb11",
@@ -34201,14 +34475,15 @@
    "type": "private",
    "title_bn": "একাউন্টস অফিসার পদে নিয়োগ - এসএমসি ল্যাবস",
    "category": "অন্যান্য",
-   "deadline": "",
+   "deadline": "2026-12-30",
    "first_seen": "2026-12-13T01:00:09+06:00",
    "info_tried": true,
    "company": "SMC Labs BD Limited",
    "requirements": [
     "পদসংখ্যা: 1",
     "শিক্ষাগত যোগ্যতা: Bachelor's degree in Accounting, Finance, or a related discipline."
-   ]
+   ],
+   "dl_tried": true
   },
   {
    "id": "0c962b882b48",
@@ -34219,7 +34494,8 @@
    "title_bn": "পলমল গ্রুপে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-13T01:00:09+06:00"
+   "first_seen": "2026-12-13T01:00:09+06:00",
+   "dl_tried": true
   },
   {
    "id": "e0881784a3cc",
@@ -34231,7 +34507,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "471f1873355d",
@@ -34243,7 +34520,8 @@
    "category": "প্রকৌশল",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "fd2822ebb545",
@@ -34255,7 +34533,8 @@
    "category": "আইটি",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "24c3d3f0ccb2",
@@ -34267,7 +34546,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "2554a88ec6fb",
@@ -34279,7 +34559,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "a698e9fdef3b",
@@ -34291,7 +34572,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "893488df713a",
@@ -34303,7 +34585,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "b228c4ddd7a4",
@@ -34315,7 +34598,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "149d417116f0",
@@ -34327,7 +34611,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "7f1858d19eea",
@@ -34339,7 +34624,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "ba386d78d7e4",
@@ -34351,7 +34637,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "f4dbff69d56d",
@@ -34363,7 +34650,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "eb71809a6c9d",
@@ -34375,7 +34663,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "e232640e6116",
@@ -34387,7 +34676,8 @@
    "category": "আইটি",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "0c62cdb6f81a",
@@ -34399,7 +34689,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "a588cdc09d3e",
@@ -34411,7 +34702,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "a6a266f82b9b",
@@ -34423,7 +34715,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "7a3e4ad33231",
@@ -34435,7 +34728,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "43c0f70ba673",
@@ -34447,7 +34741,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-13T01:00:09+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "08e46ab9e32f",
@@ -34458,7 +34753,8 @@
    "title_bn": "ইস্টার্ন ব্যাংકમાં চাকরির সুযোগ",
    "category": "ব্যাংক",
    "deadline": "",
-   "first_seen": "2026-12-12T21:58:03+06:00"
+   "first_seen": "2026-12-12T21:58:03+06:00",
+   "dl_tried": true
   },
   {
    "id": "246c4dbab2e9",
@@ -34469,7 +34765,8 @@
    "title_bn": "লালমনিরহাট পুলিশ সুপার কার্যালয়ে নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-12T21:58:03+06:00"
+   "first_seen": "2026-12-12T21:58:03+06:00",
+   "dl_tried": true
   },
   {
    "id": "13a6dfb0e758",
@@ -34480,7 +34777,8 @@
    "title_bn": "পুলিশ সুপারের কার্যালয়ে নিয়োগ বিজ্ঞপ্তি",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-12T21:58:03+06:00"
+   "first_seen": "2026-12-12T21:58:03+06:00",
+   "dl_tried": true
   },
   {
    "id": "dd1c437e0ac7",
@@ -34491,7 +34789,8 @@
    "title_bn": "বিসিপিএসের নিয়োগ বিজ্ঞপ্তি",
    "category": "স্বাস্থ্য",
    "deadline": "",
-   "first_seen": "2026-12-12T21:58:03+06:00"
+   "first_seen": "2026-12-12T21:58:03+06:00",
+   "dl_tried": true
   },
   {
    "id": "b0db1a48b8f1",
@@ -34502,7 +34801,8 @@
    "title_bn": "সরকারি চাকরির সুযোগ, এসএসসি পাসে আবেদন",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-12T21:58:03+06:00"
+   "first_seen": "2026-12-12T21:58:03+06:00",
+   "dl_tried": true
   },
   {
    "id": "4c9a5b57bacf",
@@ -34513,7 +34813,8 @@
    "title_bn": "জগন্নাথ বিশ্ববিদ্যালয়ে শিক্ষক নিয়োগ",
    "category": "শিক্ষা",
    "deadline": "",
-   "first_seen": "2026-12-12T21:58:03+06:00"
+   "first_seen": "2026-12-12T21:58:03+06:00",
+   "dl_tried": true
   },
   {
    "id": "53117b0886d5",
@@ -34525,7 +34826,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-12T21:58:03+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "d97167291541",
@@ -34537,7 +34839,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-12T21:58:03+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "99f88fd76393",
@@ -34549,7 +34852,8 @@
    "category": "আইটি",
    "deadline": "",
    "first_seen": "2026-12-12T21:58:03+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "96da10877bd6",
@@ -34561,7 +34865,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-12T21:58:03+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "8c2c503dd0ad",
@@ -34573,7 +34878,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-12T21:58:03+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "3fcf0f6d6802",
@@ -34585,7 +34891,8 @@
    "category": "শিক্ষা",
    "deadline": "",
    "first_seen": "2026-12-12T21:58:03+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "83ce0cea5119",
@@ -34597,7 +34904,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-12T19:04:47+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "6eac2b2916b6",
@@ -34609,7 +34917,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-12T19:04:47+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "c13706ef1370",
@@ -34621,7 +34930,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-12T19:04:47+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "7ca9dc5eb88e",
@@ -34633,7 +34943,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-12T19:04:47+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "b5f6d9749a68",
@@ -34645,7 +34956,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-12T19:04:47+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "bcd97ac78138",
@@ -34657,7 +34969,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-12T19:04:47+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "9f955da58536",
@@ -34669,7 +34982,8 @@
    "category": "সরকারি",
    "deadline": "",
    "first_seen": "2026-12-12T19:04:47+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "660912054ea9",
@@ -34681,7 +34995,8 @@
    "category": "অন্যান্য",
    "deadline": "",
    "first_seen": "2026-12-12T19:04:47+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "6f41719b67ce",
@@ -34693,7 +35008,8 @@
    "category": "সরকারি",
    "deadline": "",
    "first_seen": "2026-12-12T19:04:47+06:00",
-   "info_tried": true
+   "info_tried": true,
+   "dl_tried": true
   },
   {
    "id": "c598ab534e5b",
@@ -36971,7 +37287,8 @@
    "title_bn": "অফিস অ্যাসিস্ট্যান্ট পদে নিয়োগ বিজ্ঞপ্তি",
    "category": "শিক্ষা",
    "deadline": "",
-   "first_seen": "2026-12-11T04:14:28+06:00"
+   "first_seen": "2026-12-11T04:14:28+06:00",
+   "info_tried": true
   },
   {
    "id": "6c373d0ff9a7",
@@ -36982,7 +37299,8 @@
    "title_bn": "ই-কমার্স সাপোর্ট স্টাফ পদে নিয়োগ বিজ্ঞপ্তি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T04:14:28+06:00"
+   "first_seen": "2026-12-11T04:14:28+06:00",
+   "info_tried": true
   },
   {
    "id": "9cd33e381895",
@@ -36993,7 +37311,8 @@
    "title_bn": "এক্সটেরিয়র থ্রিডি ভিজ্যুয়ালাইজার পদে নিয়োগ বিজ্ঞপ্তি",
    "category": "প্রকৌশল",
    "deadline": "",
-   "first_seen": "2026-12-11T04:14:28+06:00"
+   "first_seen": "2026-12-11T04:14:28+06:00",
+   "info_tried": true
   },
   {
    "id": "ca156e59ef2f",
@@ -37004,7 +37323,8 @@
    "title_bn": "ইন্টেরিয়র থ্রিডি ভিজ্যুয়ালাইজার পদে নিয়োগ বিজ্ঞপ্তি",
    "category": "প্রকৌশল",
    "deadline": "",
-   "first_seen": "2026-12-11T04:14:28+06:00"
+   "first_seen": "2026-12-11T04:14:28+06:00",
+   "info_tried": true
   },
   {
    "id": "d46d59de1cca",
@@ -37015,7 +37335,8 @@
    "title_bn": "অফিসার, প্রশাসন ও নিরাপত্তা পদে নিয়োগ বিজ্ঞপ্তি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T04:14:28+06:00"
+   "first_seen": "2026-12-11T04:14:28+06:00",
+   "info_tried": true
   },
   {
    "id": "4d01bc9ef66b",
@@ -37026,7 +37347,8 @@
    "title_bn": "পোস্টম্যান নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "d5dc551912f4",
@@ -37037,7 +37359,8 @@
    "title_bn": "মেইল গার্ড নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "0d836736cd19",
@@ -37048,7 +37371,8 @@
    "title_bn": "স্ট্যাম্প ভেন্ডর নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "24a2145f536f",
@@ -37059,7 +37383,8 @@
    "title_bn": "প্যাকার নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "43a714a553e9",
@@ -37070,7 +37395,8 @@
    "title_bn": "মেইল ক্যারিয়ার নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "9c385a127597",
@@ -37081,7 +37407,8 @@
    "title_bn": "প্যাকার কাম মেইল ক্যারিয়ার নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "52340b5db158",
@@ -37092,7 +37419,8 @@
    "title_bn": "অফিস সহায়ক নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "f6c21ec4cb07",
@@ -37103,7 +37431,8 @@
    "title_bn": "কুক বা অ্যাটেনডেন্ট নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "eab83de24e65",
@@ -37114,7 +37443,8 @@
    "title_bn": "পরিচ্ছন্নতাকর্মী নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "104007961bee",
@@ -37125,7 +37455,8 @@
    "title_bn": "রানার নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "c5108a4d5293",
@@ -37136,7 +37467,8 @@
    "title_bn": "নিরাপত্তা প্রহরী নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "614aed2185a7",
@@ -37147,7 +37479,8 @@
    "title_bn": "স্টেনোগ্রাফার কাম কম্পিউটার অপারেটর নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "1d505b0f373d",
@@ -37158,7 +37491,8 @@
    "title_bn": "আপার ডিভিশন অ্যাসিস্ট্যান্ট নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "59f75fba74b4",
@@ -37169,7 +37503,8 @@
    "title_bn": "ক্যাশিয়ার নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "4dccb3477049",
@@ -37180,7 +37515,8 @@
    "title_bn": "পোস্টাল অপারেটর নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "6593a1a935cb",
@@ -37191,7 +37527,8 @@
    "title_bn": "মেইল অপারেটর নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "684bf1c8762a",
@@ -37202,7 +37539,8 @@
    "title_bn": "ড্রাইভার নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "1001feba79ba",
@@ -37213,7 +37551,8 @@
    "title_bn": "কম্পিউটার টাইপিস্ট নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "17582b178066",
@@ -37224,7 +37563,8 @@
    "title_bn": "অফিস অ্যাসিস্ট্যান্ট কাম কম্পিউটার টাইপিস্ট নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "ccebcadc3c07",
@@ -37246,7 +37586,8 @@
    "title_bn": "সিনিয়র কারি ও মুঘলাই গ্রেভি শেফ পদে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "60b0f6e2f50f",
@@ -37257,7 +37598,8 @@
    "title_bn": "মাস্টার তান্দুর ও কাবাব স্পেশালিস্ট পদে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "c1badd0b67cc",
@@ -37268,7 +37610,8 @@
    "title_bn": "সার্বক্ষণিক আবাসিক মেডিকেল অফিসার পদে নিয়োগ",
    "category": "স্বাস্থ্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "121c0840e6a2",
@@ -37279,7 +37622,8 @@
    "title_bn": "স্টোর ম্যানেজার পদে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "329145b415ea",
@@ -37290,7 +37634,8 @@
    "title_bn": "স্টোরকিপার পদে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "edacdbe7075f",
@@ -37301,7 +37646,8 @@
    "title_bn": "হেড শেফ পদে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "d7194aec58bf",
@@ -37312,7 +37658,8 @@
    "title_bn": "ড্রাইভার পদে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "89c946c766be",
@@ -37323,7 +37670,8 @@
    "title_bn": "শিক্ষক / সহকারী শিক্ষক পদে নিয়োগ",
    "category": "শিক্ষা",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "6db01860692a",
@@ -37334,7 +37682,8 @@
    "title_bn": "শেফ দে পার্টি পদে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-11T01:14:52+06:00"
+   "first_seen": "2026-12-11T01:14:52+06:00",
+   "info_tried": true
   },
   {
    "id": "4a556bb38920",
@@ -37345,7 +37694,12 @@
    "title_bn": "নড়াইল জেলা প্রশাসকের কার্যালয়ে ৩৫ পদে নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true,
+   "requirements": [
+    "পদসংখ্যা: বেতনস্কেল ও গ্রেড",
+    "শিক্ষাগত যোগ্যতা: এসএসসি ও এইচএসসি পাস"
+   ]
   },
   {
    "id": "4b982e417272",
@@ -37400,7 +37754,8 @@
    "title_bn": "স্বাস্থ্য প্রকৌশল অধিদপ্তর নিয়োগ বিজ্ঞপ্তি",
    "category": "স্বাস্থ্য",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "a760e933bc5d",
@@ -37411,7 +37766,8 @@
    "title_bn": "কম্পিউটার অপারেটর পদে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "a86633908094",
@@ -37422,7 +37778,8 @@
    "title_bn": "স্টেনোগ্রাফার কাম কম্পিউটার অপারেটর নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "3b8c63439203",
@@ -37433,7 +37790,8 @@
    "title_bn": "আপার ডিভিশন অ্যাসিস্ট্যান্ট পদে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "395d8d628418",
@@ -37444,7 +37802,8 @@
    "title_bn": "অফিস অ্যাসিস্ট্যান্ট কাম কম্পিউটার টাইপিস্ট",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "33da9d3becbb",
@@ -37455,7 +37814,8 @@
    "title_bn": "কার ড্রাইভার",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "3cabf2e4d938",
@@ -37466,7 +37826,8 @@
    "title_bn": "অফিস সহায়ক",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "5ee356f308f9",
@@ -37477,7 +37838,8 @@
    "title_bn": "সহকারী গ্রেইনিং মেশিন ম্যান",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "ab475274fd0c",
@@ -37488,7 +37850,8 @@
    "title_bn": "পোস্টাল অপারেটর",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "696a4be0eb2a",
@@ -37499,7 +37862,8 @@
    "title_bn": "সহকারী প্লেট মেকার",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "5bdff90da4d8",
@@ -37510,7 +37874,8 @@
    "title_bn": "কম্পোজিটর",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "768719816138",
@@ -37521,7 +37886,8 @@
    "title_bn": "সহকারী ফটো কম্পোজিটর",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "1a8d6a13fec9",
@@ -37532,7 +37898,8 @@
    "title_bn": "চেকার",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "f961eb066ce1",
@@ -37554,7 +37921,8 @@
    "title_bn": "সাইকোলজিক্যাল কাউন্সেলর",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "4a3b4321f602",
@@ -37565,7 +37933,8 @@
    "title_bn": "কাঠমিস্ত্রি পদে চাকরি - মীরপুর সিরামিকস",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "db43014ba643",
@@ -37576,7 +37945,8 @@
    "title_bn": "প্রজেক্ট প্ল্যানার পদে চাকরি - সুইকো ডেনমার্ক",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "0e599c81dae1",
@@ -37587,7 +37957,8 @@
    "title_bn": "সফটওয়্যার ইঞ্জিনিয়ার পদে চাকরি - ডাটাভ্যানস্টেড বিডি",
    "category": "আইটি",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "ee8955b9d24d",
@@ -37598,7 +37969,8 @@
    "title_bn": "ফিল্ড অ্যাসিস্ট্যান্ট পদে চাকরি - পাওয়ার প্ল্যান্ট",
    "category": "প্রকৌশল",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "0265b5cdb62d",
@@ -37609,7 +37981,8 @@
    "title_bn": "মেকানিক্যাল টেকনিশিয়ান পদে চাকরি - পাওয়ার প্ল্যান্ট",
    "category": "প্রকৌশল",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "930a23c8ff5c",
@@ -37620,7 +37993,8 @@
    "title_bn": "ইলেকট্রিক্যাল ও জিআইএস টেকনিশিয়ান পদে চাকরি - পাওয়ার প্ল্যান্ট",
    "category": "প্রকৌশল",
    "deadline": "",
-   "first_seen": "2026-12-10T22:37:06+06:00"
+   "first_seen": "2026-12-10T22:37:06+06:00",
+   "info_tried": true
   },
   {
    "id": "c101b214b5e8",
@@ -37631,7 +38005,12 @@
    "title_bn": "মাগুরা জেলা প্রশাসকের কার্যালয় নিয়োগ বিজ্ঞপ্তি",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true,
+   "requirements": [
+    "পদসংখ্যা: বেতনস্কেল ও গ্রেড",
+    "শিক্ষাগত যোগ্যতা: এসএসসি পাস"
+   ]
   },
   {
    "id": "2be43797df8b",
@@ -37642,7 +38021,12 @@
    "title_bn": "ইনস্টিটিউট অব পাবলিক ফাইন্যান্স বাংলাদেশ (IPF) নিয়োগ বিজ্ঞপ্তি",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true,
+   "requirements": [
+    "পদসংখ্যা: বেতনস্কেল ও গ্রেড",
+    "শিক্ষাগত যোগ্যতা: স্নাতক ও স্নাতকোত্তর পাস"
+   ]
   },
   {
    "id": "71d27ef6fd1d",
@@ -37653,7 +38037,12 @@
    "title_bn": "খাগড়াছড়ি জেলা প্রশাসকের কার্যালয় নিয়োগ বিজ্ঞপ্তি",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true,
+   "requirements": [
+    "পদসংখ্যা: বেতনস্কেল ও গ্রেড",
+    "শিক্ষাগত যোগ্যতা: অন্যূন দ্বিতীয় বিভাগ বা সমমানের জিপিএসহ মাধ্যমিক সার্টিফিকেট (এসএসসি)/সমমান পাস"
+   ]
   },
   {
    "id": "3f94409f484c",
@@ -37719,7 +38108,11 @@
    "title_bn": "সহকারী শিক্ষক পদে চাকরি",
    "category": "শিক্ষা",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true,
+   "requirements": [
+    "পদসংখ্যা: যোগ্যতা"
+   ]
   },
   {
    "id": "c130a68392e4",
@@ -37730,7 +38123,8 @@
    "title_bn": "ফার্মেসি ইনচার্জ পদে চাকরি",
    "category": "স্বাস্থ্য",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true
   },
   {
    "id": "b94249134d75",
@@ -37741,7 +38135,12 @@
    "title_bn": "সিনিয়র সেক্টর স্পেশালিস্ট পদে চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true,
+   "requirements": [
+    "শিক্ষাগত যোগ্যতা: BSc in Agriculture with an MSc in Soil Science, Agriculture, Horticulture, Agronomy, Agricultural Economics, or another relevant discipline from a…",
+    "অভিজ্ঞতা: 2–5 years of relevant experience in the development sector, preferably with demonstrated experience in agriculture, livelihoods, and climate…"
+   ]
   },
   {
    "id": "fd23ecdcac14",
@@ -37752,7 +38151,8 @@
    "title_bn": "মেডিকেল প্রমোশন অফিসার পদে চাকরি",
    "category": "স্বাস্থ্য",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true
   },
   {
    "id": "b9507ecc8a7f",
@@ -37763,7 +38163,13 @@
    "title_bn": "সিনিয়র এক্সিকিউটিভ পদে চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true,
+   "requirements": [
+    "শিক্ষাগত যোগ্যতা: Bachelor’s or Master’s degree in Environmental Science, Environmental Engineering, Chemical Engineering or a relevant discipline from a recognized…",
+    "অভিজ্ঞতা: Minimum 4–5 years of practical working experience in Environmental, Health & Safety (EHS) management in any export-oriented manufacturing…",
+    "বয়স: Not above 35 years."
+   ]
   },
   {
    "id": "91d4d7df07d9",
@@ -37774,7 +38180,11 @@
    "title_bn": "সহকারী পরিচালক পদে চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true,
+   "requirements": [
+    "শিক্ষাগত যোগ্যতা: Master’s Degree in Accounting, Finance, Business Administration, or a related discipline (or Master of Professional Finance - MPF) from a reputed…"
+   ]
   },
   {
    "id": "dde7c743a243",
@@ -37785,7 +38195,11 @@
    "title_bn": "সহকারী পরিচালক পদে চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true,
+   "requirements": [
+    "শিক্ষাগত যোগ্যতা: Master’s Degree in Accounting, Finance, Business Administration, or a related field from a reputed university. Professional qualifications such as CA…"
+   ]
   },
   {
    "id": "3efd4929c86a",
@@ -37796,7 +38210,8 @@
    "title_bn": "টিবি অ্যাডভাইজর",
    "category": "স্বাস্থ্য",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true
   },
   {
    "id": "41d1d24be94f",
@@ -37807,7 +38222,8 @@
    "title_bn": "মনিটরিং অ্যান্ড ইভ্যালুয়েশন অফিসার",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true
   },
   {
    "id": "a2cf971147cb",
@@ -37818,7 +38234,8 @@
    "title_bn": "ট্রেইনি ইঞ্জিনিয়ার",
    "category": "প্রকৌশল",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true
   },
   {
    "id": "973e33c2f742",
@@ -37829,7 +38246,12 @@
    "title_bn": "ভিসা প্রসেসিং এক্সিকিউটিভ অফিসার",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true,
+   "requirements": [
+    "শিক্ষাগত যোগ্যতা: Bachelor/Honors/Masters",
+    "অভিজ্ঞতা: At least 3-7 years of relevant experience in Immigration / Visa Processing / Tour Operator / Travel Agency"
+   ]
   },
   {
    "id": "77271ade7db8",
@@ -37840,7 +38262,13 @@
    "title_bn": "ই-এগ্রিকালচার বিশেষজ্ঞ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true,
+   "requirements": [
+    "পদসংখ্যা: 01",
+    "শিক্ষাগত যোগ্যতা: Bachelor’s or Master’s degree in Agriculture, Livestock/Animal Science, Agribusiness, Business Management, or a closely related field.",
+    "অভিজ্ঞতা: At least 10 years of proven experience working with an agribusiness, agriculture-related development organization, international NGO (INGO), or…"
+   ]
   },
   {
    "id": "f244b5e960a5",
@@ -37851,7 +38279,8 @@
    "title_bn": "ফিনান্সিয়াল অ্যাসোসিয়েট",
    "category": "ব্যাংক",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true
   },
   {
    "id": "6a61394a8e39",
@@ -37862,7 +38291,8 @@
    "title_bn": "সহকারী শিক্ষক",
    "category": "শিক্ষা",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true
   },
   {
    "id": "3b520db5a780",
@@ -37873,7 +38303,8 @@
    "title_bn": "ডিপ্লোমা আর্কিটেক্ট",
    "category": "প্রকৌশল",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true
   },
   {
    "id": "1e4d11bb397c",
@@ -37884,7 +38315,8 @@
    "title_bn": "অপারেশনস কোঅর্ডিনেটর",
    "category": "প্রকৌশল",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true
   },
   {
    "id": "1320488af821",
@@ -37895,7 +38327,8 @@
    "title_bn": "সিনিয়র ভিডিও এডিটর",
    "category": "আইটি",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true
   },
   {
    "id": "76b844f2cf16",
@@ -37906,7 +38339,8 @@
    "title_bn": "জুনিয়র সেলস অ্যান্ড মার্কেটিং এক্সিকিউটিভ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true
   },
   {
    "id": "f6b2a919d2aa",
@@ -37917,7 +38351,8 @@
    "title_bn": "কাস্টমার সার্ভিস এক্সিকিউটিভ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true
   },
   {
    "id": "e9846ebdb57b",
@@ -37928,7 +38363,8 @@
    "title_bn": "হোটেল অরনেটে ইলেকট্রিশিয়ান নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true
   },
   {
    "id": "559efd2000f2",
@@ -37939,7 +38375,8 @@
    "title_bn": "আনন্দবাড়ি হোলিডেজে ভিসা প্রসেসিং এক্সিকিউটিভ নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T19:37:24+06:00"
+   "first_seen": "2026-12-10T19:37:24+06:00",
+   "info_tried": true
   },
   {
    "id": "a8f8596af795",
@@ -37950,7 +38387,12 @@
    "title_bn": "ব্যাংক এশিয়া নিয়োগ বিজ্ঞপ্তি ২০২৬",
    "category": "ব্যাংক",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true,
+   "requirements": [
+    "শিক্ষাগত যোগ্যতা: স্নাতক / স্নাতকোত্তর ডিগ্রি",
+    "অভিজ্ঞতা: কমপক্ষে ৫ বছর (Banks)"
+   ]
   },
   {
    "id": "03375e8dee89",
@@ -38038,7 +38480,8 @@
    "title_bn": "এক্সিকিউটিভ (সেলস অ্যান্ড মার্কেটিং)",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "35412f4d4f7d",
@@ -38049,7 +38492,8 @@
    "title_bn": "মনিটরিং, ইভালুয়েশন, একাউন্টেবিলিটি অ্যান্ড লার্নিং (MEAL)",
    "category": "এনজিও",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "f45f55c1b1e6",
@@ -38060,7 +38504,13 @@
    "title_bn": "সিকিউরিটি ইন-চার্জ (জুনিয়র এক্সিকিউটিভ/এক্সিকিউটিভ)",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true,
+   "requirements": [
+    "পদসংখ্যা: 2",
+    "শিক্ষাগত যোগ্যতা: Bachelor’s degree in any discipline from a recognized university.",
+    "অভিজ্ঞতা: Proven past service experience in the"
+   ]
   },
   {
    "id": "6b90f044e95c",
@@ -38071,7 +38521,8 @@
    "title_bn": "সিনিয়র অফিসার / সিনিয়র এক্সিকিউটিভ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "3c9c219d2f76",
@@ -38082,7 +38533,8 @@
    "title_bn": "সহকারী শিক্ষক (ইংরেজি ভার্সন)",
    "category": "শিক্ষা",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "8fc6a771fa51",
@@ -38093,7 +38545,8 @@
    "title_bn": "ডেপুটি কো-অর্ডিনেটর (ফিল্ড)",
    "category": "এনজিও",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "19a07b9d115d",
@@ -38104,7 +38557,8 @@
    "title_bn": "অ্যাসিস্টেন্ট কো-অর্ডিনেটর",
    "category": "এনজিও",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "50f3d4c8aeea",
@@ -38115,7 +38569,8 @@
    "title_bn": "ম্যানেজার - হিউম্যান রিসোর্সেস",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "9f67b327957f",
@@ -38126,7 +38581,8 @@
    "title_bn": "জুনিয়র এক্সিকিউটিভ / এক্সিকিউটিভ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "82cd35802c4f",
@@ -38137,7 +38593,8 @@
    "title_bn": "ফ্যাক্টরি / প্রোডাকশন প্রকৌশলী",
    "category": "প্রকৌশল",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "720ebfe3d7b6",
@@ -38148,7 +38605,8 @@
    "title_bn": "সহকারী শিক্ষক (সমাজবিজ্ঞান)",
    "category": "শিক্ষা",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "2906a2deef78",
@@ -38159,7 +38617,8 @@
    "title_bn": "সু শেফ (Sous Chef)",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "e929f48b2eef",
@@ -38170,7 +38629,8 @@
    "title_bn": "সহকারী ম্যানেজার/ডেপুটি ম্যানেজার, সেলস",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "278acfbb23f8",
@@ -38181,7 +38641,8 @@
    "title_bn": "সিনিয়র / ওয়ারহাউস এক্সিকিউটিভ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "93d735b3662d",
@@ -38192,7 +38653,8 @@
    "title_bn": "ডিভিশনাল সেলস ম্যানেজার",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "0dc470add142",
@@ -38203,7 +38665,8 @@
    "title_bn": "রিজিওনাল সেলস ম্যানেজার",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "229f0a2dec0d",
@@ -38214,7 +38677,8 @@
    "title_bn": "মার্চেন্ডাইজার - নিট গার্মেন্টস",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "de8a04227484",
@@ -38225,7 +38689,8 @@
    "title_bn": "সিনিয়র প্রটেকশন অফিসার - চাইল্ড প্রটেকশন",
    "category": "এনজিও",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "5470cc79f1ba",
@@ -38236,7 +38701,8 @@
    "title_bn": "অফিস সহকারী / অফিস পিয়ন",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T16:45:04+06:00"
+   "first_seen": "2026-12-10T16:45:04+06:00",
+   "info_tried": true
   },
   {
    "id": "d48d0430ee3c",
@@ -38247,7 +38713,12 @@
    "title_bn": "বান্দরবান পুলিশ সুপারের কার্যালয়ে নিয়োগ বিজ্ঞপ্তি",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-10T13:47:12+06:00"
+   "first_seen": "2026-12-10T13:47:12+06:00",
+   "info_tried": true,
+   "requirements": [
+    "পদসংখ্যা: বেতনস্কেল ও গ্রেড",
+    "শিক্ষাগত যোগ্যতা: এসএসসি, এইচএসসি ও ফার্মেসী/কম্পাউন্ডারশীপ ডিপ্লোমা পাস"
+   ]
   },
   {
    "id": "c2147638a69d",
@@ -38379,7 +38850,8 @@
    "title_bn": "ফর্কলিফট ড্রাইভার নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T13:47:12+06:00"
+   "first_seen": "2026-12-10T13:47:12+06:00",
+   "info_tried": true
   },
   {
    "id": "60270aee6696",
@@ -38390,7 +38862,8 @@
    "title_bn": "ডেপুটি ম্যানেজার নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T13:47:12+06:00"
+   "first_seen": "2026-12-10T13:47:12+06:00",
+   "info_tried": true
   },
   {
    "id": "b089fbda4fcb",
@@ -38401,7 +38874,8 @@
    "title_bn": "কোয়ালিটি অ্যানালিস্ট নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T13:47:12+06:00"
+   "first_seen": "2026-12-10T13:47:12+06:00",
+   "info_tried": true
   },
   {
    "id": "b6f490f2e104",
@@ -38412,7 +38886,8 @@
    "title_bn": "সেলস অ্যান্ড অপারেশনস পদে এক্সিকিউটিভ নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T13:47:12+06:00"
+   "first_seen": "2026-12-10T13:47:12+06:00",
+   "info_tried": true
   },
   {
    "id": "671daffd4b6d",
@@ -38423,7 +38898,8 @@
    "title_bn": "ফর্কলিফট ড্রাইভার নিয়োগ - আকিজ বিড়ি ফ্যাক্টরী",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T13:47:12+06:00"
+   "first_seen": "2026-12-10T13:47:12+06:00",
+   "info_tried": true
   },
   {
    "id": "bef4db7cb53b",
@@ -38434,7 +38910,8 @@
    "title_bn": "সিকিউরিটি ম্যানেজার নিয়োগ - হোটেল সারিনা",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T13:47:12+06:00"
+   "first_seen": "2026-12-10T13:47:12+06:00",
+   "info_tried": true
   },
   {
    "id": "befdb0b3057b",
@@ -38445,7 +38922,8 @@
    "title_bn": "প্রফেসর নিয়োগ - উত্তরা ইউনিভার্সিটি",
    "category": "শিক্ষা",
    "deadline": "",
-   "first_seen": "2026-12-10T13:47:12+06:00"
+   "first_seen": "2026-12-10T13:47:12+06:00",
+   "info_tried": true
   },
   {
    "id": "d8e55bf98543",
@@ -38456,7 +38934,8 @@
    "title_bn": "ব্রাঞ্চ ম্যানেজার - বেস্ট ইলেকট্রনিক্স লিমিটেড",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T13:47:12+06:00"
+   "first_seen": "2026-12-10T13:47:12+06:00",
+   "info_tried": true
   },
   {
    "id": "edcd7adc1e09",
@@ -38467,7 +38946,8 @@
    "title_bn": "সিনিয়র এক্সিকিউটিভ - গ্রাফিক ডিজাইনার",
    "category": "আইটি",
    "deadline": "",
-   "first_seen": "2026-12-10T13:47:12+06:00"
+   "first_seen": "2026-12-10T13:47:12+06:00",
+   "info_tried": true
   },
   {
    "id": "1fbe7d1f8959",
@@ -38478,7 +38958,8 @@
    "title_bn": "কন্টিনেন্টাল শেফ (প্রাইভেট রেসিডেন্স)",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T13:47:12+06:00"
+   "first_seen": "2026-12-10T13:47:12+06:00",
+   "info_tried": true
   },
   {
    "id": "106e9dcd9b5b",
@@ -38489,7 +38970,8 @@
    "title_bn": "সহকারী অধ্যাপক (ইসলামিক স্টাডিজ) - উত্তরা ইউনিভার্সিটি",
    "category": "শিক্ষা",
    "deadline": "",
-   "first_seen": "2026-12-10T13:47:12+06:00"
+   "first_seen": "2026-12-10T13:47:12+06:00",
+   "info_tried": true
   },
   {
    "id": "abece3c48ac3",
@@ -38500,7 +38982,8 @@
    "title_bn": "পার্সোনাল ড্রাইভার (এমডি অফিস) - ইনস্টার লিমিটেড",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T13:47:12+06:00"
+   "first_seen": "2026-12-10T13:47:12+06:00",
+   "info_tried": true
   },
   {
    "id": "727502f7ee3d",
@@ -38511,7 +38994,8 @@
    "title_bn": "সেন্টার ম্যানেজার, স্কিলস ডেভেলপমেন্ট প্রোগ্রাম - ব্র্যাক",
    "category": "এনজিও",
    "deadline": "",
-   "first_seen": "2026-12-10T13:47:12+06:00"
+   "first_seen": "2026-12-10T13:47:12+06:00",
+   "info_tried": true
   },
   {
    "id": "1232b937a7ed",
@@ -38544,7 +39028,12 @@
    "title_bn": "স্থানীয় সরকার প্রকৌশল অধিদপ্তরে ২৬৩ পদে নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-10T10:43:50+06:00"
+   "first_seen": "2026-12-10T10:43:50+06:00",
+   "info_tried": true,
+   "requirements": [
+    "পদসংখ্যা: বেতনস্কেল ও গ্রেড",
+    "শিক্ষাগত যোগ্যতা: সার্ভে ডিপ্লোমা, সাধারণ স্নাতক ও বাণিজ্য বিভাগে স্নাতক পাস"
+   ]
   },
   {
    "id": "b443df8c171a",
@@ -38555,7 +39044,12 @@
    "title_bn": "বাংলাদেশ প্রতিযোগিতা কমিশনে ১৩ পদে নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-10T10:43:50+06:00"
+   "first_seen": "2026-12-10T10:43:50+06:00",
+   "info_tried": true,
+   "requirements": [
+    "পদসংখ্যা: বেতনস্কেল ও গ্রেড",
+    "শিক্ষাগত যোগ্যতা: এইচএসসি, স্নাতক ও স্নাতকোত্তর পাস"
+   ]
   },
   {
    "id": "e647d2303e88",
@@ -38566,7 +39060,12 @@
    "title_bn": "বাংলাদেশ চায়না পাওয়ার কোম্পানিতে নিয়োগ",
    "category": "সরকারি",
    "deadline": "",
-   "first_seen": "2026-12-10T10:43:50+06:00"
+   "first_seen": "2026-12-10T10:43:50+06:00",
+   "info_tried": true,
+   "requirements": [
+    "পদসংখ্যা: বেতনস্কেল ও গ্রেড",
+    "শিক্ষাগত যোগ্যতা: মেকানিক্যাল ইঞ্জিনিয়ারিং-এ বিএসসি পাস"
+   ]
   },
   {
    "id": "0b3ffba7a1ca",
@@ -38577,7 +39076,11 @@
    "title_bn": "মিলিটারি ইনস্টিটিউট অব সায়েন্স অ্যান্ড টেকনোলজিতে নিয়োগ",
    "category": "শিক্ষা",
    "deadline": "",
-   "first_seen": "2026-12-10T10:43:50+06:00"
+   "first_seen": "2026-12-10T10:43:50+06:00",
+   "info_tried": true,
+   "requirements": [
+    "শিক্ষাগত যোগ্যতা: ডিপ্লোমা"
+   ]
   },
   {
    "id": "7425e366ec38",
@@ -38654,7 +39157,8 @@
    "title_bn": "অফিসার, ডরমেটরি (নারী)",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T10:43:50+06:00"
+   "first_seen": "2026-12-10T10:43:50+06:00",
+   "info_tried": true
   },
   {
    "id": "5cbf3d3bc5f3",
@@ -38665,7 +39169,12 @@
    "title_bn": "টেরিটোরি সেলস ম্যানেজার",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T10:43:50+06:00"
+   "first_seen": "2026-12-10T10:43:50+06:00",
+   "info_tried": true,
+   "requirements": [
+    "শিক্ষাগত যোগ্যতা: Bachelor’s degree from a recognized university. A background in Business Administration, Marketing or a related field is preferred.",
+    "অভিজ্ঞতা: Minimum 5 years of relevant sales experience in gadgets, consumer electronics or mobile accessories, including experience working with dealers or…"
+   ]
   },
   {
    "id": "28608a576440",
@@ -38676,7 +39185,8 @@
    "title_bn": "সহকারী অধ্যাপক, ইসলামিক স্টাডিজ বিভাগ, উত্তরা ইউনিভার্সিটি",
    "category": "শিক্ষা",
    "deadline": "",
-   "first_seen": "2026-12-10T10:43:50+06:00"
+   "first_seen": "2026-12-10T10:43:50+06:00",
+   "info_tried": true
   },
   {
    "id": "06029bb084eb",
@@ -38687,7 +39197,8 @@
    "title_bn": "পেশেন্ট কেয়ার অ্যাটেনডেন্ট, আশুলিয়া উইমেন অ্যান্ড চিলড্রেন হাসপাতাল",
    "category": "স্বাস্থ্য",
    "deadline": "",
-   "first_seen": "2026-12-10T10:43:50+06:00"
+   "first_seen": "2026-12-10T10:43:50+06:00",
+   "info_tried": true
   },
   {
    "id": "ad3bbcb65c26",
@@ -38698,7 +39209,8 @@
    "title_bn": "সহকারী ম্যানেজার (আইই), হপ লুন (বাংলাদেশ) লিমিটেড",
    "category": "প্রকৌশল",
    "deadline": "",
-   "first_seen": "2026-12-10T10:43:50+06:00"
+   "first_seen": "2026-12-10T10:43:50+06:00",
+   "info_tried": true
   },
   {
    "id": "77abdeb389a1",
@@ -38709,7 +39221,8 @@
    "title_bn": "আমাজন হোলসেল অ্যান্ড মাল্টি-মার্কেটপ্লেস স্পেশালিস্ট, আইটিবি সলিউশন",
    "category": "আইটি",
    "deadline": "",
-   "first_seen": "2026-12-10T10:43:50+06:00"
+   "first_seen": "2026-12-10T10:43:50+06:00",
+   "info_tried": true
   },
   {
    "id": "41824827fc47",
@@ -38731,7 +39244,8 @@
    "title_bn": "ডেলিভারি ম্যান পদে চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T07:25:34+06:00"
+   "first_seen": "2026-12-10T07:25:34+06:00",
+   "info_tried": true
   },
   {
    "id": "b46db0a44501",
@@ -38742,7 +39256,8 @@
    "title_bn": "পার্সোনাল সেক্রেটারি পদে চাকরি",
    "category": "আইটি",
    "deadline": "",
-   "first_seen": "2026-12-10T07:25:34+06:00"
+   "first_seen": "2026-12-10T07:25:34+06:00",
+   "info_tried": true
   },
   {
    "id": "2eadaba4c2ab",
@@ -38753,7 +39268,8 @@
    "title_bn": "বিটুবি সেলস এক্সিকিউটিভ পদে চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T04:05:32+06:00"
+   "first_seen": "2026-12-10T04:05:32+06:00",
+   "info_tried": true
   },
   {
    "id": "ac85ffe038ef",
@@ -38764,7 +39280,8 @@
    "title_bn": "অফিস অ্যাসিস্ট্যান্ট পদে চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T04:05:32+06:00"
+   "first_seen": "2026-12-10T04:05:32+06:00",
+   "info_tried": true
   },
   {
    "id": "4a6167f5152b",
@@ -38775,7 +39292,8 @@
    "title_bn": "নারী অফিস অ্যাসিস্ট্যান্ট পদে চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T04:05:32+06:00"
+   "first_seen": "2026-12-10T04:05:32+06:00",
+   "info_tried": true
   },
   {
    "id": "bd934904b2bb",
@@ -38786,7 +39304,8 @@
    "title_bn": "সিনিয়র কাউনসিলর পদে চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T04:05:32+06:00"
+   "first_seen": "2026-12-10T04:05:32+06:00",
+   "info_tried": true
   },
   {
    "id": "571da904f587",
@@ -38797,7 +39316,8 @@
    "title_bn": "স্টুডেন্ট কাউনসিলর পদে চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T04:05:32+06:00"
+   "first_seen": "2026-12-10T04:05:32+06:00",
+   "info_tried": true
   },
   {
    "id": "5d5441fb1c0d",
@@ -38808,7 +39328,8 @@
    "title_bn": "সিনিয়র স্টুডেন্ট কাউনসিলর পদে চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T04:05:32+06:00"
+   "first_seen": "2026-12-10T04:05:32+06:00",
+   "info_tried": true
   },
   {
    "id": "e537948b147c",
@@ -38819,7 +39340,8 @@
    "title_bn": "সহকারী প্রকৌশলী পদে চাকরি",
    "category": "প্রকৌশل",
    "deadline": "",
-   "first_seen": "2026-12-10T04:05:32+06:00"
+   "first_seen": "2026-12-10T04:05:32+06:00",
+   "info_tried": true
   },
   {
    "id": "825bc56e533e",
@@ -38830,7 +39352,8 @@
    "title_bn": "সিনেম্যাটোগ্রাফার পদে চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T04:05:32+06:00"
+   "first_seen": "2026-12-10T04:05:32+06:00",
+   "info_tried": true
   },
   {
    "id": "c26a4708c338",
@@ -38841,7 +39364,8 @@
    "title_bn": "ম্যানেজার পদে চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T04:05:32+06:00"
+   "first_seen": "2026-12-10T04:05:32+06:00",
+   "info_tried": true
   },
   {
    "id": "fceb39013595",
@@ -38852,7 +39376,8 @@
    "title_bn": "Sr. Executive - Store",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T04:05:32+06:00"
+   "first_seen": "2026-12-10T04:05:32+06:00",
+   "info_tried": true
   },
   {
    "id": "4cee3a42a410",
@@ -38863,7 +39388,8 @@
    "title_bn": "Officer / Sr. Officer - TQMS",
    "category": "প্রকৌশল",
    "deadline": "",
-   "first_seen": "2026-12-10T04:05:32+06:00"
+   "first_seen": "2026-12-10T04:05:32+06:00",
+   "info_tried": true
   },
   {
    "id": "49a8310e6533",
@@ -38896,7 +39422,8 @@
    "title_bn": "শোভন সেলস ইন্টার্ন পদে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T00:56:05+06:00"
+   "first_seen": "2026-12-10T00:56:05+06:00",
+   "info_tried": true
   },
   {
    "id": "11f278881080",
@@ -38907,7 +39434,8 @@
    "title_bn": "জাপানি ভাষা শিক্ষক পদে নিয়োগ",
    "category": "শিক্ষা",
    "deadline": "",
-   "first_seen": "2026-12-10T00:56:05+06:00"
+   "first_seen": "2026-12-10T00:56:05+06:00",
+   "info_tried": true
   },
   {
    "id": "cde324d7dbab",
@@ -38918,7 +39446,8 @@
    "title_bn": "ম্যানেজার (প্রোগ্রাম) পদে নিয়োগ",
    "category": "এনজিও",
    "deadline": "",
-   "first_seen": "2026-12-10T00:56:05+06:00"
+   "first_seen": "2026-12-10T00:56:05+06:00",
+   "info_tried": true
   },
   {
    "id": "58c4053633e7",
@@ -38929,7 +39458,8 @@
    "title_bn": "জোনাল ম্যানেজার পদে নিয়োগ",
    "category": "এনজিও",
    "deadline": "",
-   "first_seen": "2026-12-10T00:56:05+06:00"
+   "first_seen": "2026-12-10T00:56:05+06:00",
+   "info_tried": true
   },
   {
    "id": "8581dd1a7438",
@@ -38940,7 +39470,8 @@
    "title_bn": "সহকারী কর্মকর্তা (প্রশাসন) পদে নিয়োগ",
    "category": "এনজিও",
    "deadline": "",
-   "first_seen": "2026-12-10T00:56:05+06:00"
+   "first_seen": "2026-12-10T00:56:05+06:00",
+   "info_tried": true
   },
   {
    "id": "8f31502b9534",
@@ -38951,7 +39482,8 @@
    "title_bn": "কাস্টমার সার্ভিস এক্সিকিউটিভ পদে নিয়োগ",
    "category": "আইটি",
    "deadline": "",
-   "first_seen": "2026-12-10T00:56:05+06:00"
+   "first_seen": "2026-12-10T00:56:05+06:00",
+   "info_tried": true
   },
   {
    "id": "0360d267dd17",
@@ -38962,7 +39494,8 @@
    "title_bn": "জুনিয়র কর্মকর্তা (প্রশাসন)",
    "category": "এনজিও",
    "deadline": "",
-   "first_seen": "2026-12-10T00:56:05+06:00"
+   "first_seen": "2026-12-10T00:56:05+06:00",
+   "info_tried": true
   },
   {
    "id": "9e0fa5232416",
@@ -38973,7 +39506,8 @@
    "title_bn": "জুনিয়র কর্মকর্তা (প্রশিক্ষণ)",
    "category": "এনজিও",
    "deadline": "",
-   "first_seen": "2026-12-10T00:56:05+06:00"
+   "first_seen": "2026-12-10T00:56:05+06:00",
+   "info_tried": true
   },
   {
    "id": "dbdff6c344b2",
@@ -38984,7 +39518,8 @@
    "title_bn": "ডিজিটাল মার্কেটার কাম ওয়েব সাইট মেইনটেনেন্স এক্সিকিউটিভ",
    "category": "আইটি",
    "deadline": "",
-   "first_seen": "2026-12-10T00:56:05+06:00"
+   "first_seen": "2026-12-10T00:56:05+06:00",
+   "info_tried": true
   },
   {
    "id": "a1dbb0562189",
@@ -38995,7 +39530,8 @@
    "title_bn": "প্রশিক্ষণার্থী ক্রেডিট অফিসার",
    "category": "এনজিও",
    "deadline": "",
-   "first_seen": "2026-12-10T00:56:05+06:00"
+   "first_seen": "2026-12-10T00:56:05+06:00",
+   "info_tried": true
   },
   {
    "id": "c6fae34bb48b",
@@ -39006,7 +39542,8 @@
    "title_bn": "কমিউনিকেশন অফিসার",
    "category": "আইটি",
    "deadline": "",
-   "first_seen": "2026-12-10T00:56:05+06:00"
+   "first_seen": "2026-12-10T00:56:05+06:00",
+   "info_tried": true
   },
   {
    "id": "b50500c00435",
@@ -39017,7 +39554,8 @@
    "title_bn": "কিউএ পারফরম্যান্স টেস্ট অটোমেশন ইঞ্জিনিয়ার",
    "category": "আইটি",
    "deadline": "",
-   "first_seen": "2026-12-10T00:56:05+06:00"
+   "first_seen": "2026-12-10T00:56:05+06:00",
+   "info_tried": true
   },
   {
    "id": "e7a8e0b5357f",
@@ -39028,7 +39566,8 @@
    "title_bn": "সিকিউরিটি গার্ড/সুপারভাইজার",
    "category": "স্বাস্থ্য",
    "deadline": "",
-   "first_seen": "2026-12-10T00:56:05+06:00"
+   "first_seen": "2026-12-10T00:56:05+06:00",
+   "info_tried": true
   },
   {
    "id": "2298295f34c5",
@@ -39039,7 +39578,8 @@
    "title_bn": "জেনারেল ম্যানেজার (কোয়ালিটি অ্যান্ড টেকনিক্যাল)",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-10T00:56:05+06:00"
+   "first_seen": "2026-12-10T00:56:05+06:00",
+   "info_tried": true
   },
   {
    "id": "6a6bd1315727",
@@ -39127,7 +39667,8 @@
    "title_bn": "এসিআই পিএলসি-তে ক্যাম্পাস এনগেজমেন্ট অফিসার নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T22:49:29+06:00"
+   "first_seen": "2026-12-09T22:49:29+06:00",
+   "info_tried": true
   },
   {
    "id": "a5487b5a0309",
@@ -39138,7 +39679,8 @@
    "title_bn": "সিনিয়র স্টুডেন্ট কাউন্সিলর বা অ্যাডমিশন ম্যানেজার",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T22:49:29+06:00"
+   "first_seen": "2026-12-09T22:49:29+06:00",
+   "info_tried": true
   },
   {
    "id": "2caf723d4836",
@@ -39281,7 +39823,12 @@
    "title_bn": "টেরিটোরি সেলস ম্যানেজার পদে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true,
+   "requirements": [
+    "শিক্ষাগত যোগ্যতা: Bachelor’s degree from a recognized university. A background in Business Administration, Marketing or a related field is preferred.",
+    "অভিজ্ঞতা: Minimum 5 years of relevant sales experience in gadgets, consumer electronics or mobile accessories, including experience working with dealers or…"
+   ]
   },
   {
    "id": "b39e5ae432f4",
@@ -39292,7 +39839,8 @@
    "title_bn": "সহকারী ম্যানেজার (ডিজিটাল মার্কেটিং) পদে নিয়োগ",
    "category": "আইটি",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "3c0e93996101",
@@ -39303,7 +39851,8 @@
    "title_bn": "অ্যাসোসিয়েট অফিসার (প্রকিউরমেন্ট) পদে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "716abfdd96dc",
@@ -39314,7 +39863,8 @@
    "title_bn": "চিফ ল অফিসার পদে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "a74b6ee720e0",
@@ -39325,7 +39875,11 @@
    "title_bn": "ড্রাইভার পদে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true,
+   "requirements": [
+    "অভিজ্ঞতা: ন্যূনতম অষ্টম শ্রেণি পাস।"
+   ]
   },
   {
    "id": "af32e800756f",
@@ -39336,7 +39890,8 @@
    "title_bn": "কেমিস্ট পদে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "a596cfe63320",
@@ -39347,7 +39902,8 @@
    "title_bn": "ডিজিটাল মার্কেটিং এক্সিকিউটিভ পদে নিয়োগ",
    "category": "স্বাস্থ্য",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "27b98dd0b928",
@@ -39358,7 +39914,8 @@
    "title_bn": "সহকারী পরিচালক (প্রশাসন)",
    "category": "এনজিও",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "d722fcefb41d",
@@ -39369,7 +39926,8 @@
    "title_bn": "উপ পরিচালক (প্রশাসন)",
    "category": "এনজিও",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "95fec44dbf1e",
@@ -39380,7 +39938,8 @@
    "title_bn": "কনটেন্ট ক্রিয়েটর এবং সোশ্যাল মিডিয়া স্পেশালিস্ট",
    "category": "আইটি",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "09e0e2600b30",
@@ -39391,7 +39950,8 @@
    "title_bn": "কর্পোরেট সেলস এক্সিকিউটিভ (ডিজিটাল মার্কেটিং)",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "bbf63da00e9f",
@@ -39402,7 +39962,8 @@
    "title_bn": "ল্যাব সহকারী",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "c543d630451a",
@@ -39413,7 +39974,8 @@
    "title_bn": "ট্রেইনি অপারেশনস কোঅর্ডিনেটর",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "f13d18210355",
@@ -39424,7 +39986,8 @@
    "title_bn": "ডেপুটি ম্যানেজার (লিগ্যাল, এস্টেট ডিপার্টমেন্ট)",
    "category": "এনজিও",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "5144007eed02",
@@ -39435,7 +39998,8 @@
    "title_bn": "সিনিয়র এক্সিকিউটিভ/সহকারী ম্যানেজার (ক্যাশ)",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "08262cd7dd4c",
@@ -39446,7 +40010,8 @@
    "title_bn": "গ্রুপ পেস্ট্রি শেফ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "90288e760997",
@@ -39457,7 +40022,8 @@
    "title_bn": "গ্রুপ কুলিনারি হেড",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "48af6ddf944c",
@@ -39468,7 +40034,8 @@
    "title_bn": "সার্ভিস এক্সিকিউটিভ (আলিবাবা ডটকম)",
    "category": "আইটি",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "b757820a63a3",
@@ -39479,7 +40046,8 @@
    "title_bn": "ড্রাইভার",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "52ca4edc42b6",
@@ -39490,7 +40058,8 @@
    "title_bn": "রিসেপশনিস্ট পদে সানওয়ে রিয়েল এস্টেট এন্ড ডেভেলপার্স লিমিটেডে চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "f3d85fea4887",
@@ -39501,7 +40070,8 @@
    "title_bn": "অফিসার / সিনিয়র অফিসার পদে হপ লুন (বাংলাদেশ) লিমিটেডে চাকরি",
    "category": "প্রকৌশল",
    "deadline": "",
-   "first_seen": "2026-12-09T19:26:55+06:00"
+   "first_seen": "2026-12-09T19:26:55+06:00",
+   "info_tried": true
   },
   {
    "id": "e81e74fad5d2",
@@ -39512,7 +40082,8 @@
    "title_bn": "এমএএস ইনটিমেটস বাংলাদেশ লিমিটেডে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true
   },
   {
    "id": "344e8efd5565",
@@ -39523,7 +40094,8 @@
    "title_bn": "চিফ এক্সিকিউটিভ অফিসার পদে নিয়োগ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true
   },
   {
    "id": "73e294131b19",
@@ -39677,7 +40249,8 @@
    "title_bn": "সিনিয়র প্রজেক্ট অফিসার পদে চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true
   },
   {
    "id": "acbde32648eb",
@@ -39688,7 +40261,8 @@
    "title_bn": "প্রশাসনিক কর্মকর্তা পদে চাকরি",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true
   },
   {
    "id": "d3f8dcb3e4ee",
@@ -39699,7 +40273,8 @@
    "title_bn": "এক্সিকিউটিভ (সিভিল ইঞ্জিনিয়ারিং)",
    "category": "প্রকৌশল",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true
   },
   {
    "id": "196ae2ee3b8a",
@@ -39710,7 +40285,11 @@
    "title_bn": "এনুয়ারেটর",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true,
+   "requirements": [
+    "শিক্ষাগত যোগ্যতা: Minimum Bachelor degree in Social Science, Geography, Development studies, Anthropology, Environmental Science, Disaster Management, or relevant…"
+   ]
   },
   {
    "id": "c6f0b831eacc",
@@ -39721,7 +40300,8 @@
    "title_bn": "সিনিয়র এক্সিকিউটিভ / অ্যাসিস্ট্যান্ট ম্যানেজার",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true
   },
   {
    "id": "19e01c1e8219",
@@ -39732,7 +40312,8 @@
    "title_bn": "ডেপুটি ম্যানেজার, লিগ্যাল অ্যান্ড এস্টেট",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true
   },
   {
    "id": "33e588122805",
@@ -39743,7 +40324,11 @@
    "title_bn": "সহকারী অধ্যাপক",
    "category": "শিক্ষা",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true,
+   "requirements": [
+    "শিক্ষাগত যোগ্যতা: 04 (four) year LLB Honors with 01 (one) year Masters from any reputed university."
+   ]
   },
   {
    "id": "6e4e22b83a94",
@@ -39754,7 +40339,11 @@
    "title_bn": "প্রভাষক",
    "category": "শিক্ষা",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true,
+   "requirements": [
+    "শিক্ষাগত যোগ্যতা: 04 (four) year LLB Honors with 01 (one) year Masters from any reputed university."
+   ]
   },
   {
    "id": "b007937f71b1",
@@ -39765,7 +40354,13 @@
    "title_bn": "কর্পোরেট সেলস এক্সিকিউটিভ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true,
+   "requirements": [
+    "পদসংখ্যা: Not specific",
+    "শিক্ষাগত যোগ্যতা: Bachelor of Business Administration (BBA) in Marketing",
+    "অভিজ্ঞতা: At least 1 year(s)"
+   ]
   },
   {
    "id": "dde7d2d8f104",
@@ -39776,7 +40371,8 @@
    "title_bn": "অ্যাসিস্ট্যান্ট ম্যানেজার - হপ লুন (বাংলাদেশ) লিমিটেড",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true
   },
   {
    "id": "9d0dcf53e665",
@@ -39787,7 +40383,8 @@
    "title_bn": "অ্যাসিস্ট্যান্ট ম্যানেজার/ম্যানেজার, ডিজিটাল পারফরম্যান্স - বিকাশ",
    "category": "ব্যাংক",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true
   },
   {
    "id": "55f520a79707",
@@ -39798,7 +40395,8 @@
    "title_bn": "সেলস অ্যাসিস্ট্যান্ট/অফিসার - র‍্যাংস ইলেকট্রনিক্স লিমিটেড",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true
   },
   {
    "id": "f9201238d404",
@@ -39809,7 +40407,8 @@
    "title_bn": "অফিসার - প্রকিউরমেন্ট",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true
   },
   {
    "id": "8321e4c47cc9",
@@ -39820,7 +40419,8 @@
    "title_bn": "ট্রেইনি ব্রাঞ্চ ম্যানেজার - সিঙ্গার বাংলাদেশ",
    "category": "অন্যান্য",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true
   },
   {
    "id": "4d3bf98f8cdf",
@@ -39831,7 +40431,8 @@
    "title_bn": "অ্যাসিস্ট্যান্ট রিলেশনশিপ অফিসার - প্রায়োরিটি ডিপোজিট পদে নিয়োগ",
    "category": "ব্যাংক",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true
   },
   {
    "id": "4eede686be90",
@@ -39842,7 +40443,8 @@
    "title_bn": "ফিল্ড কোঅর্ডিনেটর পদে নিয়োগ",
    "category": "এনজিও",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true
   },
   {
    "id": "bfe579bd0f9d",
@@ -39853,7 +40455,8 @@
    "title_bn": "উডু ডেভেলপার পদে নিয়োগ",
    "category": "আইটি",
    "deadline": "",
-   "first_seen": "2026-12-09T16:43:24+06:00"
+   "first_seen": "2026-12-09T16:43:24+06:00",
+   "info_tried": true
   },
   {
    "id": "d5ae7227f7a8",
@@ -39864,7 +40467,8 @@
    "title_bn": "লাইব্রেরিয়ান",
    "category": "শিক্ষা",
    "deadline": "",
-   "first_seen": "2026-12-09T13:42:30+06:00"
+   "first_seen": "2026-12-09T13:42:30+06:00",
+   "info_tried": true
   },
   {
    "id": "6e7139b533b4",
@@ -49247,7 +49851,7 @@
    "type": "govt",
    "category": "",
    "deadline": "",
-   "first_seen": "2027-01-02T14:48:18.463935+06:00"
+   "first_seen": "2027-01-02T15:46:02.209702+06:00"
   }
  ]
 }

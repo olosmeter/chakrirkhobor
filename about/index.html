@@ -169,10 +169,10 @@
     .btn.violet { background: linear-gradient(135deg, var(--violet), #9f67ff); color: #fff; box-shadow: 0 12px 24px -10px var(--violet); }
     .btn.ghost { background: transparent; border: 1px solid var(--line); color: var(--ink); }
     .btn.ghost:hover { border-color: var(--brand); }
-    .intents { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .intents { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
     .intent-chip {
       border: 1px solid rgba(255,255,255,0.16); background: rgba(255,255,255,0.06); color: rgba(255,255,255,0.92);
-      padding: 5px 12px; border-radius: 999px; font-size: 12.5px; cursor: pointer; transition: background .2s ease, border-color .2s ease;
+      padding: 7px 6px; border-radius: 16px; font-size: 12px; line-height: 1.35; text-align: center; cursor: pointer; transition: background .2s ease, border-color .2s ease;
     }
     .intent-chip:hover { background: rgba(255,255,255,0.16); border-color: var(--brand-2); }
     .hero-side { display: grid; gap: 16px; grid-template-rows: 1.05fr 0.95fr; }
@@ -288,6 +288,7 @@
     .profile-grid { display: flex; flex-wrap: wrap; gap: 8px; }
     .p-chip { border: 1px solid var(--line-strong); background: var(--surface-2); padding: 6px 13px; border-radius: 999px; cursor: pointer; font-size: 13px; }
     .p-chip[aria-pressed="true"] { background: var(--violet-soft); color: var(--violet); border-color: var(--violet); font-weight: 600; }
+    @media print { body * { visibility: hidden; } #cvPreview, #cvPreview * { visibility: visible; } #cvPreview { position: absolute; left: 0; top: 0; width: 100%; } }
     footer { padding: 20px 0 28px; text-align: center; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); }
 
     @media (max-width: 980px) { .board { grid-template-columns: repeat(2, minmax(0, 1fr)); } .insights { grid-template-columns: 1fr; } }
