@@ -730,3 +730,31 @@ write_job_pages()
 # ডিজাইন ও লেখার সংশোধন
 import runpy
 runpy.run_path("fix_ui.py")
+
+
+# ---------- লাইভ টিকার: নতুন সরকারি চাকরি (লিংকসহ) ----------
+NEW_TICKER = r"""function renderTicker() {
+      const t = document.getElementById("tickerTrack");
+      const items = JOBS
+        .filter(j => j.type === "সরকারি" && (!j.due || daysLeft(j.due) >= 0))
+        .slice(0, 10)
+        .map(j => `<a href="/job/${j.id}/" style="color:inherit;text-decoration:none">${j.hot ? "🔥 " : ""}<strong>${esc(j.title)}</strong> — ${j.due ? "শেষ: " + esc(dueLabel(j.due)) : "বিস্তারিত দেখুন"}</a>`)
+        .join("<span>•</span>");
+      if (!items) { t.closest(".ticker-wrap").style.display = "none"; return; }
+      t.innerHTML = `${items}<span>•</span>${items}`;
+      t.onpointerdown = () => t.style.animationPlayState = "paused";
+      t.onpointerup = t.onpointercancel = t.onpointerleave = () => t.style.animationPlayState = "";
+      const go = () => { t.style.animationDuration = (t.scrollWidth / 2 / 45) + "s"; };
+      go(); document.fonts?.ready.then(go);
+    }
+    """
+
+with open("index.html", encoding="utf-8") as f:
+    _page = f.read()
+_page, _n = re.subn(r"function renderTicker\(\)\s*\{.*?(?=function filteredJobs)",
+                    lambda m: NEW_TICKER, _page, count=1, flags=re.S)
+if _n == 1:
+    _write_atomic("index.html", _page)
+    print("টিকার আপডেট হয়েছে")
+else:
+    print("সতর্কতা: টিকার কোড পাওয়া যায়নি, কিছু বদলানো হয়নি")
